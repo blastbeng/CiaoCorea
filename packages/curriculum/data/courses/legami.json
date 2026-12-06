@@ -1,0 +1,1253 @@
+{
+  "id": "legami",
+  "slug": "legami",
+  "title": "이어지는 생각 — Frasi che si legano",
+  "subtitle": "Sfondo, intento, cambiamento",
+  "level": "B1",
+  "description": "Sei lezioni sulle forme che tengono insieme un discorso: -는데 per mettere lo sfondo prima della notizia, -더니 e -았더니 per ciò che si è visto e ciò che si è fatto, -려고 per l'intenzione e lo scopo, -게 되다 per il cambiamento che arriva dalle circostanze, -아/어 놓다 e -아/어 두다 per ciò che si lascia pronto, -았/었던 per il passato che non c'è più. Ogni lezione ha un brano, il lessico e sette esercizi.",
+  "units": [
+    {
+      "id": "leg-u1",
+      "title": "Lo sfondo e il contrasto",
+      "purpose": "Presentare il contesto prima della notizia, e collegare ciò che si è osservato al cambiamento che ne è seguito.",
+      "lessons": [
+        {
+          "id": "leg-01",
+          "slug": "sfondo-e-contrasto",
+          "title": "Lo sfondo prima della notizia",
+          "titleKo": "배경과 대조",
+          "kind": "grammar",
+          "goal": "Presentare il contesto di una frase e contrapporre due idee con -는데 / -(으)ㄴ데, scegliendo la forma giusta per verbi, aggettivi e nomi.",
+          "durationMin": 30,
+          "points": [
+            "Con i verbi si aggiunge -는데 alla radice: 가다 → 가는데, 먹다 → 먹는데, 공부하다 → 공부하는데. Al passato -았/었는데: 갔는데, 먹었는데.",
+            "Con gli aggettivi si aggiunge -(으)ㄴ데: 좋다 → 좋은데, 바쁘다 → 바쁜데, 크다 → 큰데. Al passato -았/었는데: 좋았는데, 바빴는데.",
+            "Con i nomi si usa -(이)ㄴ데: 학생인데, 물인데; al passato -이었는데 / 였는데: 학생이었는데.",
+            "Davanti a -는 e -ㄴ la ㄹ cade: 살다 → 사는데, 멀다 → 먼데. 있다 e 없다 fanno eccezione e seguono i verbi: 있는데, 없는데.",
+            "Il primo pezzo è lo sfondo e il secondo la notizia: 비가 오는데 우산이 없어요 «piove e non ho l'ombrello». Spesso il secondo pezzo contraddice il primo: 어제는 추웠는데 오늘은 따뜻해요.",
+            "In fondo alla frase -는데요 ammorbidisce e lascia aperta la risposta: 저는 학생인데요… «io sono studente…».",
+            "Non confondere -는데 con -지만: -지만 dice soltanto «ma»; -는데 prima mette la scena, poi lascia che l'altra frase la rovesci o la completi."
+          ],
+          "vocab": [
+            {
+              "ko": "배경",
+              "it": "sfondo, contesto",
+              "rr": "baegyeong"
+            },
+            {
+              "ko": "상황",
+              "it": "situazione",
+              "rr": "sanghwang"
+            },
+            {
+              "ko": "대조",
+              "it": "contrasto",
+              "rr": "daejo"
+            },
+            {
+              "ko": "소식",
+              "it": "notizia",
+              "rr": "sosik"
+            },
+            {
+              "ko": "비",
+              "it": "pioggia",
+              "rr": "bi"
+            },
+            {
+              "ko": "우산",
+              "it": "ombrello",
+              "rr": "usan"
+            },
+            {
+              "ko": "춥다",
+              "it": "fare freddo, essere freddo",
+              "rr": "chupda"
+            },
+            {
+              "ko": "따뜻하다",
+              "it": "essere caldo, mite",
+              "rr": "ttatteuthada"
+            },
+            {
+              "ko": "바쁘다",
+              "it": "essere occupato",
+              "rr": "bappeuda"
+            },
+            {
+              "ko": "학생",
+              "it": "studente",
+              "rr": "haksaeng"
+            }
+          ],
+          "passages": [
+            {
+              "title": "비가 오는데",
+              "lines": [
+                "오늘은 아침부터 비가 오는데 우산이 없어요.",
+                "회사까지 걸어갔는데 사람이 아주 많았어요.",
+                "제 친구는 한국 사람인데 요리를 아주 잘해요.",
+                "저는 매운 음식을 좋아하는데 친구는 못 먹어요.",
+                "내일은 시간이 없는데 다음 주에 만날까요?"
+              ],
+              "gloss": [
+                {
+                  "ko": "아침부터",
+                  "it": "fin dal mattino",
+                  "rr": "achimbuteo"
+                },
+                {
+                  "ko": "걸어가다",
+                  "it": "andare a piedi",
+                  "rr": "georeogada"
+                },
+                {
+                  "ko": "매운 음식",
+                  "it": "cibo piccante",
+                  "rr": "maeun eumsik"
+                },
+                {
+                  "ko": "다음 주",
+                  "it": "la settimana prossima",
+                  "rr": "daeum ju"
+                }
+              ],
+              "translation": "Oggi piove fin dal mattino e non ho l'ombrello. Sono andato a piedi fino in ufficio e c'era moltissima gente. Il mio amico è coreano e cucina molto bene. A me piace il cibo piccante, mentre il mio amico non riesce a mangiarlo. Domani non ho tempo: ci vediamo la settimana prossima?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-01-e1",
+              "type": "reading_mcq",
+              "prompt": "«비가 오는데 우산이 없어요» significa…",
+              "options": [
+                "Piove e non ho l'ombrello.",
+                "Non piove, ma non ho l'ombrello.",
+                "Piove, quindi ho l'ombrello.",
+                "Ho l'ombrello perché piove."
+              ],
+              "answer": "Piove e non ho l'ombrello.",
+              "explain": "-는데 presenta lo sfondo (piove) e poi la notizia che conta (non ho l'ombrello). Non è un rapporto di causa: l'ombrello non manca per via della pioggia."
+            },
+            {
+              "id": "leg-01-e2",
+              "type": "fill_blank",
+              "prompt": "Completa con la forma giusta di 이다: 저는 학생___ 돈이 없어요.",
+              "text": "저는 학생___ 돈이 없어요.",
+              "options": [
+                "인데",
+                "은데",
+                "는데",
+                "는지"
+              ],
+              "answer": "인데",
+              "explain": "학생 è un nome che finisce per consonante: si usa -인데. «Sono studente, e non ho soldi»."
+            },
+            {
+              "id": "leg-01-e3",
+              "type": "fill_blank",
+              "prompt": "Completa con la forma giusta di 춥다: 어제는 춥___ 오늘은 따뜻해요.",
+              "text": "어제는 춥___ 오늘은 따뜻해요.",
+              "options": [
+                "었는데",
+                "은데",
+                "는데",
+                "인데"
+              ],
+              "answer": "었는데",
+              "explain": "춥다 è un aggettivo irregolare in ㅂ: al passato diventa 추웠는데 «ieri faceva freddo, oggi è mite»."
+            },
+            {
+              "id": "leg-01-e4",
+              "type": "type_hangul",
+              "prompt": "Scrivi 바쁘다 alla forma con -(으)ㄴ데: 오늘은 ___ 내일 만나요.",
+              "hint": "바쁘다 è un aggettivo: prende -(으)ㄴ데, e la radice finisce per vocale.",
+              "answer": "바쁜데",
+              "explain": "바쁘다 → 바쁜데: la frase dice «oggi sono occupato, ci vediamo domani»."
+            },
+            {
+              "id": "leg-01-e5",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «La casa è grande ma non è cara.»",
+              "words": [
+                "집은",
+                "큰데",
+                "비싸지",
+                "않아요"
+              ],
+              "answer": "집은 큰데 비싸지 않아요",
+              "explain": "큰데 viene da 크다 + -ㄴ데: è lo sfondo, e 비싸지 않아요 è la notizia che lo contraddice."
+            },
+            {
+              "id": "leg-01-e6",
+              "type": "match_pairs",
+              "prompt": "Collega ogni forma alla sua spiegazione.",
+              "pairs": [
+                {
+                  "ko": "가는데",
+                  "it": "verbo 가다 + -는데 (presente)"
+                },
+                {
+                  "ko": "좋은데",
+                  "it": "aggettivo 좋다 + -은데"
+                },
+                {
+                  "ko": "학생인데",
+                  "it": "nome 학생 + -인데"
+                },
+                {
+                  "ko": "바빴는데",
+                  "it": "aggettivo 바쁘다 + -었는데 (passato)"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "leg-01-e7",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "비가 오는데 우산이 없어요.",
+              "answer": "비가 오는데 우산이 없어요."
+            }
+          ]
+        },
+        {
+          "id": "leg-02",
+          "slug": "visto-e-fatto",
+          "title": "Quello che ho visto, quello che ho fatto",
+          "titleKo": "관찰과 결과",
+          "kind": "grammar",
+          "goal": "Collegare un fatto osservato o compiuto nel passato al cambiamento che ne è seguito, scegliendo -더니 o -았/었더니 secondo chi ha agito.",
+          "durationMin": 30,
+          "points": [
+            "-더니 si attacca alla radice e collega ciò che il parlante ha visto di persona a un cambiamento che ha poi notato: 아까는 웃더니 지금은 우네요 «prima rideva, ora piange».",
+            "Con -더니 il soggetto della prima frase è un'altra persona o una cosa, mai «io»: 동생이 밥을 먹더니 바로 잤어요.",
+            "Quando l'azione è mia e la seconda frase è il risultato che scopro, si usa -았/었더니: 아침을 안 먹었더니 배가 고파요.",
+            "Entrambi vengono da -더-, che segnala un'esperienza diretta: non si usano per riferire qualcosa che si è solo letto o sentito dire.",
+            "La seconda frase è un cambiamento, una conseguenza o uno stato scoperto; non un proposito: 열심히 공부했더니 시험에 합격했어요.",
+            "Attenzione all'ordine: prima il fatto, poi il risultato. «제가 아침을 안 먹더니…» è sbagliato perché il soggetto sono io.",
+            "Non confondere -더니 con -는데: -는데 mette due fatti sullo stesso piano; -더니 dice che il secondo è la piega che il primo ha preso sotto i miei occhi."
+          ],
+          "vocab": [
+            {
+              "ko": "관찰",
+              "it": "osservazione",
+              "rr": "gwanchal"
+            },
+            {
+              "ko": "결과",
+              "it": "risultato",
+              "rr": "gyeolgwa"
+            },
+            {
+              "ko": "장면",
+              "it": "scena",
+              "rr": "jangmyeon"
+            },
+            {
+              "ko": "하늘",
+              "it": "cielo",
+              "rr": "haneul"
+            },
+            {
+              "ko": "어둡다",
+              "it": "essere scuro",
+              "rr": "eodupda"
+            },
+            {
+              "ko": "다리",
+              "it": "gamba; ponte",
+              "rr": "dari"
+            },
+            {
+              "ko": "아침",
+              "it": "mattina",
+              "rr": "achim"
+            },
+            {
+              "ko": "배고프다",
+              "it": "avere fame",
+              "rr": "baegopeuda"
+            },
+            {
+              "ko": "배부르다",
+              "it": "essere sazio",
+              "rr": "baebureuda"
+            },
+            {
+              "ko": "창문",
+              "it": "finestra",
+              "rr": "changmun"
+            }
+          ],
+          "passages": [
+            {
+              "title": "어제의 작은 장면",
+              "lines": [
+                "아침에 창문을 열었더니 날씨가 아주 좋았어요.",
+                "저는 하루 종일 걸었더니 다리가 아팠어요.",
+                "동생은 아침을 많이 먹더니 배가 아파요.",
+                "하늘이 어둡더니 곧 비가 왔어요.",
+                "친구가 어제는 피곤하더니 오늘은 아주 활발해요."
+              ],
+              "gloss": [
+                {
+                  "ko": "하루 종일",
+                  "it": "tutto il giorno",
+                  "rr": "haru jongil"
+                },
+                {
+                  "ko": "곧",
+                  "it": "presto, subito dopo",
+                  "rr": "got"
+                },
+                {
+                  "ko": "활발하다",
+                  "it": "essere vivace",
+                  "rr": "hwalbalhada"
+                },
+                {
+                  "ko": "피곤하다",
+                  "it": "essere stanco",
+                  "rr": "pigonhada"
+                }
+              ],
+              "translation": "Stamattina ho aperto la finestra e ho trovato un tempo bellissimo. Ho camminato tutto il giorno e ora mi fanno male le gambe. Mio fratello minore ha mangiato molto a colazione e ora ha mal di pancia. Il cielo si è fatto scuro e poco dopo è venuto a piovere. Ieri il mio amico era stanco, oggi è pieno di energia."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-02-e1",
+              "type": "reading_mcq",
+              "prompt": "«동생이 밥을 먹더니 바로 잤어요»: chi ha mangiato?",
+              "options": [
+                "Il fratello minore",
+                "Io",
+                "Noi due",
+                "Nessuno"
+              ],
+              "answer": "Il fratello minore",
+              "explain": "Con -더니 il soggetto della prima frase è un'altra persona: io ho visto il fratello mangiare, e poi andare subito a dormire."
+            },
+            {
+              "id": "leg-02-e2",
+              "type": "fill_blank",
+              "prompt": "Completa: 아침을 안 먹___ 배가 고파요.",
+              "text": "아침을 안 먹___ 배가 고파요.",
+              "options": [
+                "었더니",
+                "더니",
+                "는데",
+                "지만"
+              ],
+              "answer": "었더니",
+              "explain": "L'azione è mia (non ho fatto colazione) e la fame è il risultato che scopro: -았/었더니."
+            },
+            {
+              "id": "leg-02-e3",
+              "type": "fill_blank",
+              "prompt": "Completa: 하늘이 어둡___ 비가 오네요.",
+              "text": "하늘이 어둡___ 비가 오네요.",
+              "options": [
+                "더니",
+                "었더니",
+                "은데",
+                "는데"
+              ],
+              "answer": "더니",
+              "explain": "Il cielo è un'altra cosa da me, e l'ho visto scurirsi: -더니. La pioggia è il cambiamento che ne è seguito."
+            },
+            {
+              "id": "leg-02-e4",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «Ho camminato molto e ora mi fanno male le gambe.»",
+              "words": [
+                "많이",
+                "걸었더니",
+                "다리가",
+                "아파요"
+              ],
+              "answer": "많이 걸었더니 다리가 아파요",
+              "explain": "걸었더니: la mia azione (ho camminato) e il risultato che ho scoperto (mi fanno male le gambe)."
+            },
+            {
+              "id": "leg-02-e5",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 듣다: 동생이 음악을 ___ 방에 들어갔어요.",
+              "hint": "La ㄷ resta davanti a -더니, che comincia per consonante.",
+              "answer": "듣더니",
+              "explain": "듣다 è irregolare in ㄷ solo davanti a vocale; qui la desinenza comincia per ㄷ, quindi 듣더니."
+            },
+            {
+              "id": "leg-02-e6",
+              "type": "reading_mcq",
+              "prompt": "Quale frase è sbagliata?",
+              "options": [
+                "제가 아침을 안 먹더니 배가 고파요.",
+                "제가 아침을 안 먹었더니 배가 고파요.",
+                "동생이 많이 먹더니 배가 아파요.",
+                "하늘이 어둡더니 비가 왔어요."
+              ],
+              "answer": "제가 아침을 안 먹더니 배가 고파요.",
+              "explain": "La forma nuda -더니 non si usa con il soggetto «io»: per la propria azione serve -았/었더니."
+            },
+            {
+              "id": "leg-02-e7",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "아침을 안 먹었더니 배가 고파요.",
+              "answer": "아침을 안 먹었더니 배가 고파요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg-u2",
+      "title": "Quello che si vuole fare",
+      "purpose": "Dire che cosa si ha intenzione di fare e a che scopo, e raccontare il cambiamento che porta a fare qualcosa.",
+      "lessons": [
+        {
+          "id": "leg-03",
+          "slug": "intenzione-e-scopo",
+          "title": "L'intenzione e lo scopo",
+          "titleKo": "의도와 목적",
+          "kind": "grammar",
+          "goal": "Dire che cosa si ha intenzione di fare, a che scopo si fa qualcosa, e scegliere -려고, -려고 하다 o -러 secondo il verbo della frase principale.",
+          "durationMin": 30,
+          "points": [
+            "-(으)려고 하다 significa «avere intenzione di, aver programmato di»: 가다 → 가려고 해요, 먹다 → 먹으려고 해요.",
+            "Dopo una vocale o una ㄹ si usa -려고; dopo le altre consonanti -으려고: 사려고, 살려고, 먹으려고, 읽으려고.",
+            "Il tempo e il rispetto stanno su 하다: 가려고 했어요 «intendevo andare», 가려고 합니다 «ho intenzione di andare».",
+            "-(으)려고, senza 하다, collega due frasi con lo stesso soggetto e dice lo scopo: 한국어를 배우려고 한국에 왔어요.",
+            "Con 가다, 오다 e 다니다, quando il motivo è lo scopo del viaggio, la forma più naturale è -(으)러: 빵을 사러 편의점에 갔어요. -(으)려고 è possibile, ma mette l'accento sull'intenzione più che sul viaggio.",
+            "Dopo -(으)려고 non può venire un ordine o un invito: «밥을 먹으려고 식당에 가세요» è sbagliato; con un ordine si usa -(으)러 e un verbo di movimento: 밥을 먹으러 식당에 가세요.",
+            "Con un soggetto che non è una persona, -(으)려고 하다 può dire «stare per»: 비가 오려고 해요 «sta per piovere»."
+          ],
+          "vocab": [
+            {
+              "ko": "의도",
+              "it": "intenzione",
+              "rr": "uido"
+            },
+            {
+              "ko": "목적",
+              "it": "scopo, meta",
+              "rr": "mokjeok"
+            },
+            {
+              "ko": "계획",
+              "it": "piano, programma",
+              "rr": "gyehoek"
+            },
+            {
+              "ko": "약속",
+              "it": "appuntamento, promessa",
+              "rr": "yaksok"
+            },
+            {
+              "ko": "등산",
+              "it": "escursione in montagna",
+              "rr": "deungsan"
+            },
+            {
+              "ko": "출발",
+              "it": "partenza",
+              "rr": "chulbal"
+            },
+            {
+              "ko": "빵",
+              "it": "pane",
+              "rr": "ppang"
+            },
+            {
+              "ko": "편의점",
+              "it": "minimarket",
+              "rr": "pyeonuijeom"
+            },
+            {
+              "ko": "유학",
+              "it": "studio all'estero",
+              "rr": "yuhak"
+            },
+            {
+              "ko": "준비하다",
+              "it": "preparare",
+              "rr": "junbihada"
+            }
+          ],
+          "passages": [
+            {
+              "title": "이번 주말 계획",
+              "lines": [
+                "이번 주말에 친구와 등산을 하려고 해요.",
+                "아침 일찍 출발하려고 어제 일찍 잤어요.",
+                "저는 한국 회사에서 일하려고 한국어를 공부하고 있어요.",
+                "내일은 비가 오려고 하니까 우산을 챙기세요.",
+                "주말에 같이 영화를 보러 갈래요?"
+              ],
+              "gloss": [
+                {
+                  "ko": "이번 주말",
+                  "it": "questo fine settimana",
+                  "rr": "ibeon jumal"
+                },
+                {
+                  "ko": "일찍",
+                  "it": "presto, di buon'ora",
+                  "rr": "iljjik"
+                },
+                {
+                  "ko": "출발하다",
+                  "it": "partire",
+                  "rr": "chulbalhada"
+                },
+                {
+                  "ko": "챙기다",
+                  "it": "portare con sé, prendere",
+                  "rr": "chaenggida"
+                },
+                {
+                  "ko": "영화",
+                  "it": "film",
+                  "rr": "yeonghwa"
+                }
+              ],
+              "translation": "Questo fine settimana ho intenzione di fare un'escursione in montagna con un amico. Per partire presto la mattina, ieri sera sono andato a letto presto. Studio coreano perché ho intenzione di lavorare in un'azienda coreana. Domani sta per piovere, quindi porta l'ombrello. Nel fine settimana vuoi venire al cinema con me?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-03-e1",
+              "type": "reading_mcq",
+              "prompt": "«한국어를 배우려고 한국에 왔어요» significa…",
+              "options": [
+                "Sono venuto in Corea per imparare il coreano.",
+                "Ho imparato il coreano in Corea.",
+                "Voglio tornare in Corea per studiare.",
+                "In Corea non si può imparare il coreano."
+              ],
+              "answer": "Sono venuto in Corea per imparare il coreano.",
+              "explain": "-려고 dice lo scopo: «sono venuto in Corea con l'intenzione di imparare il coreano»."
+            },
+            {
+              "id": "leg-03-e2",
+              "type": "fill_blank",
+              "prompt": "Completa: 저는 내일 친구를 만___ 해요.",
+              "text": "저는 내일 친구를 만___ 해요.",
+              "options": [
+                "나려고",
+                "으려고",
+                "러",
+                "는데"
+              ],
+              "answer": "나려고",
+              "explain": "만나다 finisce per vocale: 만나 + -려고 하다 → 만나려고 해요 «ho intenzione di incontrare un amico domani»."
+            },
+            {
+              "id": "leg-03-e3",
+              "type": "fill_blank",
+              "prompt": "Completa: 저는 주말에 등산을 하___ 해요.",
+              "text": "저는 주말에 등산을 하___ 해요.",
+              "options": [
+                "려고",
+                "으려고",
+                "러",
+                "는데"
+              ],
+              "answer": "려고",
+              "explain": "하다 finisce per vocale: 하 + -려고 하다 → 하려고 해요 «ho intenzione di fare un'escursione nel fine settimana»."
+            },
+            {
+              "id": "leg-03-e4",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 먹다: 저는 이제 밥을 ___ 해요.",
+              "hint": "먹다 finisce per consonante: davanti a -려고 serve 으.",
+              "answer": "먹으려고",
+              "explain": "먹다 → 먹으려고 해요 «adesso ho intenzione di mangiare»."
+            },
+            {
+              "id": "leg-03-e5",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «Studio coreano per lavorare in Corea.»",
+              "words": [
+                "한국에서",
+                "일하려고",
+                "한국어를",
+                "공부해요"
+              ],
+              "answer": "한국에서 일하려고 한국어를 공부해요",
+              "explain": "일하다 + -려고: lo scopo dello studio. Il soggetto è lo stesso in tutte e due le parti."
+            },
+            {
+              "id": "leg-03-e6",
+              "type": "reading_mcq",
+              "prompt": "Quale frase è corretta?",
+              "options": [
+                "밥을 먹으려고 식당에 가세요.",
+                "밥을 먹으러 식당에 가세요.",
+                "밥을 먹으려고 식당에 갑시다.",
+                "밥을 먹을려고 식당에 가세요."
+              ],
+              "answer": "밥을 먹으러 식당에 가세요.",
+              "explain": "-려고 non può stare sotto un ordine o un invito: con 가세요 e 갑시다 serve -(으)러 + movimento. 먹을려고 è anche una forma sbagliata: si dice 먹으려고."
+            },
+            {
+              "id": "leg-03-e7",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "의도",
+                  "it": "intenzione"
+                },
+                {
+                  "ko": "목적",
+                  "it": "scopo"
+                },
+                {
+                  "ko": "계획",
+                  "it": "piano"
+                },
+                {
+                  "ko": "약속",
+                  "it": "appuntamento"
+                },
+                {
+                  "ko": "유학",
+                  "it": "studio all'estero"
+                }
+              ],
+              "from": "ko"
+            }
+          ]
+        },
+        {
+          "id": "leg-04",
+          "slug": "come-ci-si-arriva",
+          "title": "Come ci si ritrova a farlo",
+          "titleKo": "변화와 계기",
+          "kind": "grammar",
+          "goal": "Raccontare un cambiamento prodotto dalle circostanze con -게 되다, distinguendolo dalla decisione (-기로 하다) e dal cambiamento degli aggettivi (-아/어지다).",
+          "durationMin": 30,
+          "points": [
+            "-게 되다 si attacca alla radice del verbo e dice che si arriva a fare qualcosa o ci si ritrova in una situazione, spesso per circostanze e non per scelta: 이사하게 됐어요.",
+            "Il tempo e il rispetto stanno su 되다: 가게 됐어요, 가게 될 거예요. «갔게 됐어요» è sbagliato.",
+            "Con gli aggettivi non si usa -게 되다 ma -아/어지다: 날씨가 좋아졌어요, non «좋게 됐어요»; 예뻐졌어요, non «예쁘게 됐어요».",
+            "Confronto con -기로 하다, che mette in primo piano la mia decisione: 이사하기로 했어요 «ho deciso di traslocare» contro 이사하게 됐어요 «mi sono ritrovato a traslocare».",
+            "Non confondere -게 되다 con -게 하다, che significa «far fare a qualcun altro»: 엄마가 동생에게 청소를 하게 했어요.",
+            "-ㄹ 수 있게 되다 dice che si è diventati capaci di fare qualcosa: 운전할 수 있게 됐어요.",
+            "Nelle comunicazioni formali -게 되었습니다 ammorbidisce la notizia: 회사를 그만두게 되었습니다 «ho lasciato l'azienda»."
+          ],
+          "vocab": [
+            {
+              "ko": "변화",
+              "it": "cambiamento",
+              "rr": "byeonhwa"
+            },
+            {
+              "ko": "계기",
+              "it": "occasione, motivo",
+              "rr": "gyegi"
+            },
+            {
+              "ko": "이사",
+              "it": "trasloco",
+              "rr": "isa"
+            },
+            {
+              "ko": "취직",
+              "it": "assunzione, trovare lavoro",
+              "rr": "chwijik"
+            },
+            {
+              "ko": "결혼",
+              "it": "matrimonio",
+              "rr": "gyeolhon"
+            },
+            {
+              "ko": "졸업",
+              "it": "diploma, fine degli studi",
+              "rr": "joreop"
+            },
+            {
+              "ko": "운전",
+              "it": "guida",
+              "rr": "unjeon"
+            },
+            {
+              "ko": "회사",
+              "it": "azienda",
+              "rr": "hoesa"
+            },
+            {
+              "ko": "그만두다",
+              "it": "lasciare, smettere",
+              "rr": "geumanduda"
+            },
+            {
+              "ko": "관심",
+              "it": "interesse",
+              "rr": "gwansim"
+            }
+          ],
+          "passages": [
+            {
+              "title": "어떻게 여기까지 왔을까요?",
+              "lines": [
+                "저는 원래 이탈리아에서 요리사로 일했어요.",
+                "한국 음식을 좋아하게 되면서 한국에 관심을 가지게 됐어요.",
+                "작년에는 한국어를 배우게 됐어요.",
+                "지금은 한국 회사에서 일하게 됐습니다.",
+                "앞으로도 한국에서 계속 일하게 될 거예요."
+              ],
+              "gloss": [
+                {
+                  "ko": "원래",
+                  "it": "in origine, all'inizio",
+                  "rr": "wollae"
+                },
+                {
+                  "ko": "요리사",
+                  "it": "cuoco",
+                  "rr": "yorisa"
+                },
+                {
+                  "ko": "관심을 가지다",
+                  "it": "interessarsi",
+                  "rr": "gwansimeul gajida"
+                },
+                {
+                  "ko": "계속",
+                  "it": "continuare, sempre",
+                  "rr": "gyesok"
+                }
+              ],
+              "translation": "In origine lavoravo come cuoco in Italia. Man mano che ho cominciato ad amare il cibo coreano, mi sono interessato alla Corea. L'anno scorso sono arrivato a studiare il coreano. Ora sono arrivato a lavorare in un'azienda coreana. Anche in futuro continuerò a lavorare in Corea."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-04-e1",
+              "type": "reading_mcq",
+              "prompt": "«이사하게 됐어요» significa…",
+              "options": [
+                "Mi sono ritrovato a traslocare, per circostanze.",
+                "Ho deciso di traslocare.",
+                "Voglio traslocare.",
+                "Ho traslocato e sono tornato."
+              ],
+              "answer": "Mi sono ritrovato a traslocare, per circostanze.",
+              "explain": "-게 되다 presenta il cambiamento come conseguenza delle circostanze, non come una decisione presa: per la decisione ci sarebbe -기로 했어요."
+            },
+            {
+              "id": "leg-04-e2",
+              "type": "fill_blank",
+              "prompt": "Completa: 한국 음식을 좋아하___ 됐어요.",
+              "text": "한국 음식을 좋아하___ 됐어요.",
+              "options": [
+                "게",
+                "아",
+                "어",
+                "지"
+              ],
+              "answer": "게",
+              "explain": "좋아하다 è un verbo: il cambiamento si esprime con -게 되다 → 좋아하게 됐어요 «sono arrivato ad amare il cibo coreano»."
+            },
+            {
+              "id": "leg-04-e3",
+              "type": "fill_blank",
+              "prompt": "Completa: 날씨가 따뜻해___요.",
+              "text": "날씨가 따뜻해___요.",
+              "options": [
+                "졌",
+                "게 됐",
+                "지",
+                "았"
+              ],
+              "answer": "졌",
+              "explain": "따뜻하다 è un aggettivo: il cambiamento si fa con -아/어지다 → 따뜻해졌어요 «il tempo è diventato mite»."
+            },
+            {
+              "id": "leg-04-e4",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 오다: 저는 작년에 한국에 ___.",
+              "hint": "«Sono arrivato a venire in Corea»: verbo + -게 되다, al passato.",
+              "answer": "오게 됐어요",
+              "explain": "오다 + 게 되다 → 오게 됐어요. Il passato sta su 되다, non su 오다."
+            },
+            {
+              "id": "leg-04-e5",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «Alla fine sono finito per lavorare in un'azienda coreana.»",
+              "words": [
+                "결국",
+                "한국",
+                "회사에서",
+                "일하게",
+                "됐어요"
+              ],
+              "answer": "결국 한국 회사에서 일하게 됐어요",
+              "explain": "일하게 됐어요: non «ho deciso di lavorare», ma «sono arrivato a lavorare» per come sono andate le cose."
+            },
+            {
+              "id": "leg-04-e6",
+              "type": "reading_mcq",
+              "prompt": "Quale frase è corretta?",
+              "options": [
+                "날씨가 좋게 됐어요.",
+                "날씨가 좋아졌어요.",
+                "날씨가 좋아하게 됐어요.",
+                "날씨가 좋게 했어요."
+              ],
+              "answer": "날씨가 좋아졌어요.",
+              "explain": "좋다 è un aggettivo: il cambiamento si fa con -아/어지다 → 좋아졌어요. -게 되다 vuole un verbo."
+            },
+            {
+              "id": "leg-04-e7",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "변화",
+                  "it": "cambiamento"
+                },
+                {
+                  "ko": "계기",
+                  "it": "occasione"
+                },
+                {
+                  "ko": "이사",
+                  "it": "trasloco"
+                },
+                {
+                  "ko": "취직",
+                  "it": "trovare lavoro"
+                },
+                {
+                  "ko": "졸업",
+                  "it": "fine degli studi"
+                }
+              ],
+              "from": "ko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg-u3",
+      "title": "Prima, e allora",
+      "purpose": "Lasciare pronto ciò che servirà dopo e raccontare un passato che non c'è più.",
+      "lessons": [
+        {
+          "id": "leg-05",
+          "slug": "fatto-e-lasciato",
+          "title": "Fatto, e lasciato così",
+          "titleKo": "미리 해 두다",
+          "kind": "grammar",
+          "goal": "Dire che un'azione è stata fatta e il suo risultato resta, o che è stata preparata in anticipo, con -아/어 놓다 e -아/어 두다.",
+          "durationMin": 30,
+          "points": [
+            "-아/어 놓다 dice che l'azione è stata compiuta e il risultato resta: 창문을 열어 놓았어요 «ho aperto la finestra e l'ho lasciata aperta».",
+            "-아/어 두다 dice che qualcosa è stato fatto in anticipo, per averlo pronto: 내일 먹을 반찬을 미리 만들어 두었어요.",
+            "Spesso si possono scambiare; 놓다 mette in luce lo stato che resta, 두다 la preparazione per un uso futuro (기억해 두세요 «tienilo a mente»).",
+            "Si attaccano ai verbi d'azione, non agli aggettivi: 문을 열어 놓다, non «예뻐 놓다».",
+            "Nel parlato 놓았어요 diventa 놨어요 e 두었어요 diventa 뒀어요; nello scritto restano le forme piene.",
+            "Non confondere con -아/어 있다, che descrive solo lo stato e non dice chi ha agito: 문이 열려 있어요 «la porta è aperta» contro 제가 문을 열어 놓았어요.",
+            "Attenzione a 버리다: -아/어 버리다 dice che l'azione è finita e non resta niente; -아/어 놓다 e -아/어 두다 dicono che il risultato è lì, pronto."
+          ],
+          "vocab": [
+            {
+              "ko": "준비",
+              "it": "preparazione",
+              "rr": "junbi"
+            },
+            {
+              "ko": "미리",
+              "it": "in anticipo",
+              "rr": "miri"
+            },
+            {
+              "ko": "벌써",
+              "it": "già",
+              "rr": "beolsseo"
+            },
+            {
+              "ko": "아직",
+              "it": "ancora",
+              "rr": "ajik"
+            },
+            {
+              "ko": "불",
+              "it": "luce, fuoco",
+              "rr": "bul"
+            },
+            {
+              "ko": "창문",
+              "it": "finestra",
+              "rr": "changmun"
+            },
+            {
+              "ko": "서류",
+              "it": "documenti",
+              "rr": "seoryu"
+            },
+            {
+              "ko": "냉장고",
+              "it": "frigorifero",
+              "rr": "naengjanggo"
+            },
+            {
+              "ko": "손님",
+              "it": "ospite, cliente",
+              "rr": "sonnim"
+            },
+            {
+              "ko": "청소",
+              "it": "pulizia",
+              "rr": "cheongso"
+            }
+          ],
+          "passages": [
+            {
+              "title": "손님 오기 전에",
+              "lines": [
+                "내일 친구들이 집에 오는데 방을 미리 청소해 놓았어요.",
+                "냉장고에 음식을 넣어 두었어요.",
+                "창문을 열어 놓아서 방이 시원해요.",
+                "먹을 케이크도 벌써 사 두었어요.",
+                "손님이 오기 전에 불을 다 켜 두세요."
+              ],
+              "gloss": [
+                {
+                  "ko": "손님",
+                  "it": "ospite",
+                  "rr": "sonnim"
+                },
+                {
+                  "ko": "넣다",
+                  "it": "mettere dentro",
+                  "rr": "neota"
+                },
+                {
+                  "ko": "시원하다",
+                  "it": "essere fresco",
+                  "rr": "siwonhada"
+                },
+                {
+                  "ko": "케이크",
+                  "it": "torta",
+                  "rr": "keikeu"
+                },
+                {
+                  "ko": "켜다",
+                  "it": "accendere",
+                  "rr": "kyeoda"
+                }
+              ],
+              "translation": "Domani vengono degli amici a casa, così ho già pulito la stanza. Ho messo il cibo in frigorifero. Ho lasciato la finestra aperta e la stanza è fresca. Ho anche già comprato la torta da mangiare. Prima che arrivino gli ospiti, lascia accese tutte le luci."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-05-e1",
+              "type": "reading_mcq",
+              "prompt": "«창문을 열어 놓았어요»: che cosa aggiunge 놓다?",
+              "options": [
+                "Che l'azione è stata fatta e il risultato resta.",
+                "Che l'azione è stata fatta e poi annullata.",
+                "Che l'azione è solo immaginata.",
+                "Che la finestra si è aperta da sola."
+              ],
+              "answer": "Che l'azione è stata fatta e il risultato resta.",
+              "explain": "-아/어 놓다 dice che ho aperto la finestra e l'ho lasciata aperta: l'azione compiuta resta nello stato che ha prodotto."
+            },
+            {
+              "id": "leg-05-e2",
+              "type": "fill_blank",
+              "prompt": "Completa: 문이 열려 ___.",
+              "text": "문이 열려 ___.",
+              "options": [
+                "있어요",
+                "놓았어요",
+                "두었어요",
+                "됐어요"
+              ],
+              "answer": "있어요",
+              "explain": "Con -아/어 있다 si descrive lo stato, senza dire chi ha aperto la porta: 문이 열려 있어요 «la porta è aperta»."
+            },
+            {
+              "id": "leg-05-e3",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 두다 al passato: 저는 표를 미리 예약해 ___.",
+              "hint": "예약하다 + -아/어 두다, al passato.",
+              "answer": "두었어요",
+              "explain": "예약해 두었어요: ho prenotato il biglietto in anticipo, così è pronto. Nel parlato si sente anche 예약해 뒀어요."
+            },
+            {
+              "id": "leg-05-e4",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 놓다 al passato: 저는 불을 켜 ___.",
+              "hint": "켜다 + -아/어 놓다, al passato.",
+              "answer": "놓았어요",
+              "explain": "켜 놓았어요: ho acceso la luce e l'ho lasciata accesa. Nel parlato si sente anche 켜 놨어요."
+            },
+            {
+              "id": "leg-05-e5",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «Ho preparato in anticipo i documenti per la riunione.»",
+              "words": [
+                "회의",
+                "서류를",
+                "미리",
+                "준비해",
+                "두었어요"
+              ],
+              "answer": "회의 서류를 미리 준비해 두었어요",
+              "explain": "준비해 두었어요: i documenti sono pronti per quando serviranno, ed è questo che aggiunge 두다."
+            },
+            {
+              "id": "leg-05-e6",
+              "type": "reading_mcq",
+              "prompt": "Quale spiegazione è giusta?",
+              "options": [
+                "문이 열려 있어요 = qualcuno ha aperto la porta; 문을 열어 놓았어요 = la porta è aperta e basta.",
+                "문이 열려 있어요 = la porta è aperta (stato); 문을 열어 놓았어요 = l'ho aperta io e l'ho lasciata così.",
+                "Le due frasi sono identiche.",
+                "문을 열어 놓았어요 = la porta è chiusa."
+              ],
+              "answer": "문이 열려 있어요 = la porta è aperta (stato); 문을 열어 놓았어요 = l'ho aperta io e l'ho lasciata così.",
+              "explain": "-아/어 있다 descrive lo stato; -아/어 놓다 dice che qualcuno ha compiuto l'azione e il risultato è rimasto."
+            },
+            {
+              "id": "leg-05-e7",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "창문을 열어 놓았어요.",
+              "answer": "창문을 열어 놓았어요."
+            }
+          ]
+        },
+        {
+          "id": "leg-06",
+          "slug": "quello-di-allora",
+          "title": "Quello di allora",
+          "titleKo": "회상: -았/었던",
+          "kind": "grammar",
+          "goal": "Raccontare un passato che non c'è più con -았/었던, distinguendolo da -던 e dal semplice -(으)ㄴ.",
+          "durationMin": 30,
+          "points": [
+            "-았/었던 descrive una cosa che era vera allora e che ora non lo è più: 어릴 때 좋아했던 만화예요 «è il fumetto che mi piaceva da bambino».",
+            "Si forma con -았/었 + 던: 가다 → 갔던, 좋다 → 좋았던, 유명하다 → 유명했던; con i nomi 이었던 / 였던: 학생이었던 시절.",
+            "Confronto con -(으)ㄴ, che dice solo che l'azione è finita: 먹은 사과 «la mela che ho mangiato»; 먹었던 사과 «la mela che avevo mangiato allora».",
+            "Confronto con -던, che lascia la scena aperta — abituale, in corso o interrotta: 살던 집 «la casa dove vivevo», 마시던 커피 «il caffè che stavo bevendo».",
+            "-았/었던 è un modificante: sta sempre davanti a un nome e non chiude la frase. «그 사람은 유명했던» da solo non è una frase.",
+            "La ㄹ non cade davanti a -던: 살다 → 살던, 만들다 → 만들던; con -았/었던: 살았던, 만들었던.",
+            "Compare spesso con 옛날에, 어릴 때, 한때, 예전에: parole che chiudono un'epoca e preparano il ricordo."
+          ],
+          "vocab": [
+            {
+              "ko": "회상",
+              "it": "ricordo, rievocazione",
+              "rr": "hoesang"
+            },
+            {
+              "ko": "추억",
+              "it": "ricordo, memoria",
+              "rr": "chueok"
+            },
+            {
+              "ko": "옛날",
+              "it": "i tempi passati",
+              "rr": "yennal"
+            },
+            {
+              "ko": "한때",
+              "it": "un tempo",
+              "rr": "hanttae"
+            },
+            {
+              "ko": "고향",
+              "it": "città natale",
+              "rr": "gohyang"
+            },
+            {
+              "ko": "어릴 때",
+              "it": "da bambino",
+              "rr": "eoril ttae"
+            },
+            {
+              "ko": "유명하다",
+              "it": "essere famoso",
+              "rr": "yumyeonghada"
+            },
+            {
+              "ko": "기억",
+              "it": "ricordo, memoria",
+              "rr": "gieok"
+            },
+            {
+              "ko": "사진",
+              "it": "fotografia",
+              "rr": "sajin"
+            },
+            {
+              "ko": "그때",
+              "it": "allora, in quel momento",
+              "rr": "geuttae"
+            }
+          ],
+          "passages": [
+            {
+              "title": "고향의 기억",
+              "lines": [
+                "제 고향은 작은 바닷가 마을이에요.",
+                "어릴 때 자주 갔던 바다가 아직도 그대로예요.",
+                "그때 마을에는 아주 유명했던 식당이 하나 있었어요.",
+                "지금은 그 식당이 없어졌지만, 그 맛은 아직 기억나요.",
+                "제가 학생이었던 시절이 자주 떠올라요."
+              ],
+              "gloss": [
+                {
+                  "ko": "고향",
+                  "it": "città natale",
+                  "rr": "gohyang"
+                },
+                {
+                  "ko": "바닷가",
+                  "it": "riva del mare",
+                  "rr": "badatga"
+                },
+                {
+                  "ko": "마을",
+                  "it": "villaggio",
+                  "rr": "maeul"
+                },
+                {
+                  "ko": "그대로",
+                  "it": "così com'era",
+                  "rr": "geudaero"
+                },
+                {
+                  "ko": "떠오르다",
+                  "it": "affiorare alla mente",
+                  "rr": "tteooreuda"
+                }
+              ],
+              "translation": "La mia città natale è un piccolo paese sul mare. Il mare dove andavo spesso da bambino è ancora com'era. Allora nel paese c'era un ristorante molto famoso. Ora quel ristorante non c'è più, ma il suo sapore me lo ricordo ancora. Mi tornano spesso in mente gli anni in cui ero studente."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "leg-06-e1",
+              "type": "reading_mcq",
+              "prompt": "«어릴 때 좋아했던 만화예요»: che cosa dice -았던?",
+              "options": [
+                "Che il fumetto piaceva allora e ora non più.",
+                "Che il fumetto piace ancora.",
+                "Che il fumetto piacerà in futuro.",
+                "Che non è mai piaciuto."
+              ],
+              "answer": "Che il fumetto piaceva allora e ora non più.",
+              "explain": "-았/었던 chiude un'epoca: il gusto era vero allora e il presente è diverso. Per un gusto ancora attuale si direbbe 좋아하는 만화."
+            },
+            {
+              "id": "leg-06-e2",
+              "type": "fill_blank",
+              "prompt": "Completa con la forma che dice «un cantante che allora era famoso»: 옛날에 유명하___ 가수를 만났어요.",
+              "text": "옛날에 유명하___ 가수를 만났어요.",
+              "options": [
+                "했던",
+                "한",
+                "하는",
+                "할"
+              ],
+              "answer": "했던",
+              "explain": "유명하다 + -았/었던 → 유명했던: era famoso in quel periodo e il ricordo è chiuso lì. 유명한 descriverebbe invece un cantante famoso ancora adesso."
+            },
+            {
+              "id": "leg-06-e3",
+              "type": "fill_blank",
+              "prompt": "Completa: 그는 한때 세계 최고___ 선수예요.",
+              "text": "그는 한때 세계 최고___ 선수예요.",
+              "options": [
+                "였던",
+                "인",
+                "은",
+                "는"
+              ],
+              "answer": "였던",
+              "explain": "Con un nome si usa 이었던 / 였던: 최고였던 선수 «il giocatore che allora era il migliore»."
+            },
+            {
+              "id": "leg-06-e4",
+              "type": "type_hangul",
+              "prompt": "Completa con la forma corretta di 놀다: 어릴 때 자주 ___ 놀이터가 아직 있어요.",
+              "hint": "La ㄹ non cade davanti a -던.",
+              "answer": "놀던",
+              "explain": "놀다 → 놀던: il parco giochi dove giocavo spesso da bambino. Davanti a -던 la ㄹ resta."
+            },
+            {
+              "id": "leg-06-e5",
+              "type": "order_words",
+              "prompt": "Ricostruisci la frase: «Quella canzone è quella che ascoltavo spesso da bambino.»",
+              "words": [
+                "저",
+                "노래는",
+                "제가",
+                "어릴",
+                "때",
+                "자주",
+                "듣던",
+                "노래예요"
+              ],
+              "answer": "저 노래는 제가 어릴 때 자주 듣던 노래예요",
+              "explain": "듣던 노래: la canzone che ascoltavo allora, con la scena del ricordo ancora aperta."
+            },
+            {
+              "id": "leg-06-e6",
+              "type": "match_pairs",
+              "prompt": "Collega ogni forma al suo significato.",
+              "pairs": [
+                {
+                  "ko": "먹은 사과",
+                  "it": "la mela che ho mangiato (azione conclusa)"
+                },
+                {
+                  "ko": "먹던 사과",
+                  "it": "la mela che stavo mangiando (interrotta)"
+                },
+                {
+                  "ko": "먹었던 사과",
+                  "it": "la mela che avevo mangiato allora (non più)"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "leg-06-e7",
+              "type": "reading_mcq",
+              "prompt": "Quale forma descrive una cosa che non è più vera?",
+              "options": [
+                "좋아하는 만화",
+                "좋아한 만화",
+                "좋아했던 만화",
+                "좋아할 만화"
+              ],
+              "answer": "좋아했던 만화",
+              "explain": "좋아했던 è l'unica che dice «piaceva allora» e chiude quel tempo; 좋아하는 dice che piace ancora."
+            },
+            {
+              "id": "leg-06-e8",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어릴 때 자주 갔던 바다가 아직도 그대로예요.",
+              "answer": "어릴 때 자주 갔던 바다가 아직도 그대로예요."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

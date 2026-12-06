@@ -493,6 +493,15 @@ e notizie, la concessione con -기는 하지만/-는데도/-더라도, le sfumat
 l'ipotesi mancata di -았/었더라면. Ogni lezione ha una spiegazione in italiano,
 esempi verificati, otto o nove esercizi e, dove serve, un brano da leggere.
 
+Il corso `legami` (B1) è il passo che segue a `discorsi`: là si impara a unire
+due frasi, qui a metterle in prospettiva. -는데 / -(으)ㄴ데 per lo sfondo e il
+contrasto, -더니 e -았/었더니 per ciò che si è visto e ciò che si è fatto,
+-(으)려고 하다 e -(으)려고 per l'intenzione e lo scopo (con -(으)러 quando il
+verbo principale è un movimento), -게 되다 per il cambiamento che arriva dalle
+circostanze, -아/어 놓다 e -아/어 두다 per ciò che si lascia pronto, -았/었던 per
+il passato che non c'è più. Sei lezioni, ciascuna con un brano e sette o otto
+esercizi, e tre consegne del quaderno.
+
 Il corso `insidie` (B1) è quello che corregge l'italiano dentro il coreano: sei
 lezioni, ciascuna su un'abitudine della nostra lingua. Il soggetto che diciamo a
 ogni frase e che il coreano lascia cadere (e come si chiama qualcuno: nome + 씨,
@@ -522,9 +531,9 @@ serve, un brano con la traduzione che si apre a lezione chiusa; la pagina
 `/hanja` raccoglie tutte le famiglie in un indice cercabile e le rimette alla
 prova con dieci domande.
 
-In tutto: quindici corsi, 108 lezioni, 1246 voci di lessico, 51 brani di
-lettura, 24 dialoghi e 36 consegne di scrittura. Il dizionario consultabile
-arriva a 1393 voci perché comprende anche le parole dei gloss, che sono quelle
+In tutto: sedici corsi, 114 lezioni, 1306 voci di lessico, 57 brani di
+lettura, 24 dialoghi e 39 consegne di scrittura. Il dizionario consultabile
+arriva a 1477 voci perché comprende anche le parole dei gloss, che sono quelle
 che si incontrano leggendo.
 
 La pagina **Coniuga** (`/coniuga`) è il ponte fra il dizionario e le lezioni:

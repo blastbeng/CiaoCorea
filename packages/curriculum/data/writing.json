@@ -710,5 +710,53 @@
     ],
     "model": "민수가 내일 시험이 있다고 했어요. 그리고 저녁에 전화할 거라고 했어요.",
     "notes": "Dentro la citazione il verbo resta piano: 있다고, non 있어요라고. Il futuro diventa 전화할 거라고."
+  },
+  {
+    "id": "w-legami-01",
+    "courseSlug": "legami",
+    "lessonId": "leg-01",
+    "title": "Lo sfondo e la notizia",
+    "task": "Racconta in due frasi che cosa fai oggi e che cosa invece fa un'altra persona, usando -는데.",
+    "words": [
+      "오늘",
+      "친구"
+    ],
+    "must": [
+      "는데"
+    ],
+    "model": "저는 오늘 공부하는데 친구는 운동해요.",
+    "notes": "La prima frase è lo sfondo: io studio, e intanto l'amico fa sport. -는데 collega le due scene senza dire «ma»."
+  },
+  {
+    "id": "w-legami-02",
+    "courseSlug": "legami",
+    "lessonId": "leg-04",
+    "title": "Come è cambiato",
+    "task": "Racconta un cambiamento della tua vita con -게 되다: che cosa hai cominciato a fare, e perché è successo.",
+    "words": [
+      "작년",
+      "한국어"
+    ],
+    "must": [
+      "게 됐어요"
+    ],
+    "model": "작년에 한국어를 배우게 됐어요. 한국 친구를 만나면서 한국어에 관심이 생겼어요.",
+    "notes": "-게 되다 presenta il cambiamento come frutto delle circostanze; il tempo sta su 되다 (됐어요)."
+  },
+  {
+    "id": "w-legami-03",
+    "courseSlug": "legami",
+    "lessonId": "leg-05",
+    "title": "Prima di partire",
+    "task": "Scrivi due cose che hai preparato in anticipo per un viaggio, con -아/어 두다.",
+    "words": [
+      "여행",
+      "짐"
+    ],
+    "must": [
+      "두었어요"
+    ],
+    "model": "여행 전에 짐을 미리 싸 두었어요. 표도 예약해 두었어요.",
+    "notes": "-아/어 두다 dice che l'azione è stata fatta prima e il risultato è pronto per quando servirà."
   }
 ]
