@@ -98,6 +98,7 @@ export const NAV: NavEntry[] = [
     hint: 'Per quando una parola o una forma non torna',
     children: [
       { id: 'dizionario', label: 'Dizionario', to: '/dizionario', hint: 'Le parole del percorso, cercabili' },
+      { id: 'hanja', label: 'Hanja', to: '/hanja', hint: 'Le radici cinesi dietro le parole coreane' },
       { id: 'grammatica', label: 'Grammatica', to: '/repertorio', hint: 'Tutte le regole spiegate, in indice' },
       { id: 'coniuga', label: 'Coniuga', to: '/coniuga', hint: 'Un verbo, tutte le sue forme' },
       { id: 'analisi', label: 'Analisi', to: '/analisi', hint: 'Incolla un testo e tocca le parole' },

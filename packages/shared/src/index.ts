@@ -1023,3 +1023,5 @@ export interface ProfileResponse {
   vocabulary: { seen: number; total: number };
 }
 
+export * from './hanja';
+

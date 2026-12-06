@@ -1,0 +1,1255 @@
+{
+  "id": "hanja",
+  "slug": "hanja",
+  "title": "한자어 — Le radici delle parole",
+  "subtitle": "Una sillaba, molte parole: leggere il coreano componendolo",
+  "level": "B1",
+  "description": "Una buona parte del lessico coreano viene dal cinese: sono le parole 한자어, fatte di pezzi che tornano. Chi riconosce 학 in 학교, 학생 e 대학 non impara ogni parola da zero, ma la aggancia a qualcosa che sa già. Sei lezioni per imparare a leggere così: le famiglie più frequenti (학, 생, 국, 인, 수, 일, 시, 전, 화, 차, 문, 장, 실), i verbi in 하다 che nascono da un nome, e soprattutto l'avvertenza che una sillaba da sola non è una prova — 수 di 수영 è l'acqua, 수 di 수학 è il numero. Non si studiano i caratteri cinesi: si impara a vedere i pezzi che il coreano ha già.",
+  "units": [
+    {
+      "id": "hanja-u1",
+      "title": "Le radici che si vedono",
+      "purpose": "Riconoscere i pezzi più frequenti nelle parole che si conoscono già.",
+      "lessons": [
+        {
+          "id": "hanja-01",
+          "slug": "radice-hak-saeng",
+          "title": "학 (學) e 생 (生): studiare e vivere",
+          "titleKo": "배움과 삶",
+          "kind": "vocab",
+          "goal": "Riconoscere la radice 학 (學) e la radice 생 (生) dentro parole già note, e capire che il significato è un indizio forte ma non sempre la somma esatta dei pezzi.",
+          "durationMin": 25,
+          "points": [
+            "Una parte larghissima del lessico coreano viene dal cinese: sono le parole 한자어, fatte di sillabe che corrispondono a caratteri cinesi (한자).",
+            "Non serve saper scrivere i caratteri: serve riconoscere la sillaba e l'idea che porta. 학 è 學, «studiare»: 학교 scuola, 학생 studente, 대학 università.",
+            "Ogni sillaba di una parola cinese è un pezzo di significato: 학교 = 學 (studiare) + 校 (edificio scolastico), «il luogo dove si studia».",
+            "생 è 生, «nascere, vivere»: 생일 compleanno, 생활 vita quotidiana, 인생 vita. Lo stesso carattere copre nascita e vita condotta.",
+            "Il significato non è sempre la somma esatta dei pezzi: 생선, «pesce», è letteralmente «fresco» + «pesce», cioè pesce fresco. La radice orienta, il dizionario conferma.",
+            "Queste parole non si leggono «all'italiana»: la lettura va imparata sulla parola intera, e la romanizzazione serve solo come appoggio iniziale."
+          ],
+          "vocab": [
+            {
+              "ko": "학교",
+              "it": "scuola",
+              "rr": "hakgyo"
+            },
+            {
+              "ko": "학생",
+              "it": "studente, studentessa",
+              "rr": "haksaeng"
+            },
+            {
+              "ko": "대학",
+              "it": "università",
+              "rr": "daehak"
+            },
+            {
+              "ko": "대학생",
+              "it": "studente universitario",
+              "rr": "daehaksaeng"
+            },
+            {
+              "ko": "유학",
+              "it": "studiare all'estero",
+              "rr": "yuhak"
+            },
+            {
+              "ko": "학원",
+              "it": "istituto privato di studio",
+              "rr": "hagwon"
+            },
+            {
+              "ko": "생일",
+              "it": "compleanno",
+              "rr": "saengil"
+            },
+            {
+              "ko": "생활",
+              "it": "vita quotidiana",
+              "rr": "saenghwal"
+            },
+            {
+              "ko": "인생",
+              "it": "vita, esistenza",
+              "rr": "insaeng"
+            },
+            {
+              "ko": "생선",
+              "it": "pesce",
+              "rr": "saengseon"
+            },
+            {
+              "ko": "생수",
+              "it": "acqua in bottiglia",
+              "rr": "saengsu"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-01-e1",
+              "type": "reading_mcq",
+              "prompt": "Quale parola significa «scuola»?",
+              "options": [
+                "학교",
+                "학생",
+                "대학",
+                "학원"
+              ],
+              "answer": "학교",
+              "explain": "학교 = 學 (studiare) + 校 (edificio scolastico): la scuola. 학생 è lo studente, 대학 l'università."
+            },
+            {
+              "id": "hanja-01-e2",
+              "type": "reading_mcq",
+              "prompt": "Quale carattere dà il suono 학, «studiare, imparare»?",
+              "options": [
+                "學",
+                "生",
+                "校",
+                "國"
+              ],
+              "answer": "學",
+              "explain": "學 è «imparare»: è il carattere dietro 학교, 학생, 대학. 生 è 생 (vivere), 校 è 교 (scuola-edificio), 國 è 국 (paese)."
+            },
+            {
+              "id": "hanja-01-e3",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 학생?",
+              "answer": "studente",
+              "accept": [
+                "studente",
+                "studentessa",
+                "lo studente",
+                "la studentessa",
+                "studenti"
+              ],
+              "explain": "학생 = 學生: 學 (studiare) + 生 (persona che vive), cioè chi studia."
+            },
+            {
+              "id": "hanja-01-e4",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "학교",
+                  "it": "scuola"
+                },
+                {
+                  "ko": "학생",
+                  "it": "studente"
+                },
+                {
+                  "ko": "대학",
+                  "it": "università"
+                },
+                {
+                  "ko": "대학생",
+                  "it": "studente universitario"
+                },
+                {
+                  "ko": "생일",
+                  "it": "compleanno"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "hanja-01-e5",
+              "type": "type_hangul",
+              "prompt": "Scrivi «università»: 大 («grande») + 學 («studiare»).",
+              "hint": "Due sillabe: 대 + 학.",
+              "answer": "대학"
+            },
+            {
+              "id": "hanja-01-e6",
+              "type": "fill_blank",
+              "prompt": "Completa: «Sono uno studente».",
+              "text": "저는 ___이에요.",
+              "options": [
+                "학생",
+                "학교",
+                "생일",
+                "대학"
+              ],
+              "answer": "학생",
+              "explain": "저는 학생이에요 = «sono uno studente». 학교이에요 non vuol dire «sono una scuola»: la copula con 이에요 si usa per dire che cosa si è."
+            },
+            {
+              "id": "hanja-01-e7",
+              "type": "reading_mcq",
+              "prompt": "Perché 생선 vuol dire «pesce»?",
+              "options": [
+                "Perché 生 aggiunge «fresco»: pesce fresco, cioè pesce.",
+                "Perché 生 significa «mare».",
+                "Perché 鮮 significa «cucinato».",
+                "Perché è una parola nativa, senza hanja."
+              ],
+              "answer": "Perché 生 aggiunge «fresco»: pesce fresco, cioè pesce.",
+              "explain": "생선 = 生鮮: 生 «fresco, vivo» + 鮮 «pesce». È l'esempio del perché la radice orienta ma non si traduce a formule."
+            }
+          ]
+        },
+        {
+          "id": "hanja-02",
+          "slug": "radice-guk-in",
+          "title": "국 (國) e 인 (人): paesi e persone",
+          "titleKo": "나라와 사람",
+          "kind": "vocab",
+          "goal": "Comporre i nomi dei paesi con 국 e le persone che ne vengono con 인, e leggere parole astratte come 인구 e 인기 senza doverle imparare da zero.",
+          "durationMin": 25,
+          "points": [
+            "국 è 國, «paese»: 한국 Corea, 미국 Stati Uniti, 외국 estero. I nomi dei paesi finiscono quasi sempre con questo carattere.",
+            "인 è 人, «persona»: paese + 人 dà la nazionalità. 한국인 un coreano, 미국인 un americano, 외국인 uno straniero.",
+            "Le parole lunghe si leggono a strati: 외국인 = 外 (fuori) + 國 (paese) + 人 (persona), «persona di un paese esterno».",
+            "국가 è «nazione, Stato» (國 + 家, «casa»): la stessa radice in un registro più formale.",
+            "인 ricompare in parole astratte: 인구 popolazione (人口, «bocche del paese»), 인기 popolarità (人氣), 인간 essere umano (人間).",
+            "Il carattere tradizionale è 國. La forma 国 è giapponese: in coreano non si usa, e non serve scriverla."
+          ],
+          "vocab": [
+            {
+              "ko": "한국",
+              "it": "Corea",
+              "rr": "hanguk"
+            },
+            {
+              "ko": "미국",
+              "it": "Stati Uniti",
+              "rr": "miguk"
+            },
+            {
+              "ko": "외국",
+              "it": "estero, paese straniero",
+              "rr": "oeguk"
+            },
+            {
+              "ko": "외국인",
+              "it": "straniero, straniera",
+              "rr": "oegugin"
+            },
+            {
+              "ko": "한국인",
+              "it": "coreano, coreana (persona)",
+              "rr": "hangugin"
+            },
+            {
+              "ko": "국가",
+              "it": "nazione, Stato",
+              "rr": "gukga"
+            },
+            {
+              "ko": "국어",
+              "it": "lingua nazionale (il coreano)",
+              "rr": "gugeo"
+            },
+            {
+              "ko": "국기",
+              "it": "bandiera nazionale",
+              "rr": "gukgi"
+            },
+            {
+              "ko": "인구",
+              "it": "popolazione",
+              "rr": "ingu"
+            },
+            {
+              "ko": "개인",
+              "it": "individuo, privato",
+              "rr": "gaein"
+            },
+            {
+              "ko": "인기",
+              "it": "popolarità",
+              "rr": "ingi"
+            },
+            {
+              "ko": "인간",
+              "it": "essere umano",
+              "rr": "ingan"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-02-e1",
+              "type": "reading_mcq",
+              "prompt": "Come si dice «straniero» (una persona)?",
+              "options": [
+                "외국인",
+                "한국인",
+                "외국",
+                "국가"
+              ],
+              "answer": "외국인",
+              "explain": "외국인 = 外國人: 外 fuori + 國 paese + 人 persona. 외국 è solo «l'estero», senza la persona."
+            },
+            {
+              "id": "hanja-02-e2",
+              "type": "reading_mcq",
+              "prompt": "Quale parola significa «lingua nazionale», cioè il coreano per i coreani?",
+              "options": [
+                "국어",
+                "국기",
+                "국가",
+                "한국"
+              ],
+              "answer": "국어",
+              "explain": "국어 = 國語: 國 paese + 語 lingua. 국기 è la bandiera (旗), 국가 la nazione."
+            },
+            {
+              "id": "hanja-02-e3",
+              "type": "type_hangul",
+              "prompt": "Scrivi «Corea».",
+              "hint": "Due sillabe, la seconda è 국 (國).",
+              "answer": "한국"
+            },
+            {
+              "id": "hanja-02-e4",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "한국",
+                  "it": "Corea"
+                },
+                {
+                  "ko": "미국",
+                  "it": "Stati Uniti"
+                },
+                {
+                  "ko": "외국",
+                  "it": "estero"
+                },
+                {
+                  "ko": "국기",
+                  "it": "bandiera nazionale"
+                },
+                {
+                  "ko": "인구",
+                  "it": "popolazione"
+                },
+                {
+                  "ko": "인기",
+                  "it": "popolarità"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "hanja-02-e5",
+              "type": "fill_blank",
+              "prompt": "Completa: «Sono uno straniero».",
+              "text": "저는 ___이에요.",
+              "options": [
+                "외국인",
+                "한국인",
+                "인구",
+                "국가"
+              ],
+              "answer": "외국인",
+              "explain": "저는 외국인이에요 = «sono uno straniero». La persona è 외국인; 외국 da solo è il paese straniero."
+            },
+            {
+              "id": "hanja-02-e6",
+              "type": "reading_mcq",
+              "prompt": "한국인 è…",
+              "options": [
+                "una persona coreana",
+                "la Corea",
+                "la lingua coreana",
+                "la bandiera coreana"
+              ],
+              "answer": "una persona coreana",
+              "explain": "한국 + 인 (人): la persona. Il paese è 한국, la lingua 국어, la bandiera 국기."
+            },
+            {
+              "id": "hanja-02-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 국가?",
+              "answer": "nazione",
+              "accept": [
+                "nazione",
+                "stato",
+                "lo stato",
+                "la nazione",
+                "stato nazionale"
+              ],
+              "explain": "국가 = 國家: 國 paese + 家 casa/famiglia. È la nazione come istituzione, più formale di 나라."
+            }
+          ]
+        },
+        {
+          "id": "hanja-03",
+          "slug": "radice-su-il-si",
+          "title": "수 (水), 일 (日), 시 (時): acqua, giorni e tempo",
+          "titleKo": "물과 날과 때",
+          "kind": "vocab",
+          "goal": "Riconoscere le radici dell'acqua, del giorno e del tempo, e incontrare il primo caso in cui la stessa sillaba viene da un carattere diverso.",
+          "durationMin": 28,
+          "points": [
+            "수 è 水, «acqua»: 수영 nuoto, 수도 acquedotto, 홍수 alluvione, 음료수 bevanda (飮料水, «acqua da bere»).",
+            "Ma 수학, «matematica», è 數學: il suo 수 è 數, «numero». Stessa sillaba, carattere diverso — ed è il primo avvertimento serio di questa strada.",
+            "일 è 日, «giorno, sole»: 일요일 domenica, 일기 diario, 휴일 giorno festivo, 매일 ogni giorno.",
+            "일 si legge anche 一, «uno»: 일월 è gennaio (一月). Il carattere, non la sillaba, dice quale dei due significati.",
+            "시 è 時, «tempo, ora»: 시간 tempo, 시계 orologio, 동시 contemporaneamente. 시장, «mercato», è invece 市場, con 市 «mercato, città».",
+            "La regola pratica: la sillaba restringe il campo, la parola intera decide. Chi vede 수영 sa che è acqua; chi vede 수학 deve ricordarsi del numero."
+          ],
+          "vocab": [
+            {
+              "ko": "수영",
+              "it": "nuoto",
+              "rr": "suyeong"
+            },
+            {
+              "ko": "수도",
+              "it": "acquedotto, acqua corrente",
+              "rr": "sudo"
+            },
+            {
+              "ko": "홍수",
+              "it": "alluvione",
+              "rr": "hongsu"
+            },
+            {
+              "ko": "음료수",
+              "it": "bevanda",
+              "rr": "eumnyosu"
+            },
+            {
+              "ko": "수학",
+              "it": "matematica",
+              "rr": "suhak"
+            },
+            {
+              "ko": "일요일",
+              "it": "domenica",
+              "rr": "iryoil"
+            },
+            {
+              "ko": "일기",
+              "it": "diario",
+              "rr": "ilgi"
+            },
+            {
+              "ko": "휴일",
+              "it": "giorno festivo",
+              "rr": "hyuil"
+            },
+            {
+              "ko": "매일",
+              "it": "ogni giorno",
+              "rr": "maeil"
+            },
+            {
+              "ko": "시간",
+              "it": "tempo, ora",
+              "rr": "sigan"
+            },
+            {
+              "ko": "시계",
+              "it": "orologio",
+              "rr": "sigye"
+            },
+            {
+              "ko": "시험",
+              "it": "esame, prova",
+              "rr": "siheom"
+            },
+            {
+              "ko": "동시",
+              "it": "contemporaneamente",
+              "rr": "dongsi"
+            },
+            {
+              "ko": "일월",
+              "it": "gennaio",
+              "rr": "irwol"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-03-e1",
+              "type": "reading_mcq",
+              "prompt": "Quale parola contiene 水, «acqua»?",
+              "options": [
+                "수영",
+                "수학",
+                "시간",
+                "시험"
+              ],
+              "answer": "수영",
+              "explain": "수영 = 水泳: 水 acqua + 泳 nuotare. 수학 è 數學, con 數 «numero»."
+            },
+            {
+              "id": "hanja-03-e2",
+              "type": "reading_mcq",
+              "prompt": "Perché 수학 non appartiene alla famiglia dell'acqua?",
+              "options": [
+                "Perché il suo 수 è 數, «numero».",
+                "Perché è una parola nativa senza hanja.",
+                "Perché 學 significa «acqua».",
+                "Perché si legge in modo diverso da 수영."
+              ],
+              "answer": "Perché il suo 수 è 數, «numero».",
+              "explain": "수학 = 數學: 數 numero + 學 studio, «studio dei numeri». La sillaba è la stessa, il carattere no."
+            },
+            {
+              "id": "hanja-03-e3",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "수영",
+                  "it": "nuoto"
+                },
+                {
+                  "ko": "수도",
+                  "it": "acquedotto"
+                },
+                {
+                  "ko": "홍수",
+                  "it": "alluvione"
+                },
+                {
+                  "ko": "시간",
+                  "it": "tempo, ora"
+                },
+                {
+                  "ko": "일요일",
+                  "it": "domenica"
+                },
+                {
+                  "ko": "시계",
+                  "it": "orologio"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "hanja-03-e4",
+              "type": "fill_blank",
+              "prompt": "Completa: «Oggi è domenica».",
+              "text": "오늘은 ___이에요.",
+              "options": [
+                "일요일",
+                "시간",
+                "시계",
+                "수영"
+              ],
+              "answer": "일요일",
+              "explain": "오늘은 일요일이에요 = «oggi è domenica». 일요일 finisce in consonante, quindi prende 이에요."
+            },
+            {
+              "id": "hanja-03-e5",
+              "type": "order_words",
+              "prompt": "Rimetti in ordine: «La domenica riposo a casa».",
+              "words": [
+                "일요일에는",
+                "집에서",
+                "쉬어요"
+              ],
+              "answer": "일요일에는 집에서 쉬어요",
+              "explain": "일요일에는 = «per quanto riguarda la domenica», 집에서 = «a casa», 쉬어요 = «riposo»."
+            },
+            {
+              "id": "hanja-03-e6",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 홍수?",
+              "answer": "alluvione",
+              "accept": [
+                "alluvione",
+                "inondazione",
+                "l'alluvione",
+                "l'inondazione",
+                "allagamento"
+              ],
+              "explain": "홍수 = 洪水: 洪 «grande acqua» + 水 acqua. È l'acqua che esce dai suoi argini."
+            },
+            {
+              "id": "hanja-03-e7",
+              "type": "type_hangul",
+              "prompt": "Scrivi «orologio»: 時 («tempo») + 計 («misura»).",
+              "hint": "Due sillabe, la prima è 시.",
+              "answer": "시계"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanja-u2",
+      "title": "Le radici della città",
+      "purpose": "Leggere insegne, luoghi e oggetti di ogni giorno componendo le parole.",
+      "lessons": [
+        {
+          "id": "hanja-04",
+          "slug": "radice-jeon-hwa",
+          "title": "전 (電) e 화 (話): elettricità e parola",
+          "titleKo": "전기와 말",
+          "kind": "vocab",
+          "goal": "Riconoscere la famiglia dell'elettricità e quella della parola, e usare la regola nome + 하다 per trasformare un nome in verbo.",
+          "durationMin": 25,
+          "points": [
+            "전 è 電, «elettricità, fulmine»: 전화 telefono, 전기 elettricità, 전자 elettronica, 전등 lampada, 전차 tram.",
+            "화 è 話, «discorso, parola»: 전화 è la «parola elettrica», 대화 una conversazione, 통화 una chiamata.",
+            "Due caratteri insieme fanno una parola nuova: 전화 = 電 + 話, «parlare a distanza con l'elettricità».",
+            "Molti nomi in hanja diventano verbi con 하다: 전화하다 telefonare, 대화하다 conversare, 회화하다 fare conversazione.",
+            "Attenzione al vicino di casa: 火 è «fuoco» e si legge 화 come 話. 화산, «vulcano», è 火山: il fuoco, non la parola.",
+            "전 si legge anche 前, «davanti, prima»: 오전 è la mattina (午前, «prima di mezzogiorno»), 오후 il pomeriggio."
+          ],
+          "vocab": [
+            {
+              "ko": "전화",
+              "it": "telefono, chiamata",
+              "rr": "jeonhwa"
+            },
+            {
+              "ko": "전화하다",
+              "it": "telefonare",
+              "rr": "jeonhwahada"
+            },
+            {
+              "ko": "전기",
+              "it": "elettricità",
+              "rr": "jeongi"
+            },
+            {
+              "ko": "전자",
+              "it": "elettronica",
+              "rr": "jeonja"
+            },
+            {
+              "ko": "전등",
+              "it": "lampada elettrica",
+              "rr": "jeondeung"
+            },
+            {
+              "ko": "전차",
+              "it": "tram elettrico",
+              "rr": "jeoncha"
+            },
+            {
+              "ko": "대화",
+              "it": "conversazione",
+              "rr": "daehwa"
+            },
+            {
+              "ko": "회화",
+              "it": "conversazione (in una lingua)",
+              "rr": "hoehwa"
+            },
+            {
+              "ko": "통화",
+              "it": "chiamata telefonica",
+              "rr": "tonghwa"
+            },
+            {
+              "ko": "동화",
+              "it": "fiaba, racconto per bambini",
+              "rr": "donghwa"
+            },
+            {
+              "ko": "화산",
+              "it": "vulcano",
+              "rr": "hwasan"
+            },
+            {
+              "ko": "오전",
+              "it": "mattina (AM)",
+              "rr": "ojeon"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-04-e1",
+              "type": "reading_mcq",
+              "prompt": "Quale parola vuol dire «telefono»?",
+              "options": [
+                "전화",
+                "전기",
+                "전자",
+                "전등"
+              ],
+              "answer": "전화",
+              "explain": "전화 = 電話: 電 elettricità + 話 parola. 전기 è l'elettricità, 전등 la lampada."
+            },
+            {
+              "id": "hanja-04-e2",
+              "type": "reading_mcq",
+              "prompt": "In 화산, «vulcano», quale carattere c'è dietro la sillaba 화?",
+              "options": [
+                "火, «fuoco»",
+                "話, «discorso»",
+                "花, «fiore»",
+                "化, «cambiamento»"
+              ],
+              "answer": "火, «fuoco»",
+              "explain": "화산 = 火山: 火 fuoco + 山 monte, «monte di fuoco». La sillaba è la stessa di 전화, il carattere no."
+            },
+            {
+              "id": "hanja-04-e3",
+              "type": "type_hangul",
+              "prompt": "Scrivi «elettricità»: 電 («elettricità») + 氣 («aria, energia»).",
+              "hint": "Due sillabe, la prima è 전.",
+              "answer": "전기"
+            },
+            {
+              "id": "hanja-04-e4",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "전화",
+                  "it": "telefono"
+                },
+                {
+                  "ko": "전등",
+                  "it": "lampada elettrica"
+                },
+                {
+                  "ko": "대화",
+                  "it": "conversazione"
+                },
+                {
+                  "ko": "통화",
+                  "it": "chiamata telefonica"
+                },
+                {
+                  "ko": "오전",
+                  "it": "mattina (AM)"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "hanja-04-e5",
+              "type": "fill_blank",
+              "prompt": "Completa: «A lezione converso con l'insegnante».",
+              "text": "수업 시간에 선생님과 ___를 해요.",
+              "options": [
+                "대화",
+                "전등",
+                "전차",
+                "화산"
+              ],
+              "answer": "대화",
+              "explain": "대화를 해요 = «faccio conversazione». 전화를 해요 sarebbe «telefono», ma con 선생님 (l'insegnante) presente è la conversazione."
+            },
+            {
+              "id": "hanja-04-e6",
+              "type": "order_words",
+              "prompt": "Rimetti in ordine: «Ieri ho telefonato a un amico».",
+              "words": [
+                "어제",
+                "친구와",
+                "전화했어요"
+              ],
+              "answer": "어제 친구와 전화했어요",
+              "explain": "전화하다 è nome + 하다: al passato diventa 전화했어요. 친구와 = «con un amico»."
+            },
+            {
+              "id": "hanja-04-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 통화?",
+              "answer": "chiamata",
+              "accept": [
+                "chiamata",
+                "telefonata",
+                "chiamata telefonica",
+                "la chiamata",
+                "la telefonata"
+              ],
+              "explain": "통화 = 通話: 通 «passare, comunicare» + 話 «parola». È la telefonata in corso, non il telefono come oggetto."
+            }
+          ]
+        },
+        {
+          "id": "hanja-05",
+          "slug": "radice-cha-mun-jang-sil",
+          "title": "차 (車), 문 (門), 장 (場), 실 (室): la città",
+          "titleKo": "거리와 방",
+          "kind": "vocab",
+          "goal": "Leggere i luoghi di ogni giorno componendo veicolo, porta, spazio e stanza, e riconoscere le poche letture che sfuggono alla regola.",
+          "durationMin": 28,
+          "points": [
+            "차 è 車, «veicolo»: 자동차 automobile, 기차 treno, 주차 parcheggio, 전차 tram.",
+            "문 è 門, «porta»: 교문 il cancello della scuola, 정문 l'ingresso principale, 출입문 la porta da cui si entra e si esce (出入, «entrare e uscire»).",
+            "장 è 場, «luogo, spazio»: 시장 mercato, 공장 fabbrica, 운동장 campo sportivo, 극장 teatro, 주차장 parcheggio.",
+            "실 è 室, «stanza»: 교실 aula, 화장실 bagno, 회의실 sala riunioni, 연습실 sala prove, 사무실 ufficio.",
+            "La testa è l'ultimo carattere: 주차장 è un 장 (un luogo) per 주차 (il parcheggiare); 화장실 è una 실 (una stanza).",
+            "Ci sono letture che sfuggono: in 자전거, «bicicletta» (自轉車), 車 si legge 거, non 차. E 지하철, «metropolitana», è 地下鐵, «ferrovia sotterranea»: un'altra famiglia ancora."
+          ],
+          "vocab": [
+            {
+              "ko": "자동차",
+              "it": "automobile",
+              "rr": "jadongcha"
+            },
+            {
+              "ko": "기차",
+              "it": "treno",
+              "rr": "gicha"
+            },
+            {
+              "ko": "주차",
+              "it": "parcheggio, sosta",
+              "rr": "jucha"
+            },
+            {
+              "ko": "자전거",
+              "it": "bicicletta",
+              "rr": "jajeongeo"
+            },
+            {
+              "ko": "지하철",
+              "it": "metropolitana",
+              "rr": "jihacheol"
+            },
+            {
+              "ko": "교문",
+              "it": "cancello della scuola",
+              "rr": "gyomun"
+            },
+            {
+              "ko": "출입문",
+              "it": "porta d'ingresso",
+              "rr": "churimmun"
+            },
+            {
+              "ko": "정문",
+              "it": "ingresso principale",
+              "rr": "jeongmun"
+            },
+            {
+              "ko": "시장",
+              "it": "mercato",
+              "rr": "sijang"
+            },
+            {
+              "ko": "공장",
+              "it": "fabbrica",
+              "rr": "gongjang"
+            },
+            {
+              "ko": "운동장",
+              "it": "campo sportivo",
+              "rr": "undongjang"
+            },
+            {
+              "ko": "극장",
+              "it": "teatro, cinema",
+              "rr": "geukjang"
+            },
+            {
+              "ko": "주차장",
+              "it": "parcheggio",
+              "rr": "juchajang"
+            },
+            {
+              "ko": "교실",
+              "it": "aula",
+              "rr": "gyosil"
+            },
+            {
+              "ko": "화장실",
+              "it": "bagno, toilette",
+              "rr": "hwajangsil"
+            },
+            {
+              "ko": "회의실",
+              "it": "sala riunioni",
+              "rr": "hoeuisil"
+            },
+            {
+              "ko": "연습실",
+              "it": "sala prove",
+              "rr": "yeonseupsil"
+            },
+            {
+              "ko": "사무실",
+              "it": "ufficio",
+              "rr": "samusil"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-05-e1",
+              "type": "reading_mcq",
+              "prompt": "Quale parola indica il mercato?",
+              "options": [
+                "시장",
+                "공장",
+                "극장",
+                "운동장"
+              ],
+              "answer": "시장",
+              "explain": "시장 = 市場: 市 «mercato, città» + 場 «luogo». 공장 è la fabbrica (工 «lavoro»), 극장 il teatro."
+            },
+            {
+              "id": "hanja-05-e2",
+              "type": "match_pairs",
+              "prompt": "Collega ogni parola al suo significato.",
+              "pairs": [
+                {
+                  "ko": "자동차",
+                  "it": "automobile"
+                },
+                {
+                  "ko": "기차",
+                  "it": "treno"
+                },
+                {
+                  "ko": "주차장",
+                  "it": "parcheggio"
+                },
+                {
+                  "ko": "교실",
+                  "it": "aula"
+                },
+                {
+                  "ko": "화장실",
+                  "it": "bagno"
+                },
+                {
+                  "ko": "회의실",
+                  "it": "sala riunioni"
+                }
+              ],
+              "from": "ko"
+            },
+            {
+              "id": "hanja-05-e3",
+              "type": "fill_blank",
+              "prompt": "Completa: «Dov'è il bagno?»",
+              "text": "화장실이 ___예요?",
+              "options": [
+                "어디",
+                "무엇",
+                "누구",
+                "언제"
+              ],
+              "answer": "어디",
+              "explain": "어디 = «dove». 무엇 è «che cosa», 누구 «chi», 언제 «quando»."
+            },
+            {
+              "id": "hanja-05-e4",
+              "type": "type_hangul",
+              "prompt": "Scrivi «metropolitana»: 地下鐵, «ferrovia sotterranea».",
+              "hint": "Tre sillabe: 지 + 하 + 철.",
+              "answer": "지하철"
+            },
+            {
+              "id": "hanja-05-e5",
+              "type": "order_words",
+              "prompt": "Rimetti in ordine: «Vado a scuola in metropolitana».",
+              "words": [
+                "지하철로",
+                "학교에",
+                "가요"
+              ],
+              "answer": "지하철로 학교에 가요",
+              "explain": "지하철로 = «con la metropolitana» (로 dopo la ㄹ finale). 학교에 = «a scuola», 가요 = «vado»."
+            },
+            {
+              "id": "hanja-05-e6",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 공장?",
+              "answer": "fabbrica",
+              "accept": [
+                "fabbrica",
+                "la fabbrica",
+                "officina",
+                "stabilimento"
+              ],
+              "explain": "공장 = 工場: 工 «lavoro» + 場 «luogo», il luogo dove si lavora e si produce."
+            },
+            {
+              "id": "hanja-05-e7",
+              "type": "reading_mcq",
+              "prompt": "자전거, «bicicletta»: perché 車 non si legge 차?",
+              "options": [
+                "Perché in questa parola 車 si legge 거: è un'eccezione da imparare.",
+                "Perché 車 non è un carattere cinese.",
+                "Perché 자전거 è una parola inglese.",
+                "Perché la prima sillaba cambia la lettura della seconda."
+              ],
+              "answer": "Perché in questa parola 車 si legge 거: è un'eccezione da imparare.",
+              "explain": "자전거 = 自轉車, ma la lettura è jajeongeo: 車 qui vale 거. Le eccezioni non si deducono, si riconoscono."
+            }
+          ]
+        },
+        {
+          "id": "hanja-06",
+          "slug": "leggere-per-radici",
+          "title": "Leggere per radici",
+          "titleKo": "어근으로 읽기",
+          "kind": "reading",
+          "goal": "Leggere un testo vero usando le radici come indizi: prima il senso della frase, poi i pezzi, e alla fine la verifica con il dizionario.",
+          "durationMin": 35,
+          "points": [
+            "La strategia è questa: leggere la frase intera, capire che cosa manca, poi guardare le radici della parola e fare una supposizione. L'ultima parola spetta al dizionario.",
+            "Una radice restringe il campo, non chiude la questione: se in un testo compare 수업, 業 («lavoro, opera») dice che è qualcosa che si fa, e il contesto dice che è la lezione.",
+            "Le parole lunghe si spezzano da destra: 주차장 è un 장, un luogo, dove si fa 주차. Prima il tipo di cosa, poi il resto.",
+            "La stessa sillaba può venire da caratteri diversi: prima di tradurre, controllare che il carattere sia quello giusto. 수영 è acqua, 수학 è numero.",
+            "Molte parole in hanja si fanno verbo con 하다: 전화하다, 사무실에서 일하다. Se il nome è chiaro, il verbo è quasi gratis.",
+            "Le radici non sostituiscono lo studio delle parole: lo rendono più leggero, perché ogni parola nuova ha qualcosa in comune con una che si conosce già."
+          ],
+          "vocab": [
+            {
+              "ko": "다니다",
+              "it": "frequentare, andare regolarmente",
+              "rr": "danida"
+            },
+            {
+              "ko": "시청역",
+              "it": "stazione di City Hall (시청 = municipio)",
+              "rr": "sicheongyeok"
+            },
+            {
+              "ko": "근처",
+              "it": "vicinanze: 근처에 = vicino a",
+              "rr": "geuncheo"
+            },
+            {
+              "ko": "교통",
+              "it": "traffico, trasporti",
+              "rr": "gyotong"
+            },
+            {
+              "ko": "편하다",
+              "it": "essere comodo, agevole",
+              "rr": "pyeonhada"
+            },
+            {
+              "ko": "수업",
+              "it": "lezione, ora di lezione",
+              "rr": "sueop"
+            },
+            {
+              "ko": "식당",
+              "it": "mensa, ristorante",
+              "rr": "sikdang"
+            },
+            {
+              "ko": "숙제",
+              "it": "compiti",
+              "rr": "sukje"
+            },
+            {
+              "ko": "도서관",
+              "it": "biblioteca",
+              "rr": "doseogwan"
+            },
+            {
+              "ko": "궁금하다",
+              "it": "essere curioso: 궁금한 것 = una cosa che vuoi sapere",
+              "rr": "gunggeumhada"
+            },
+            {
+              "ko": "멀다",
+              "it": "essere lontano",
+              "rr": "meolda"
+            },
+            {
+              "ko": "닫다",
+              "it": "chiudere",
+              "rr": "datda"
+            }
+          ],
+          "passages": [
+            {
+              "title": "우리 학교 — La nostra scuola",
+              "lines": [
+                "안녕하세요? 저는 한국어 학교에 다니는 마리오예요.",
+                "우리 학교는 시청역 근처에 있어요.",
+                "학교 앞에 지하철역이 있어서 교통이 편해요.",
+                "월요일부터 금요일까지 아침 아홉 시에 수업이 있어요.",
+                "학생들은 교실에서 한국어를 공부하고, 점심에는 학교 식당에서 밥을 먹어요.",
+                "오후에는 도서관에서 숙제를 하거나 운동장에서 친구를 만나요.",
+                "학교에는 화장실과 회의실이 있고, 주차장은 조금 멀어요.",
+                "학교 출입문은 저녁 아홉 시에 닫아요.",
+                "궁금한 것이 있으면 사무실로 전화하세요. 감사합니다."
+              ],
+              "gloss": [
+                {
+                  "ko": "다니다",
+                  "it": "frequentare, andare regolarmente",
+                  "rr": "danida"
+                },
+                {
+                  "ko": "시청역",
+                  "it": "stazione di City Hall",
+                  "rr": "sicheongyeok"
+                },
+                {
+                  "ko": "근처",
+                  "it": "vicinanze",
+                  "rr": "geuncheo"
+                },
+                {
+                  "ko": "교통",
+                  "it": "traffico, trasporti",
+                  "rr": "gyotong"
+                },
+                {
+                  "ko": "편하다",
+                  "it": "essere comodo",
+                  "rr": "pyeonhada"
+                },
+                {
+                  "ko": "수업",
+                  "it": "lezione",
+                  "rr": "sueop"
+                },
+                {
+                  "ko": "식당",
+                  "it": "mensa, ristorante",
+                  "rr": "sikdang"
+                },
+                {
+                  "ko": "숙제",
+                  "it": "compiti",
+                  "rr": "sukje"
+                },
+                {
+                  "ko": "도서관",
+                  "it": "biblioteca",
+                  "rr": "doseogwan"
+                },
+                {
+                  "ko": "궁금하다",
+                  "it": "essere curioso",
+                  "rr": "gunggeumhada"
+                },
+                {
+                  "ko": "멀다",
+                  "it": "essere lontano",
+                  "rr": "meolda"
+                },
+                {
+                  "ko": "닫다",
+                  "it": "chiudere",
+                  "rr": "datda"
+                }
+              ],
+              "translation": "Buongiorno! Sono Mario e frequento una scuola di coreano. La nostra scuola è vicino alla stazione di City Hall. Davanti alla scuola c'è la stazione della metropolitana, quindi i trasporti sono comodi. Da lunedì a venerdì c'è lezione alle nove del mattino. Gli studenti studiano coreano in aula e a pranzo mangiano nella mensa della scuola. Nel pomeriggio fanno i compiti in biblioteca o incontrano gli amici nel campo sportivo. Nella scuola ci sono il bagno e la sala riunioni, mentre il parcheggio è un po' lontano. La porta d'ingresso della scuola chiude alle nove di sera. Se avete domande, telefonate all'ufficio. Grazie."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "hanja-06-e1",
+              "type": "reading_mcq",
+              "prompt": "Dove si trova la scuola?",
+              "options": [
+                "Vicino alla stazione di City Hall",
+                "Davanti all'università",
+                "Dentro un mercato",
+                "In campagna"
+              ],
+              "answer": "Vicino alla stazione di City Hall",
+              "explain": "시청역 근처에 있어요 = «si trova vicino alla stazione di City Hall»."
+            },
+            {
+              "id": "hanja-06-e2",
+              "type": "reading_mcq",
+              "prompt": "A che ora cominciano le lezioni?",
+              "options": [
+                "Alle nove del mattino",
+                "Alle nove di sera",
+                "A mezzogiorno",
+                "Nel pomeriggio"
+              ],
+              "answer": "Alle nove del mattino",
+              "explain": "아침 아홉 시에 수업이 있어요 = «alle nove del mattino c'è lezione». 아침 = mattina."
+            },
+            {
+              "id": "hanja-06-e3",
+              "type": "reading_mcq",
+              "prompt": "Che cosa fanno gli studenti nel pomeriggio?",
+              "options": [
+                "Studiano in biblioteca o incontrano gli amici nel campo sportivo",
+                "Tornano subito a casa",
+                "Vanno al mercato",
+                "Fanno le pulizie in aula"
+              ],
+              "answer": "Studiano in biblioteca o incontrano gli amici nel campo sportivo",
+              "explain": "오후에는 도서관에서 숙제를 하거나 운동장에서 친구를 만나요: 하거나 = «oppure», dopo il tema del verbo."
+            },
+            {
+              "id": "hanja-06-e4",
+              "type": "type_meaning",
+              "prompt": "Che cosa vuol dire 지하철역?",
+              "answer": "stazione della metropolitana",
+              "accept": [
+                "stazione della metropolitana",
+                "stazione di metropolitana",
+                "stazione",
+                "la stazione della metropolitana",
+                "fermata della metropolitana"
+              ],
+              "explain": "지하철 = 地下鐵, la metropolitana; 역 = 驛, la stazione. 지하철역 è la stazione della metropolitana."
+            },
+            {
+              "id": "hanja-06-e5",
+              "type": "fill_blank",
+              "prompt": "Completa: «Se avete domande, telefonate all'ufficio».",
+              "text": "궁금한 것이 있으면 사무실로 ___하세요.",
+              "options": [
+                "전화",
+                "수영",
+                "주차",
+                "시험"
+              ],
+              "answer": "전화",
+              "explain": "사무실로 전화하세요 = «telefonate all'ufficio». 전화 + 하다: il nome diventa il verbo."
+            },
+            {
+              "id": "hanja-06-e6",
+              "type": "reading_mcq",
+              "prompt": "Quale parola del brano contiene 門, «porta»?",
+              "options": [
+                "출입문",
+                "화장실",
+                "주차장",
+                "교실"
+              ],
+              "answer": "출입문",
+              "explain": "출입문 = 出入門: 出 «uscire» + 入 «entrare» + 門 «porta». 화장실 e 교실 finiscono in 室, stanza; 주차장 in 場, luogo."
+            },
+            {
+              "id": "hanja-06-e7",
+              "type": "type_hangul",
+              "prompt": "Scrivi «biblioteca»: 圖書館, «raccolta di libri e immagini».",
+              "hint": "Tre sillabe: 도 + 서 + 관.",
+              "answer": "도서관"
+            },
+            {
+              "id": "hanja-06-e8",
+              "type": "order_words",
+              "prompt": "Rimetti in ordine: «Gli studenti studiano coreano in aula».",
+              "words": [
+                "학생들은",
+                "교실에서",
+                "한국어를",
+                "공부해요"
+              ],
+              "answer": "학생들은 교실에서 한국어를 공부해요",
+              "explain": "학생들은 = «gli studenti» (tema), 교실에서 = «in aula», 한국어를 = «il coreano» (oggetto), 공부해요 = «studiano»."
+            },
+            {
+              "id": "hanja-06-e9",
+              "type": "reading_mcq",
+              "prompt": "«주차장은 조금 멀어요»: che cosa vuol dire?",
+              "options": [
+                "Il parcheggio è un po' lontano",
+                "Il parcheggio è molto grande",
+                "Il parcheggio è chiuso",
+                "Il parcheggio costa poco"
+              ],
+              "answer": "Il parcheggio è un po' lontano",
+              "explain": "주차장 = 駐車場, il parcheggio; 조금 = «un po'»; 멀어요 = «è lontano»."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

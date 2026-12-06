@@ -16,3 +16,4 @@ export * from './jamo';
 export * from './conjugate';
 export * from './numbers';
 export * from './particles';
+export * from './hanja';

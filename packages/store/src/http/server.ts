@@ -6,6 +6,7 @@ import { registerChallengeRoutes } from '../routes/challenge';
 import { registerDialogueRoutes } from '../routes/dialogues';
 import { registerExamRoutes } from '../routes/exams';
 import { registerGrammarRoutes } from '../routes/grammar';
+import { registerHanjaRoutes } from '../routes/hanja';
 import { registerLessonRoutes } from '../routes/lessons';
 import { registerMistakeRoutes } from '../routes/mistakes';
 import { registerProfileRoutes } from '../routes/profile';
@@ -31,6 +32,7 @@ export async function buildStoreApp(ctx: Ctx): Promise<LocalApp> {
   await registerVocabularyRoutes(app, ctx);
   await registerAnalysisRoutes(app, ctx);
   await registerGrammarRoutes(app, ctx);
+  await registerHanjaRoutes(app, ctx);
   await registerWritingRoutes(app, ctx);
   await registerMistakeRoutes(app, ctx);
   await registerProfileRoutes(app, ctx);

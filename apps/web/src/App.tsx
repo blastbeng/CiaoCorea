@@ -30,6 +30,7 @@ import { SkipCoursePage } from './pages/SkipCoursePage';
 import { SyncPage } from './pages/SyncPage';
 import { VocabularyPage } from './pages/VocabularyPage';
 import { GrammarPage } from './pages/GrammarPage';
+import { HanjaPage } from './pages/HanjaPage';
 import { WritingPage } from './pages/WritingPage';
 
 function Gate({ children }: { children: ReactNode }) {
@@ -92,6 +93,7 @@ export default function App() {
         <Route path="palestra" element={<PalestraPage />} />
         <Route path="tastiera" element={<DattiloPage />} />
         <Route path="dizionario" element={<VocabularyPage />} />
+        <Route path="hanja" element={<HanjaPage />} />
         <Route path="coniuga" element={<ConiugaPage />} />
         <Route path="analisi" element={<AnalysisPage />} />
         <Route path="repertorio" element={<GrammarPage />} />

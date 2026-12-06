@@ -16,6 +16,7 @@ import type {
   FragileResponse,
   FragileRetryResponse,
   GrammarResponse,
+  HanjaResponse,
   LessonDetail,
   ProfileResponse,
   ReadingsResponse,
@@ -136,6 +137,7 @@ export const api = {
 
   /** Tutti i brani del percorso, con la traduzione solo dove è già lecita. */
   readings: () => request<ReadingsResponse>('GET', '/api/readings'),
+  hanja: () => request<HanjaResponse>('GET', '/api/hanja'),
 
   /** Solo il numero dei ripassi in scadenza, per il badge nella shell. */
   due: () => request<DueCountResponse>('GET', '/api/progress/due'),

@@ -1173,10 +1173,12 @@ a.lesson-row:hover {
 }
 
 .lesson-title {
+  display: block;
   font-weight: 600;
 }
 
 .lesson-meta {
+  display: block;
   font-size: 0.8rem;
   color: var(--ink-faint);
 }
@@ -3772,4 +3774,116 @@ textarea.input--ko {
   gap: 0.4rem;
   font-size: 0.9rem;
   color: var(--ink-soft);
+}
+
+/* Le radici delle parole: carte affiancate, una riga per parola, e il gioco
+   in fondo. I caratteri cinesi restano più chiari del testo coreano: sono un
+   indizio, non la cosa da leggere. */
+.hanja-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+.hanja-root__head {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.hanja-root__char {
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--accent-ink);
+  letter-spacing: 0.02em;
+}
+
+.hanja-root__sound {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.hanja-root__head .badge {
+  margin-left: auto;
+}
+
+.hanja-word-list {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.1rem;
+}
+
+.hanja-word {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.55rem;
+  padding-top: 0.4rem;
+  border-top: 1px dashed var(--line);
+  font-size: 0.92rem;
+}
+
+.hanja-word__ko {
+  font-weight: 600;
+}
+
+.hanja-word__hanja {
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+}
+
+.hanja-word__it {
+  color: var(--ink-soft);
+}
+
+.hanja-trap__sound {
+  font-size: 1.4rem;
+}
+
+.hanja-quiz__prompt {
+  font-size: 1.05rem;
+}
+
+.hanja-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.hanja-option:hover:not(:disabled) {
+  background: var(--btn-hover);
+}
+
+.hanja-option:disabled {
+  cursor: default;
+}
+
+.hanja-option--right {
+  border-color: var(--ok-line);
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.hanja-option--wrong {
+  border-color: var(--danger-line);
+  background: var(--danger-soft);
+  color: var(--danger-ink);
+}
+
+.hanja-feedback--right {
+  color: var(--ok);
+}
+
+.hanja-feedback--wrong {
+  color: var(--danger-ink);
 }

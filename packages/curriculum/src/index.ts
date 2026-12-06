@@ -1,4 +1,13 @@
-import type { Course, Dialogue, Exercise, Lesson, VocabEntry, WritingPrompt } from '@ciaocorea/shared';
+import type {
+  Course,
+  Dialogue,
+  Exercise,
+  HanjaRoot,
+  HanjaTrap,
+  Lesson,
+  VocabEntry,
+  WritingPrompt,
+} from '@ciaocorea/shared';
 import hangulRaw from '../data/courses/hangul.json';
 import grammaticaRaw from '../data/courses/grammatica.json';
 import lessicoRaw from '../data/courses/lessico.json';
@@ -12,10 +21,13 @@ import praticaRaw from '../data/courses/pratica.json';
 import b1Raw from '../data/courses/b1.json';
 import discorsiRaw from '../data/courses/discorsi.json';
 import insidieRaw from '../data/courses/insidie.json';
+import hanjaCourseRaw from '../data/courses/hanja.json';
 import b2Raw from '../data/courses/b2.json';
+import hanjaRaw from '../data/reference/hanja.json';
 import dialoguesRaw from '../data/dialogues.json';
 import writingRaw from '../data/writing.json';
 import { courseSchema, validateCourse, type CurriculumProblem } from './schema';
+import { countHanjaWords, validateHanja } from './hanja-schema';
 import { dialogueSchema, validateDialogue } from './dialogue-schema';
 import { validateWriting, writingPromptSchema } from './writing-schema';
 
@@ -43,6 +55,7 @@ const RAW_COURSES: RawCourse[] = [
   { source: 'b1.json', raw: b1Raw },
   { source: 'discorsi.json', raw: discorsiRaw },
   { source: 'insidie.json', raw: insidieRaw },
+  { source: 'hanja.json', raw: hanjaCourseRaw },
   { source: 'b2.json', raw: b2Raw },
 ];
 
@@ -287,4 +300,34 @@ export function getVocabulary(): VocabEntry[] {
 
   cachedVocabulary = entries;
   return entries;
+}
+
+/**
+ * Le radici delle parole: le famiglie di hanja che il corso `hanja` insegna e
+ * che la pagina `/hanja` fa esplorare. Il file è validato come i corsi, con
+ * una regola in più che qui conta davvero: ogni sillaba deve corrispondere al
+ * suo carattere, e ogni carattere deve leggersi sempre allo stesso modo.
+ */
+let cachedHanja: { roots: HanjaRoot[]; traps: HanjaTrap[] } | null = null;
+
+export function getHanja(): { roots: HanjaRoot[]; traps: HanjaTrap[] } {
+  if (cachedHanja) return cachedHanja;
+
+  const problems = validateHanja(hanjaRaw, 'hanja.json');
+  if (problems.length > 0) {
+    throw new CurriculumError(
+      'Radici non valide:\n' + problems.map((p) => `  - ${p.where}: ${p.message}`).join('\n'),
+      problems.map((p) => `${p.where}: ${p.message}`),
+    );
+  }
+
+  const data = hanjaRaw as unknown as { roots: HanjaRoot[]; traps?: HanjaTrap[] };
+  cachedHanja = { roots: data.roots, traps: data.traps ?? [] };
+  return cachedHanja;
+}
+
+/** Quante parole distinte raccontano le famiglie: la cifra in testa alla pagina. */
+export function countHanja(): number {
+  const { roots, traps } = getHanja();
+  return countHanjaWords(roots, traps);
 }

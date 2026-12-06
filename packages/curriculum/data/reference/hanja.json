@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "roots": [
+    {
+      "id": "hak",
+      "hanja": "學",
+      "sound": "학",
+      "meaning": "studiare, imparare",
+      "note": "學 è «imparare». Nei nomi degli edifici si unisce a 校 (교, «scuola»): 학교 è 學 + 校, il luogo dove si impara.",
+      "words": [
+        {
+          "ko": "학교",
+          "hanja": "學校",
+          "rr": "hakgyo",
+          "it": "scuola"
+        },
+        {
+          "ko": "학생",
+          "hanja": "學生",
+          "rr": "haksaeng",
+          "it": "studente, studentessa"
+        },
+        {
+          "ko": "대학",
+          "hanja": "大學",
+          "rr": "daehak",
+          "it": "università"
+        },
+        {
+          "ko": "대학생",
+          "hanja": "大學生",
+          "rr": "daehaksaeng",
+          "it": "studente universitario"
+        },
+        {
+          "ko": "유학",
+          "hanja": "留學",
+          "rr": "yuhak",
+          "it": "studiare all'estero"
+        },
+        {
+          "ko": "학원",
+          "hanja": "學院",
+          "rr": "hagwon",
+          "it": "istituto privato di studio"
+        }
+      ]
+    },
+    {
+      "id": "saeng",
+      "hanja": "生",
+      "sound": "생",
+      "meaning": "nascere, vivere",
+      "note": "生 copre la nascita (생일) e la vita che si conduce (생활). In 생선, «pesce», il carattere dice «fresco»: la parola vale «pesce fresco», cioè pesce.",
+      "words": [
+        {
+          "ko": "생일",
+          "hanja": "生日",
+          "rr": "saengil",
+          "it": "compleanno"
+        },
+        {
+          "ko": "생활",
+          "hanja": "生活",
+          "rr": "saenghwal",
+          "it": "vita quotidiana"
+        },
+        {
+          "ko": "인생",
+          "hanja": "人生",
+          "rr": "insaeng",
+          "it": "vita, esistenza"
+        },
+        {
+          "ko": "생선",
+          "hanja": "生鮮",
+          "rr": "saengseon",
+          "it": "pesce"
+        },
+        {
+          "ko": "생수",
+          "hanja": "生水",
+          "rr": "saengsu",
+          "it": "acqua in bottiglia"
+        }
+      ]
+    },
+    {
+      "id": "guk",
+      "hanja": "國",
+      "sound": "국",
+      "meaning": "paese, nazione",
+      "note": "I nomi dei paesi finiscono quasi sempre in 國: 한국, 미국, 외국. 國 è il carattere tradizionale; la forma abbreviata 国 si vede in giapponese, non nell'uso coreano.",
+      "words": [
+        {
+          "ko": "한국",
+          "hanja": "韓國",
+          "rr": "hanguk",
+          "it": "Corea"
+        },
+        {
+          "ko": "미국",
+          "hanja": "美國",
+          "rr": "miguk",
+          "it": "Stati Uniti"
+        },
+        {
+          "ko": "외국",
+          "hanja": "外國",
+          "rr": "oeguk",
+          "it": "estero, paese straniero"
+        },
+        {
+          "ko": "외국인",
+          "hanja": "外國人",
+          "rr": "oegugin",
+          "it": "straniero, straniera"
+        },
+        {
+          "ko": "국가",
+          "hanja": "國家",
+          "rr": "gukga",
+          "it": "nazione, Stato"
+        },
+        {
+          "ko": "국어",
+          "hanja": "國語",
+          "rr": "gugeo",
+          "it": "lingua nazionale (il coreano)"
+        },
+        {
+          "ko": "국기",
+          "hanja": "國旗",
+          "rr": "gukgi",
+          "it": "bandiera nazionale"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "hanja": "人",
+      "sound": "인",
+      "meaning": "persona",
+      "note": "Paese + 人 dà la nazionalità: 한국인 un coreano, 미국인 un americano. 인 da solo compare anche in parole astratte come 인구 e 인기.",
+      "words": [
+        {
+          "ko": "인구",
+          "hanja": "人口",
+          "rr": "ingu",
+          "it": "popolazione"
+        },
+        {
+          "ko": "개인",
+          "hanja": "個人",
+          "rr": "gaein",
+          "it": "individuo, privato"
+        },
+        {
+          "ko": "인기",
+          "hanja": "人氣",
+          "rr": "ingi",
+          "it": "popolarità"
+        },
+        {
+          "ko": "인간",
+          "hanja": "人間",
+          "rr": "ingan",
+          "it": "essere umano"
+        },
+        {
+          "ko": "한국인",
+          "hanja": "韓國人",
+          "rr": "hangugin",
+          "it": "coreano, coreana (persona)"
+        }
+      ]
+    },
+    {
+      "id": "su",
+      "hanja": "水",
+      "sound": "수",
+      "meaning": "acqua",
+      "note": "水 è l'acqua; 數, che si legge allo stesso modo, è il numero — e sta in 수학. Mai fidarsi della sola sillaba: guardare la parola intera.",
+      "words": [
+        {
+          "ko": "수영",
+          "hanja": "水泳",
+          "rr": "suyeong",
+          "it": "nuoto"
+        },
+        {
+          "ko": "수도",
+          "hanja": "水道",
+          "rr": "sudo",
+          "it": "acquedotto, acqua corrente"
+        },
+        {
+          "ko": "홍수",
+          "hanja": "洪水",
+          "rr": "hongsu",
+          "it": "alluvione"
+        },
+        {
+          "ko": "음료수",
+          "hanja": "飮料水",
+          "rr": "eumnyosu",
+          "it": "bevanda"
+        }
+      ]
+    },
+    {
+      "id": "il",
+      "hanja": "日",
+      "sound": "일",
+      "meaning": "giorno, sole",
+      "note": "日 è il giorno e il sole. 일 si legge anche 一, «uno»: 일월 è gennaio (一月), 일기 è un diario (日記).",
+      "words": [
+        {
+          "ko": "일요일",
+          "hanja": "日曜日",
+          "rr": "iryoil",
+          "it": "domenica"
+        },
+        {
+          "ko": "일기",
+          "hanja": "日記",
+          "rr": "ilgi",
+          "it": "diario"
+        },
+        {
+          "ko": "휴일",
+          "hanja": "休日",
+          "rr": "hyuil",
+          "it": "giorno festivo"
+        },
+        {
+          "ko": "매일",
+          "hanja": "每日",
+          "rr": "maeil",
+          "it": "ogni giorno"
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "hanja": "時",
+      "sound": "시",
+      "meaning": "tempo, ora",
+      "note": "時 è il tempo che passa e l'ora che si segna. 市, con lo stesso suono, è il mercato (시장) e la città.",
+      "words": [
+        {
+          "ko": "시간",
+          "hanja": "時間",
+          "rr": "sigan",
+          "it": "tempo, ora"
+        },
+        {
+          "ko": "시계",
+          "hanja": "時計",
+          "rr": "sigye",
+          "it": "orologio"
+        },
+        {
+          "ko": "동시",
+          "hanja": "同時",
+          "rr": "dongsi",
+          "it": "contemporaneamente"
+        }
+      ]
+    },
+    {
+      "id": "jeon",
+      "hanja": "電",
+      "sound": "전",
+      "meaning": "elettricità",
+      "note": "電 è il fulmine e l'elettricità. È una delle famiglie più trasparenti: chi conosce 전기 e 전화 riconosce 전자 e 전등 senza studiarli.",
+      "words": [
+        {
+          "ko": "전화",
+          "hanja": "電話",
+          "rr": "jeonhwa",
+          "it": "telefono, chiamata"
+        },
+        {
+          "ko": "전기",
+          "hanja": "電氣",
+          "rr": "jeongi",
+          "it": "elettricità"
+        },
+        {
+          "ko": "전자",
+          "hanja": "電子",
+          "rr": "jeonja",
+          "it": "elettronica"
+        },
+        {
+          "ko": "전등",
+          "hanja": "電燈",
+          "rr": "jeondeung",
+          "it": "lampada elettrica"
+        },
+        {
+          "ko": "전차",
+          "hanja": "電車",
+          "rr": "jeoncha",
+          "it": "tram elettrico"
+        }
+      ]
+    },
+    {
+      "id": "hwa",
+      "hanja": "話",
+      "sound": "화",
+      "meaning": "discorso, parlare",
+      "note": "話 è la parola detta: 전화 è la «parola elettrica», 대화 uno scambio di parole. 火 è invece il fuoco (화산, vulcano).",
+      "words": [
+        {
+          "ko": "대화",
+          "hanja": "對話",
+          "rr": "daehwa",
+          "it": "conversazione"
+        },
+        {
+          "ko": "회화",
+          "hanja": "會話",
+          "rr": "hoehwa",
+          "it": "conversazione (in una lingua)"
+        },
+        {
+          "ko": "통화",
+          "hanja": "通話",
+          "rr": "tonghwa",
+          "it": "chiamata telefonica"
+        },
+        {
+          "ko": "동화",
+          "hanja": "童話",
+          "rr": "donghwa",
+          "it": "fiaba, racconto per bambini"
+        }
+      ]
+    },
+    {
+      "id": "cha",
+      "hanja": "車",
+      "sound": "차",
+      "meaning": "veicolo, ruota",
+      "note": "車 è ciò che rotola. 자전거 (自轉車) è letteralmente «veicolo che gira da sé»: la bicicletta.",
+      "words": [
+        {
+          "ko": "자동차",
+          "hanja": "自動車",
+          "rr": "jadongcha",
+          "it": "automobile"
+        },
+        {
+          "ko": "기차",
+          "hanja": "汽車",
+          "rr": "gicha",
+          "it": "treno"
+        },
+        {
+          "ko": "주차",
+          "hanja": "駐車",
+          "rr": "jucha",
+          "it": "parcheggio, sosta"
+        }
+      ]
+    },
+    {
+      "id": "mun",
+      "hanja": "門",
+      "sound": "문",
+      "meaning": "porta, cancello",
+      "note": "門 è il passaggio. Davanti a 門 si mette il luogo: 교문 il cancello della scuola, 정문 l'ingresso principale, 출입문 la porta da cui si entra e si esce.",
+      "words": [
+        {
+          "ko": "교문",
+          "hanja": "校門",
+          "rr": "gyomun",
+          "it": "cancello della scuola"
+        },
+        {
+          "ko": "정문",
+          "hanja": "正門",
+          "rr": "jeongmun",
+          "it": "ingresso principale"
+        },
+        {
+          "ko": "출입문",
+          "hanja": "出入門",
+          "rr": "churimmun",
+          "it": "porta d'ingresso"
+        }
+      ]
+    },
+    {
+      "id": "jang",
+      "hanja": "場",
+      "sound": "장",
+      "meaning": "luogo, spazio",
+      "note": "場 è lo spazio dove succede qualcosa: 시장 il mercato, 운동장 il campo sportivo, 극장 il teatro, 주차장 il parcheggio.",
+      "words": [
+        {
+          "ko": "시장",
+          "hanja": "市場",
+          "rr": "sijang",
+          "it": "mercato"
+        },
+        {
+          "ko": "공장",
+          "hanja": "工場",
+          "rr": "gongjang",
+          "it": "fabbrica"
+        },
+        {
+          "ko": "운동장",
+          "hanja": "運動場",
+          "rr": "undongjang",
+          "it": "campo sportivo"
+        },
+        {
+          "ko": "극장",
+          "hanja": "劇場",
+          "rr": "geukjang",
+          "it": "teatro, cinema"
+        },
+        {
+          "ko": "주차장",
+          "hanja": "駐車場",
+          "rr": "juchajang",
+          "it": "parcheggio"
+        }
+      ]
+    },
+    {
+      "id": "sil",
+      "hanja": "室",
+      "sound": "실",
+      "meaning": "stanza, sala",
+      "note": "室 è la stanza chiusa: 교실 l'aula, 화장실 il bagno, 회의실 la sala riunioni, 사무실 l'ufficio.",
+      "words": [
+        {
+          "ko": "교실",
+          "hanja": "敎室",
+          "rr": "gyosil",
+          "it": "aula"
+        },
+        {
+          "ko": "화장실",
+          "hanja": "化粧室",
+          "rr": "hwajangsil",
+          "it": "bagno, toilette"
+        },
+        {
+          "ko": "회의실",
+          "hanja": "會議室",
+          "rr": "hoeuisil",
+          "it": "sala riunioni"
+        },
+        {
+          "ko": "연습실",
+          "hanja": "練習室",
+          "rr": "yeonseupsil",
+          "it": "sala prove"
+        },
+        {
+          "ko": "사무실",
+          "hanja": "事務室",
+          "rr": "samusil",
+          "it": "ufficio"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "sound": "수",
+      "note": "水 è l'acqua, 數 è il numero: due caratteri diversi dietro la stessa sillaba.",
+      "words": [
+        {
+          "ko": "수영",
+          "hanja": "水泳",
+          "rr": "suyeong",
+          "it": "nuoto (水, acqua)"
+        },
+        {
+          "ko": "수학",
+          "hanja": "數學",
+          "rr": "suhak",
+          "it": "matematica (數, numero)"
+        }
+      ]
+    },
+    {
+      "sound": "시",
+      "note": "時 è il tempo, 市 è il mercato e la città.",
+      "words": [
+        {
+          "ko": "시간",
+          "hanja": "時間",
+          "rr": "sigan",
+          "it": "tempo (時, tempo)"
+        },
+        {
+          "ko": "시장",
+          "hanja": "市場",
+          "rr": "sijang",
+          "it": "mercato (市, mercato)"
+        }
+      ]
+    },
+    {
+      "sound": "일",
+      "note": "日 è il giorno, 一 è l'uno dei numeri cinesi.",
+      "words": [
+        {
+          "ko": "일기",
+          "hanja": "日記",
+          "rr": "ilgi",
+          "it": "diario (日, giorno)"
+        },
+        {
+          "ko": "일월",
+          "hanja": "一月",
+          "rr": "irwol",
+          "it": "gennaio (一, uno)"
+        }
+      ]
+    },
+    {
+      "sound": "화",
+      "note": "話 è il discorso, 火 è il fuoco.",
+      "words": [
+        {
+          "ko": "전화",
+          "hanja": "電話",
+          "rr": "jeonhwa",
+          "it": "telefono (話, parola)"
+        },
+        {
+          "ko": "화산",
+          "hanja": "火山",
+          "rr": "hwasan",
+          "it": "vulcano (火, fuoco)"
+        }
+      ]
+    },
+    {
+      "sound": "전",
+      "note": "電 è l'elettricità, 前 è «davanti, prima».",
+      "words": [
+        {
+          "ko": "전화",
+          "hanja": "電話",
+          "rr": "jeonhwa",
+          "it": "telefono (電, elettricità)"
+        },
+        {
+          "ko": "오전",
+          "hanja": "午前",
+          "rr": "ojeon",
+          "it": "mattina, AM (前, prima)"
+        }
+      ]
+    }
+  ]
+}

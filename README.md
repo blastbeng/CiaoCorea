@@ -27,9 +27,10 @@ esercizi sbagliati da rifare, la pagina dei **progressi**, con le statistiche
 complessive e il nome con cui essere chiamati, il **trainer dei numeri** che
 allena le due serie e i contatori, la **palestra** che fa coniugare radici
 irregolari e scegliere particelle senza un numero di volte, il **tutor della
-tastiera** che insegna a digitare l'hangul sul proprio computer, e infine
-**Coniuga**, dove si cerca un verbo e si vede la sua tabella con la regola che
-la spiega. In cima
+tastiera** che insegna a digitare l'hangul sul proprio computer, la pagina
+delle **radici hanja** che mostra perché una parola nuova non è poi così nuova,
+e infine **Coniuga**, dove si cerca un verbo e si vede la sua tabella con la
+regola che la spiega. In cima
 alla home c'è il **piano
 di oggi**: le poche cose da fare, in ordine, sopra all'obiettivo della settimana
 che si sceglie lo studente.
@@ -67,6 +68,7 @@ progressi, ripassi e tentativi non si perdono nel passaggio.
 | `/pronuncia` | il laboratorio della pronuncia: si scrive una parola e si vede la lettura ricostruita, le sillabe scomposte e le regole che l'hanno cambiata |
 | `/dizionario` | ricerca nelle parole del curricolo, con filtri per corso |
 | `/coniuga` | si scrive un verbo o un aggettivo e si vede la tabella delle forme, con la classe della radice che le spiega |
+| `/hanja` | le famiglie di caratteri cinesi dietro le parole coreane: ogni radice con le parole che ne sono nate, le trappole in cui la stessa sillaba viene da caratteri diversi, e dieci domande per rimettersi alla prova |
 | `/analisi` | un testo incollato, parola per parola: quali parole il corso conosce già, quali restano da scoprire e come si legge ognuna |
 | `/repertorio` | le spiegazioni delle lezioni in indice: si cerca una forma e si torna alla lezione |
 | `/quaderno` | le consegne di scrittura: si scrive la frase, poi si confronta con il modello |
@@ -162,6 +164,30 @@ Il controllo giudica solo le parole che la lookup del vocabolario riconosce:
 «읽는» è una desinenza di verbo, non una particella, e marchiarla sarebbe
 peggio che tacere. Le forme sbagliate messe apposta in un esercizio a scelta
 sono elencate in cima allo script, con il motivo.
+
+### Le famiglie di hanja
+
+`packages/curriculum/data/reference/hanja.json` raccoglie le radici cinesi che
+il corso `hanja` insegna e le parole che ne sono nate. Non è un elenco di
+curiosità: è un dato che la macchina può controllare, e `validateHanja` verifica
+le tre cose in cui è facile sbagliare.
+
+- **Ogni sillaba corrisponde al suo carattere.** In 유학 留學 la prima sillaba è
+  留 e la seconda 學: se i caratteri scivolano di un posto, la validazione si
+  ferma.
+- **Un carattere si legge sempre allo stesso modo.** Se 學 è 학 in 학교, deve
+  esserlo anche in 대학. È la regola che ha fatto uscire 자전거 dalla famiglia di
+  차 (車): lì il carattere si legge 거, e un'eccezione silenziosa avrebbe
+  insegnato una radice falsa — meglio farne un esercizio che spieghi l'eccezione.
+- **Le famiglie dicono quello che dice la lezione.** Ogni parola della famiglia
+  deve stare nel corso `hanja` con la stessa romanizzazione del dizionario e lo
+  stesso significato, altrimenti la pagina `/hanja` e la lezione darebbero due
+  verità diverse.
+
+I test di `packages/curriculum/src/hanja.test.ts` ripetono i controlli sul
+contenuto vero, e quelli di `packages/engine/src/hanja.test.ts` fissano il gioco:
+le quattro opzioni sono sempre diverse, la risposta giusta c'è, e la stessa
+domanda con lo stesso seme dà sempre lo stesso ordine.
 
 ### Le due serie dei numeri
 
@@ -320,6 +346,7 @@ store dentro la scheda. Richiedono la sessione tutte tranne `bootstrap`,
 | GET | `/api/courses` | corsi, progressi, riepilogo, ripassi dovuti, piano di oggi (`plan`) |
 | GET | `/api/vocabulary` | dizionario: `q` (coreano/romanizzazione/italiano), `course`, `limit`, `offset` |
 | GET | `/api/grammar` | repertorio: `q`, `course`, `limit`, `offset` sulle spiegazioni del curricolo |
+| GET | `/api/hanja` | radici delle parole: le famiglie di caratteri cinesi, le trappole sulla stessa sillaba e il totale delle parole |
 | GET | `/api/profile` | progressi, totali, giorni attivi (con i ripassi), SRS, dialoghi, `weeklyGoal` |
 | POST | `/api/profile/goal` | obiettivo settimanale: da 1 a 7 giorni di studio |
 | POST | `/api/auth/username` | l'unico nome del profilo (nome e `@nome` insieme): unico su questo browser, 400 se non valido, 409 se è già di un altro profilo |
@@ -479,9 +506,25 @@ particelle che nel parlato cadono e nello scritto restano; i tre «perché»
 traduzione che si apre a lezione chiusa e sette esercizi, e il dialogo «A casa di
 Jieun» mette le correzioni in scena: tre consegne del quaderno le fanno scrivere.
 
-In tutto: quattordici corsi, 102 lezioni, 1167 voci di lessico, 50 brani di
+Il corso `hanja` (B1) insegna a leggere le parole per pezzi. Tredici caratteri
+cinesi che tornano di continuo — 학 學 «studiare», 생 生 «nascere», 국 國
+«paese», 인 人 «persona», 수 水 «acqua», 일 日 «giorno», 시 時 «tempo», 전 電
+«elettricità», 화 話 «parola», 차 車 «veicolo», 문 門 «porta», 장 場 «luogo»,
+실 室 «stanza» — e per ognuno la famiglia di parole che ne è nata: 학교, 학생,
+대학, 유학, 학원 sono tutte lo stesso pezzo di significato. Non si insegna a
+scrivere i caratteri: si insegna a cercare la radice prima di cercare la parola.
+Il rovescio della medaglia ha una sezione sua, perché è lì che si sbaglia: la
+stessa sillaba può venire da caratteri diversi (수영 «nuoto» è 水, 수학
+«matematica» è 數; 시간 «tempo» è 時, 시장 «mercato» è 市; 일기 «diario» è 日,
+일월 «gennaio» è 一), e l'unico modo per non confonderli è guardare la parola
+intera. Ogni lezione ha il lessico della famiglia, sette o otto esercizi e, dove
+serve, un brano con la traduzione che si apre a lezione chiusa; la pagina
+`/hanja` raccoglie tutte le famiglie in un indice cercabile e le rimette alla
+prova con dieci domande.
+
+In tutto: quindici corsi, 108 lezioni, 1246 voci di lessico, 51 brani di
 lettura, 24 dialoghi e 36 consegne di scrittura. Il dizionario consultabile
-arriva a 1314 voci perché comprende anche le parole dei gloss, che sono quelle
+arriva a 1393 voci perché comprende anche le parole dei gloss, che sono quelle
 che si incontrano leggendo.
 
 La pagina **Coniuga** (`/coniuga`) è il ponte fra il dizionario e le lezioni:
