@@ -26,7 +26,8 @@ frasi proprie confrontandole con un modello, la **banca degli errori** con gli
 esercizi sbagliati da rifare, la pagina dei **progressi**, con le statistiche
 complessive e il nome con cui essere chiamati, il **trainer dei numeri** che
 allena le due serie e i contatori, la **palestra** che fa coniugare radici
-irregolari e scegliere particelle senza un numero di volte, il **tutor della
+irregolari e scegliere particelle senza un numero di volte, il **dettato** che
+fa ascoltare una frase già incontrata e riscriverla, il **tutor della
 tastiera** che insegna a digitare l'hangul sul proprio computer, la pagina
 delle **radici hanja** che mostra perché una parola nuova non è poi così nuova,
 e infine **Coniuga**, dove si cerca un verbo e si vede la sua tabella con la
@@ -73,6 +74,7 @@ progressi, ripassi e tentativi non si perdono nel passaggio.
 | `/repertorio` | le spiegazioni delle lezioni in indice: si cerca una forma e si torna alla lezione |
 | `/quaderno` | le consegne di scrittura: si scrive la frase, poi si confronta con il modello |
 | `/sfida` | dodici domande miste dalle lezioni già chiuse: un ripasso che non cambia il percorso e manda gli errori in banca |
+| `/dettato` | otto frasi dalle lezioni già chiuse: si ascoltano e si riscrivono in coreano, senza voto e senza banca degli errori |
 | `/traguardo` e `/traguardo/:level` | la prova di livello: venti domande dalle lezioni chiuse di quel livello, 75 per passare, con il punteggio migliore conservato |
 | `/ripassi` | carte in scadenza, giudizio `ho saputo / quasi / non ricordo`; sotto, le parole fragili da riprovare subito |
 | `/errori` | gli esercizi che hai sbagliato, uno alla volta: azzeccarli li toglie dalla banca |
@@ -370,6 +372,7 @@ store dentro la scheda. Richiedono la sessione tutte tranne `bootstrap`,
 | GET | `/api/mistakes` | banca degli errori: esercizi sbagliati (senza soluzione), lezione di origine, `wrongCount` |
 | POST | `/api/mistakes/:exerciseId` | rifà un esercizio della banca: correzione, `wrongCount` (`null` = uscito), conteggi |
 | GET | `/api/challenge` | la sfida del giorno: dodici esercizi presi solo dalle lezioni già chiuse, scelti in modo stabile per utente e data |
+| GET | `/api/dictation` | otto frasi da dettare, prese dai `listen_type` delle lezioni chiuse: la frase, la sua lunghezza in sillabe, corso e lezione di origine |
 | POST | `/api/challenge` | corregge la sfida, aggiorna le statistiche del giorno e manda gli errori in banca; non tocca il percorso |
 | GET | `/api/exams` | i cinque traguardi: lezioni chiuse, esercizi disponibili, se la prova è aperta e il risultato migliore |
 | GET | `/api/exams/:level` | il foglio della prova: venti esercizi del livello, senza soluzione; la stessa prova finché non la si sostiene |
@@ -689,6 +692,27 @@ giorni in cui non c'è voglia di aprire una lezione nuova.
   memoria.
 - Finché non c'è nemmeno una lezione chiusa la pagina lo dice e rimanda alla
   prima lezione, invece di mostrare una sfida vuota.
+
+## Dettato
+
+La sfida chiede di riconoscere; il **dettato** (`/dettato`) chiede di separare
+due cose che leggendo sembrano una sola: sentire una frase e saperla scrivere.
+Arriva dalle lezioni già chiuse — sono le stesse frasi degli esercizi
+`listen_type` che lo studente ha già incontrato — così non anticipa nulla e non
+è un indizio su una lezione aperta.
+
+- La voce è quella del browser (`speechSynthesis`), la stessa dei pulsanti di
+  pronuncia: se manca una voce coreana la pagina lo dice e offre invece la
+  frase da leggere per qualche secondo e riscrivere a memoria.
+- Il confronto ignora spazi e punteggiatura: sotto dettatura una virgola non è
+  un errore di coreano.
+- Non tocca `lesson_progress`, non aggiorna `daily_stats` e non manda niente in
+  banca: è un esercizio di ortografia, non un voto. Alla fine restano elencate
+  le frasi sbagliate, con il pulsante per riascoltarle e il collegamento alla
+  lezione da cui vengono.
+- Le frasi ripetute in lezioni diverse compaiono una volta sola; ogni lezione
+  che ha un dettato contribuisce al mazzo, e il conto in cima dice da quante
+  lezioni chiuse sta pescando.
 
 ## Traguardo
 

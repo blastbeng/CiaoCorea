@@ -120,6 +120,13 @@
               "answer": "이",
               "hint": "La particella del soggetto dopo una consonante.",
               "explain": "이름 chiude con ㅁ, una consonante finale: il soggetto prende 이, non 가."
+            },
+            {
+              "id": "gram-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 이탈리아 사람이에요",
+              "answer": "저는 이탈리아 사람이에요"
             }
           ]
         },
@@ -231,6 +238,13 @@
               "answer": "이",
               "hint": "Dopo una consonante finale.",
               "explain": "이 dopo consonante, 가 dopo vocale: 책이 있어요, 물이 있어요, 친구가 있어요."
+            },
+            {
+              "id": "gram-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "여기에 물이 있어요",
+              "answer": "여기에 물이 있어요"
             }
           ]
         }
@@ -471,6 +485,13 @@
               "answer": "에",
               "hint": "La scuola è dove si va, non dove si studia.",
               "explain": "에 segna la destinazione (학교에 가요), 에서 il luogo dove si agisce (학교에서 공부해요)."
+            },
+            {
+              "id": "gram-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 도서관에서 공부해요",
+              "answer": "저는 도서관에서 공부해요"
             }
           ]
         }
@@ -654,6 +675,13 @@
                 "나는 몰라요"
               ],
               "explain": "모르 + 어요 → 몰라요: la 르 irregolare raddoppia la ㄹ."
+            },
+            {
+              "id": "gram-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "오늘은 커피를 마시지 않았어요",
+              "answer": "오늘은 커피를 마시지 않았어요"
             }
           ]
         }
@@ -956,6 +984,13 @@
               ],
               "answer": "저는 학교에 가요",
               "explain": "저는 apre la frase, 학교에 dice la destinazione, 가요 chiude: verbo in fondo."
+            },
+            {
+              "id": "gram-07-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 도서관에서 한국어를 공부해요",
+              "answer": "저는 도서관에서 한국어를 공부해요"
             }
           ]
         }

@@ -315,6 +315,36 @@ export interface ChallengeResultResponse {
 }
 
 /**
+ * Una frase da dettare: si ascolta e si riscrive in coreano.
+ *
+ * Arriva dalle lezioni già chiuse, così il dettato non anticipa nulla: è la
+ * stessa frase che lo studente ha incontrato, ma senza il testo davanti. Non è
+ * un esercizio valutato — serve a separare due cose che leggendo sembrano una
+ * sola, sentire una frase e saperla scrivere — e per questo l'app può mostrarne
+ * la soluzione dopo il controllo senza toccare il progresso.
+ */
+export interface DictationItem {
+  /** `lezione:esercizio`, stabile in tutto il percorso. */
+  id: string;
+  /** La frase da far sentire: la risposta, senza punteggiatura di troppo. */
+  speak: string;
+  /** La stessa frase come risposta attesa. */
+  answer: string;
+  /** Le sillabe coreane: dicono quanto è lunga senza rivelarla. */
+  syllables: number;
+  course: { slug: string; title: string; level: string };
+  lesson: { id: string; title: string };
+}
+
+export interface DictationResponse {
+  items: DictationItem[];
+  /** Frasi dettabili in tutto il percorso. */
+  available: number;
+  /** Lezioni chiuse da cui si può pescare: zero significa che non c'è ancora nulla. */
+  lessons: number;
+}
+
+/**
  * Il traguardo di livello: una prova di metà strada che pesca solo dalle
  * lezioni già chiuse. Non certifica un livello — dice a che punto si è e che
  * cosa conviene riprendere.

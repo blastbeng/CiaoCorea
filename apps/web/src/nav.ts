@@ -72,6 +72,7 @@ export const NAV: NavEntry[] = [
     hint: 'Ripetere, mettersi alla prova, rifare gli errori',
     children: [
       { id: 'palestra', label: 'Palestra', to: '/palestra', hint: 'Esercizi infiniti su una regola' },
+      { id: 'dettato', label: 'Dettato', to: '/dettato', hint: 'Ascolta una frase e riscrivila' },
       { id: 'sfida', label: 'Sfida del giorno', to: '/sfida', hint: 'Dodici domande miste dalle lezioni chiuse' },
       { id: 'traguardo', label: 'Traguardo', to: '/traguardo', hint: 'La prova di fine livello' },
       {

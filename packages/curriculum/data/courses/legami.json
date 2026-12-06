@@ -619,6 +619,13 @@
                 }
               ],
               "from": "ko"
+            },
+            {
+              "id": "leg-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "한국에서 일하려고 한국어를 공부해요",
+              "answer": "한국에서 일하려고 한국어를 공부해요"
             }
           ]
         },
@@ -830,6 +837,13 @@
                 }
               ],
               "from": "ko"
+            },
+            {
+              "id": "leg-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "결국 한국 회사에서 일하게 됐어요",
+              "answer": "결국 한국 회사에서 일하게 됐어요"
             }
           ]
         }

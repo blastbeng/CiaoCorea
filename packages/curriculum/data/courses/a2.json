@@ -133,6 +133,13 @@
               "answer": "만났어요",
               "hint": "만나다 al passato cortese.",
               "explain": "만나다 → 만나 + 었어요, si scrive 만났어요: la vocale finale della radice cade nella contrazione."
+            },
+            {
+              "id": "a2-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어제 영화를 봤어요",
+              "answer": "어제 영화를 봤어요"
             }
           ]
         },
@@ -247,6 +254,13 @@
               "answer": "만날 거예요",
               "hint": "Un progetto, non un ricordo.",
               "explain": "만나다 → 만날 거예요. Le altre forme sono passato, presente, desiderio."
+            },
+            {
+              "id": "a2-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일 여행을 갈 거예요",
+              "answer": "내일 여행을 갈 거예요"
             }
           ]
         }
@@ -487,6 +501,13 @@
               "options": ["서", "고", "지만", "도"],
               "answer": "서",
               "explain": "비가 와서 집에 있었어요: la pioggia è la causa, stare a casa la conseguenza."
+            },
+            {
+              "id": "a2-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어제 피곤해서 일찍 잤어요.",
+              "answer": "어제 피곤해서 일찍 잤어요."
             }
           ]
         }
@@ -612,6 +633,13 @@
                 "나오기전에"
               ],
               "explain": "나오다 → 나오기 (tema + 기) + 전에: «prima di uscire»."
+            },
+            {
+              "id": "a2-08-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "아침을 먹고 나서 학교에 가요",
+              "answer": "아침을 먹고 나서 학교에 가요"
             }
           ]
         }

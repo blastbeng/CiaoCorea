@@ -176,6 +176,13 @@
                 }
               ],
               "explain": "In coreano il fratello maggiore ha due nomi: 오빠 se a parlare è una ragazza, 형 se è un ragazzo. Per le sorelle maggiori vale lo stesso: 언니 per una ragazza, 누나 per un ragazzo."
+            },
+            {
+              "id": "less-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 동생이 없어요",
+              "answer": "저는 동생이 없어요"
             }
 ]
         },
@@ -293,6 +300,13 @@
               "answer": "왔어요",
               "hint": "La provenienza si dice con il verbo «venire».",
               "explain": "에서 + 왔어요: «sono venuto da». La stessa struttura regge anche 한국에서 왔어요."
+            },
+            {
+              "id": "less-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 서른 살이에요",
+              "answer": "저는 서른 살이에요"
             }
           ]
         }
@@ -679,6 +693,13 @@
                 "병원"
               ],
               "explain": "병원 (byeongwon): 병 (malattia) + 원 (luogo): il luogo delle malattie."
+            },
+            {
+              "id": "less-10-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "약국이 우체국 옆에 있어요",
+              "answer": "약국이 우체국 옆에 있어요"
             }
           ]
         },

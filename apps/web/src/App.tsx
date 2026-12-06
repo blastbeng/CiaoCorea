@@ -12,6 +12,7 @@ import { ConiugaPage } from './pages/ConiugaPage';
 import { CoursePage } from './pages/CoursePage';
 import { Dashboard } from './pages/Dashboard';
 import { DialoguePage } from './pages/DialoguePage';
+import { DettatoPage } from './pages/DettatoPage';
 import { ExamPage } from './pages/ExamPage';
 import { TraguardoPage } from './pages/TraguardoPage';
 import { DialoguesPage } from './pages/DialoguesPage';
@@ -91,6 +92,7 @@ export default function App() {
         <Route path="pronuncia" element={<PronunciationPage />} />
         <Route path="numeri" element={<NumbersPage />} />
         <Route path="palestra" element={<PalestraPage />} />
+        <Route path="dettato" element={<DettatoPage />} />
         <Route path="tastiera" element={<DattiloPage />} />
         <Route path="dizionario" element={<VocabularyPage />} />
         <Route path="hanja" element={<HanjaPage />} />

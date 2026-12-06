@@ -179,6 +179,13 @@
                 "개예요?"
               ],
               "answer": "의자가 몇 개예요?"
+            },
+            {
+              "id": "cnt-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "봉투가 다섯 개 있어요",
+              "answer": "봉투가 다섯 개 있어요"
             }
           ]
         },
@@ -346,6 +353,13 @@
                 "la famiglia è di quattro persone",
                 "sono quattro in famiglia"
               ]
+            },
+            {
+              "id": "cnt-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "친구가 두 명 있어요",
+              "answer": "친구가 두 명 있어요"
             }
           ]
         },
@@ -487,6 +501,13 @@
                 "un cagnolino",
                 "un cucciolo di cane"
               ]
+            },
+            {
+              "id": "cnt-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "물고기가 네 마리 있어요",
+              "answer": "물고기가 네 마리 있어요"
             }
           ]
         },
@@ -677,6 +698,13 @@
                 }
               ],
               "explain": "명 conta le persone, 권 i libri, 장 i fogli, 대 i veicoli, 마리 gli animali: il contatore si sceglie dalla cosa, non dal numero."
+            },
+            {
+              "id": "cnt-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "공책이 두 권 있어요",
+              "answer": "공책이 두 권 있어요"
             }
 ]
         },
@@ -848,6 +876,13 @@
                 "un piatto di riso",
                 "una porzione di riso"
               ]
+            },
+            {
+              "id": "cnt-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "비빔밥 한 그릇 주세요",
+              "answer": "비빔밥 한 그릇 주세요"
             }
           ]
         }
@@ -1197,6 +1232,13 @@
               "accept": [
                 "ventuno anni"
               ]
+            },
+            {
+              "id": "cnt-07-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "우리 집은 삼 층이에요",
+              "answer": "우리 집은 삼 층이에요"
             }
           ]
         },
@@ -1562,6 +1604,13 @@
               "accept": [
                 "dujan"
               ]
+            },
+            {
+              "id": "cnt-09-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "모두 만 사천오백 원입니다.",
+              "answer": "모두 만 사천오백 원입니다."
             }
           ]
         },
@@ -1762,6 +1811,13 @@
                 "Perché è un errore del testo"
               ],
               "answer": "Perché 인분 vuole i numeri Sino"
+            },
+            {
+              "id": "cnt-10-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "예약 시간은 오후 일곱 시 삼십 분입니다.",
+              "answer": "예약 시간은 오후 일곱 시 삼십 분입니다."
             }
           ]
         }

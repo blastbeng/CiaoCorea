@@ -78,7 +78,14 @@
             {"id": "b1-01-e6", "type": "type_meaning", "prompt": "Che cosa vuol dire 월세?", "answer": "l'affitto mensile", "accept": ["affitto mensile", "affitto", "l affitto", "affitto al mese", "il canone di affitto", "canone di affitto"], "explain": "월 = mese, 세 = affitto: la cifra che paghi ogni mese. Si oppone a 보증금, che è il deposito iniziale."},
             {"id": "b1-01-e7", "type": "type_hangul", "prompt": "Scrivi in coreano «a piedi» (come mezzo per spostarsi).", "hint": "È la parola che sta davanti a 5분 nell'annuncio.", "answer": "도보", "accept": ["도보 5분", "도보로"], "explain": "도보 (步道) = cammino a piedi. 도보 5분 = cinque minuti a piedi."},
             {"id": "b1-01-e8", "type": "type_hangul", "prompt": "Scrivi in coreano «incluso / compreso».", "hint": "Nel testo appare con -됩니다: …포함됩니다.", "answer": "포함", "accept": ["포함됩니다", "포함 포함"], "explain": "포함 + 됩니다 = «è incluso». 포함 da solo è il nome: l'inclusione."},
-            {"id": "b1-01-e9", "type": "reading_mcq", "prompt": "Chi bisogna contattare per l'annuncio?", "options": ["김수진", "박민준", "신촌", "관리인"], "answer": "김수진", "explain": "Dopo 연락처 c'è il numero e il nome di chi risponde: 김수진."}
+            {"id": "b1-01-e9", "type": "reading_mcq", "prompt": "Chi bisogna contattare per l'annuncio?", "options": ["김수진", "박민준", "신촌", "관리인"], "answer": "김수진", "explain": "Dopo 연락처 c'è il numero e il nome di chi risponde: 김수진."},
+            {
+              "id": "b1-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "신촌 역세권 원룸입니다.",
+              "answer": "신촌 역세권 원룸입니다."
+            }
           ]
         },
         {
@@ -149,7 +156,14 @@
             {"id": "b1-02-e6", "type": "type_meaning", "prompt": "Che cosa vuol dire 공깃밥?", "answer": "il riso in bianco", "accept": ["riso in bianco", "riso", "il riso", "riso semplice", "una ciotola di riso", "riso bollito"], "explain": "밥 è il riso cotto: qui si ordina a parte, a 1.000 won, e accompagna il 찌개."},
             {"id": "b1-02-e7", "type": "type_hangul", "prompt": "Scrivi in coreano «pagamento» (la parola della nota in fondo).", "hint": "Appare in 결제할 수 있습니다.", "answer": "결제", "accept": ["결제하다", "결제를"], "explain": "결제 = pagamento. 결제할 수 있습니다 = «si può pagare / è possibile pagare»."},
             {"id": "b1-02-e8", "type": "type_hangul", "prompt": "Scrivi in coreano «contanti».", "hint": "La nota dice che da 1만 원 in su si accettano.", "answer": "현금", "accept": ["현금은", "현금으로"], "explain": "현금 (現金) = denaro contante, opposto a 카드 (carta)."},
-            {"id": "b1-02-e9", "type": "reading_mcq", "prompt": "Quanto costa il 김치?", "options": ["Niente: è 무료", "1.000 won", "8.000 won", "Non è in menu"], "answer": "Niente: è 무료", "explain": "김치 무료 = gratis. È il contorno che arriva sempre, senza chiederlo."}
+            {"id": "b1-02-e9", "type": "reading_mcq", "prompt": "Quanto costa il 김치?", "options": ["Niente: è 무료", "1.000 won", "8.000 won", "Non è in menu"], "answer": "Niente: è 무료", "explain": "김치 무료 = gratis. È il contorno che arriva sempre, senza chiederlo."},
+            {
+              "id": "b1-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "카드로 결제할 수 있습니다.",
+              "answer": "카드로 결제할 수 있습니다."
+            }
           ]
         },
         {
@@ -222,7 +236,14 @@
             {"id": "b105-e9", "type": "reading_mcq", "prompt": "Quando si paga il costo dei materiali?", "options": ["Il primo giorno di lezione", "Al momento dell'iscrizione", "L'ultimo giorno di lezione", "Non si paga"], "answer": "Il primo giorno di lezione", "explain": "첫날 = il primo giorno; 따로 = a parte, quindi la quota non lo comprende."},
             {"id": "b105-e10", "type": "fill_blank", "prompt": "Completa la nota sulle iscrizioni.", "text": "신청은 2월 20일___ 하세요.", "options": ["까지", "부터", "만", "에"], "answer": "까지", "explain": "까지 chiude l'intervallo («entro»); 부터 lo aprirebbe («a partire da») e cambierebbe il senso della frase."},
             {"id": "b105-e11", "type": "order_words", "prompt": "Ricostruisci: «Il costo dei materiali si paga a parte il primo giorno di lezione.»", "words": ["재료비는", "수업", "첫날에", "따로", "냅니다"], "answer": "재료비는 수업 첫날에 따로 냅니다", "explain": "Il tema apre la frase (재료비는), il verbo la chiude (냅니다); 따로 sta prima del verbo."},
-            {"id": "b105-e12", "type": "reading_mcq", "prompt": "3층 302호 significa…", "options": ["terzo piano, aula 302", "aula 3, piano 302", "302 persone al terzo piano", "tre ore e 302 minuti"], "answer": "terzo piano, aula 302", "explain": "층 è il piano e 호 il numero del locale: si legge nell'ordine in cui è scritto."}
+            {"id": "b105-e12", "type": "reading_mcq", "prompt": "3층 302호 significa…", "options": ["terzo piano, aula 302", "aula 3, piano 302", "302 persone al terzo piano", "tre ore e 302 minuti"], "answer": "terzo piano, aula 302", "explain": "층 è il piano e 호 il numero del locale: si legge nell'ordine in cui è scritto."},
+            {
+              "id": "b1-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "재료비는 수업 첫날에 따로 냅니다",
+              "answer": "재료비는 수업 첫날에 따로 냅니다"
+            }
           ]
         }
       ]
@@ -300,7 +321,14 @@
             {"id": "b1-03-e6", "type": "type_meaning", "prompt": "Che cosa vuol dire 변경되다?", "answer": "essere cambiato, spostato", "accept": ["essere cambiato", "essere spostato", "cambiato", "spostato", "cambiamento", "è cambiato", "è stato spostato"], "explain": "변경 (cambio) + 되다 (diventare/subire): la riunione non cambia da sola, le viene cambiato l'orario."},
             {"id": "b1-03-e7", "type": "type_hangul", "prompt": "Scrivi in coreano «email» (come sta nel messaggio).", "hint": "Nel testo compare con -로: … 보내 주세요.", "answer": "메일", "accept": ["메일로", "이메일"], "explain": "메일 (da «mail»): 메일로 보내 주세요 = mandala per email."},
             {"id": "b1-03-e8", "type": "type_hangul", "prompt": "Scrivi in coreano «riunione».", "hint": "È la parola che apre la frase dell'orario.", "answer": "회의", "accept": ["회의가", "회의실"], "explain": "회의 = riunione; 회의실 è la stanza dove si fa."},
-            {"id": "b1-03-e9", "type": "reading_mcq", "prompt": "Perché il messaggio usa 변경되었습니다 e 감사합니다?", "options": ["È la forma formale e piatta dello scritto", "È il parlato fra amici", "È un modo antico e poetico", "È la forma interrogativa"], "answer": "È la forma formale e piatta dello scritto", "explain": "-ㅂ니다 è il registro neutro-formale: avvisi, comunicati, notizie. Fra colleghi e al bar la stessa idea esce in forma cortese: 바뀌었어요, 괜찮아요, 고마워요."}
+            {"id": "b1-03-e9", "type": "reading_mcq", "prompt": "Perché il messaggio usa 변경되었습니다 e 감사합니다?", "options": ["È la forma formale e piatta dello scritto", "È il parlato fra amici", "È un modo antico e poetico", "È la forma interrogativa"], "answer": "È la forma formale e piatta dello scritto", "explain": "-ㅂ니다 è il registro neutro-formale: avvisi, comunicati, notizie. Fra colleghi e al bar la stessa idea esce in forma cortese: 바뀌었어요, 괜찮아요, 고마워요."},
+            {
+              "id": "b1-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "팀원 여러분, 안녕하세요.",
+              "answer": "팀원 여러분, 안녕하세요."
+            }
           ]
         },
         {
@@ -362,7 +390,14 @@
             {"id": "b1-04-e6", "type": "type_meaning", "prompt": "Che cosa vuol dire 조심하다?", "answer": "fare attenzione", "accept": ["fare attenzione", "stare attenti", "attenzione", "essere prudenti", "con prudenza", "piano"], "explain": "조심 (prudenza) + 하다: la frase che senti mille volte per strada, «attento!»."},
             {"id": "b1-04-e7", "type": "type_hangul", "prompt": "Scrivi in coreano «temperatura».", "hint": "Sta nella prima riga, con 평균.", "answer": "기온", "accept": ["기온이", "평균 기온"], "explain": "기온 (氣溫) = temperatura. 평균 기온 = temperatura media."},
             {"id": "b1-04-e8", "type": "type_hangul", "prompt": "Scrivi in coreano «neve».", "hint": "Una sola sillaba, nel verbo della seconda riga.", "answer": "눈", "accept": ["눈이", "눈이 올"], "explain": "눈 = neve (e anche «occhio»: il contesto decide, come in italiano «banco»)."},
-            {"id": "b1-04-e9", "type": "reading_mcq", "prompt": "«눈이 올 수 있습니다» esprime…", "options": ["una possibilità, non una certezza", "una certezza assoluta", "un desiderio", "un rimpianto"], "answer": "una possibilità, non una certezza", "explain": "-(으)ㄹ 수 있다 = «può accadere». Per la certezza si userebbe -ㄹ 거예요: «nevicherà». Il bollettino lascia aperta la strada, come fa anche l'italiano in questa frase."}
+            {"id": "b1-04-e9", "type": "reading_mcq", "prompt": "«눈이 올 수 있습니다» esprime…", "options": ["una possibilità, non una certezza", "una certezza assoluta", "un desiderio", "un rimpianto"], "answer": "una possibilità, non una certezza", "explain": "-(으)ㄹ 수 있다 = «può accadere». Per la certezza si userebbe -ㄹ 거예요: «nevicherà». Il bollettino lascia aperta la strada, come fa anche l'italiano in questa frase."},
+            {
+              "id": "b1-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "기상청은 이번 주에 눈이 올 수 있다고 밝혔습니다.",
+              "answer": "기상청은 이번 주에 눈이 올 수 있다고 밝혔습니다."
+            }
           ]
         }
 ,
@@ -445,7 +480,14 @@
             {"id": "b106-e9", "type": "fill_blank", "prompt": "Completa la risposta del titolare.", "text": "손님이 많___ 음식이 늦게 나올 수 있습니다.", "options": ["아서", "지만", "고", "면"], "answer": "아서", "explain": "많다 + 아서 → 많아서: la causa («siccome ci sono molti clienti») regge la frase che segue."},
             {"id": "b106-e10", "type": "order_words", "prompt": "Ricostruisci: «Il cibo era buono, ma l'attesa è stata lunga.»", "words": ["음식은", "맛있었지만", "기다리는", "시간이", "길었어요"], "answer": "음식은 맛있었지만 기다리는 시간이 길었어요", "explain": "지만 unisce le due frasi in una sola: prima il fatto positivo, poi quello negativo."},
             {"id": "b106-e11", "type": "reading_mcq", "prompt": "Che tono ha la risposta del titolare?", "options": ["Si scusa e offre qualcosa", "Nega tutto e accusa il cliente", "Chiede altri soldi", "Non risponde alla recensione"], "answer": "Si scusa e offre qualcosa", "explain": "불편을 드려 죄송합니다 + 음료를 드리겠습니다: scuse e offerta, nel registro formale del servizio clienti."},
-            {"id": "b106-e12", "type": "reading_mcq", "prompt": "40분 만에 significa…", "options": ["dopo 40 minuti", "per 40 minuti", "40 minuti prima", "ogni 40 minuti"], "answer": "dopo 40 minuti", "explain": "만에 indica il tempo che passa prima che succeda qualcosa: è arrivato dopo 40 minuti."}
+            {"id": "b106-e12", "type": "reading_mcq", "prompt": "40분 만에 significa…", "options": ["dopo 40 minuti", "per 40 minuti", "40 minuti prima", "ogni 40 minuti"], "answer": "dopo 40 minuti", "explain": "만에 indica il tempo che passa prima che succeda qualcosa: è arrivato dopo 40 minuti."},
+            {
+              "id": "b1-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "음식은 맛있었지만 기다리는 시간이 길었어요",
+              "answer": "음식은 맛있었지만 기다리는 시간이 길었어요"
+            }
           ]
         },
         {
@@ -579,6 +621,13 @@
                 "눈이 온다고해요"
               ],
               "explain": "눈이 온다고 해요: la forma esatta con la particella del soggetto 가."
+            },
+            {
+              "id": "b1-07-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일 눈이 온다고 해요",
+              "answer": "내일 눈이 온다고 해요"
             }
           ]
         }

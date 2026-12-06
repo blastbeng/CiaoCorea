@@ -569,6 +569,13 @@
               "prompt": "Scrivi «orologio»: 時 («tempo») + 計 («misura»).",
               "hint": "Due sillabe, la prima è 시.",
               "answer": "시계"
+            },
+            {
+              "id": "hanja-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "일요일에는 집에서 쉬어요",
+              "answer": "일요일에는 집에서 쉬어요"
             }
           ]
         }
@@ -758,6 +765,13 @@
                 "la telefonata"
               ],
               "explain": "통화 = 通話: 通 «passare, comunicare» + 話 «parola». È la telefonata in corso, non il telefono come oggetto."
+            },
+            {
+              "id": "hanja-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어제 친구와 전화했어요",
+              "answer": "어제 친구와 전화했어요"
             }
           ]
         },
@@ -973,6 +987,13 @@
               ],
               "answer": "Perché in questa parola 車 si legge 거: è un'eccezione da imparare.",
               "explain": "자전거 = 自轉車, ma la lettura è jajeongeo: 車 qui vale 거. Le eccezioni non si deducono, si riconoscono."
+            },
+            {
+              "id": "hanja-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "지하철로 학교에 가요",
+              "answer": "지하철로 학교에 가요"
             }
           ]
         },
@@ -1246,6 +1267,13 @@
               ],
               "answer": "Il parcheggio è un po' lontano",
               "explain": "주차장 = 駐車場, il parcheggio; 조금 = «un po'»; 멀어요 = «è lontano»."
+            },
+            {
+              "id": "hanja-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "학생들은 교실에서 한국어를 공부해요",
+              "answer": "학생들은 교실에서 한국어를 공부해요"
             }
           ]
         }

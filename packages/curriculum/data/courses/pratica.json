@@ -221,6 +221,13 @@
               "type": "type_hangul",
               "prompt": "Scrivi in coreano «farmacia».",
               "answer": "약국"
+            },
+            {
+              "id": "prat-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "약국에서 감기약을 샀어요",
+              "answer": "약국에서 감기약을 샀어요"
             }
           ]
         },
@@ -435,6 +442,13 @@
               "type": "type_hangul",
               "prompt": "Scrivi in coreano «ospedale».",
               "answer": "병원"
+            },
+            {
+              "id": "prat-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일 오전은 어때요?",
+              "answer": "내일 오전은 어때요?"
             }
           ]
         },
@@ -649,6 +663,13 @@
               "type": "type_hangul",
               "prompt": "Scrivi in coreano «acqua».",
               "answer": "물"
+            },
+            {
+              "id": "prat-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "보일러가 고장 났어요",
+              "answer": "보일러가 고장 났어요"
             }
           ]
         }

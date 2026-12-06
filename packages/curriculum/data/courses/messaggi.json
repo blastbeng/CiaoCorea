@@ -127,6 +127,13 @@
               "options": ["아니요", "네", "안녕", "반가워요"],
               "answer": "아니요",
               "explain": "아니요 nega una frase o una domanda; 아니에요 invece nega l'identità: «non sono»."
+            },
+            {
+              "id": "msg-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "안녕하세요 반가워요",
+              "answer": "안녕하세요 반가워요"
             }
           ]
         },
@@ -371,6 +378,13 @@
               "prompt": "Scrivi «insieme».",
               "answer": "같이",
               "explain": "같이 si scrive con ㄱ iniziale, ㅏ, ㅌ finale nel primo blocco e 이 nel secondo."
+            },
+            {
+              "id": "msg-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 한국어를 공부해요",
+              "answer": "저는 한국어를 공부해요"
             }
           ]
         },
@@ -490,6 +504,13 @@
               "options": ["Non ho impegni", "Ho un appuntamento", "Sono in ritardo", "Ci vediamo dopo"],
               "answer": "Non ho impegni",
               "explain": "없어요 nega 있어요: se l'appuntamento non c'è, la giornata è libera."
+            },
+            {
+              "id": "msg-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일 세 시에 만나요",
+              "answer": "내일 세 시에 만나요"
             }
           ]
         }
@@ -624,6 +645,13 @@
               "answer": "안녕",
               "accept": ["안녕!", "잘 지내"],
               "explain": "Senza 요 resta il saluto fra coetanei: 안녕. Con un adulto sarebbe 안녕하세요."
+            },
+            {
+              "id": "msg-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "나중에 문자를 보내요",
+              "answer": "나중에 문자를 보내요"
             }
           ]
         }
@@ -730,6 +758,13 @@
                 "per favore aiutatemi"
               ],
               "explain": "도와주다 (aiutare) + 주세요: la richiesta di aiuto più comune del coreano."
+            },
+            {
+              "id": "msg-08-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "창문을 열어 주세요",
+              "answer": "창문을 열어 주세요"
             }
           ]
         }

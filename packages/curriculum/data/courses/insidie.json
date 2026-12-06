@@ -133,6 +133,13 @@
                 { "ko": "씨", "it": "dopo il nome di un pari" }
               ],
               "from": "ko"
+            },
+            {
+              "id": "ins-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 민수라고 해요.",
+              "answer": "저는 민수라고 해요."
             }
           ]
         },
@@ -244,6 +251,13 @@
                 { "ko": "표가 비싸요", "it": "il biglietto è caro" }
               ],
               "from": "ko"
+            },
+            {
+              "id": "ins-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "정말 재미있었어요.",
+              "answer": "정말 재미있었어요."
             }
           ]
         },
@@ -353,6 +367,13 @@
               ],
               "answer": "교수님, 과제를 다 했습니다.",
               "explain": "Nello scritto le particelle si scrivono e il verbo va nella forma formale: 했습니다. «했어» è da amici, «했습니다요» non esiste."
+            },
+            {
+              "id": "ins-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저도 아직 안 했어요.",
+              "answer": "저도 아직 안 했어요."
             }
           ]
         }
@@ -468,6 +489,13 @@
                 { "ko": "-지 마세요", "it": "non farlo (ordine negativo)" }
               ],
               "from": "ko"
+            },
+            {
+              "id": "ins-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "시험이 있기 때문에 바빠요",
+              "answer": "시험이 있기 때문에 바빠요"
             }
           ]
         },
@@ -579,6 +607,13 @@
               "prompt": "Che cosa vuol dire «방금도 생각했어요»?",
               "answer": "ci ho pensato anche poco fa",
               "accept": ["ci ho pensato adesso", "ci pensavo anche ora", "ho pensato anche adesso"]
+            },
+            {
+              "id": "ins-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어젯밤에 뭐 했어요?",
+              "answer": "어젯밤에 뭐 했어요?"
             }
           ]
         },
@@ -689,6 +724,13 @@
                 { "ko": "뭐라고 물었어요?", "it": "che cosa ha chiesto?" }
               ],
               "from": "ko"
+            },
+            {
+              "id": "ins-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "비가 올 거라고 생각해요",
+              "answer": "비가 올 거라고 생각해요"
             }
           ]
         }

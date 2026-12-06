@@ -7,6 +7,7 @@ import type {
   CourseSkipTest,
   CourseView,
   DialogueAnswerResponse,
+  DictationResponse,
   DueCountResponse,
   DialogueDetail,
   DialogueListResponse,
@@ -120,6 +121,8 @@ export const api = {
 
   /** La sfida del giorno: un misto delle lezioni già chiuse, sempre le stesse. */
   challenge: () => request<ChallengeResponse>('GET', '/api/challenge'),
+
+  dictation: () => request<DictationResponse>('GET', '/api/dictation'),
 
   /** Corregge la sfida senza toccare il progresso delle lezioni. */
   submitChallenge: (answers: SubmitAnswer[], durationMs: number) =>

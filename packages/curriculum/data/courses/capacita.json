@@ -118,6 +118,13 @@
               "options": ["할", "하", "한", "해서"],
               "answer": "할",
               "explain": "하다 non ha 받침: 하 + -ㄹ 수 없다 → 할 수 없어요 «non so guidare»."
+            },
+            {
+              "id": "a3-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "한국어를 조금 할 줄 알아요",
+              "answer": "한국어를 조금 할 줄 알아요"
             }
           ]
         },
@@ -228,6 +235,13 @@
               "hint": "Invito cortese, la stessa forma di 먹어 보세요.",
               "answer": "보세요",
               "explain": "해 보세요 «provi a farlo»: 하다 + -아 보다 → 해 보다, poi la forma cortese 보세요."
+            },
+            {
+              "id": "a3-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "김치를 먹어 봤어요",
+              "answer": "김치를 먹어 봤어요"
             }
           ]
         },
@@ -338,6 +352,13 @@
               "options": ["들은", "듣", "듣는", "들어"],
               "answer": "들은",
               "explain": "듣다 è un verbo in ㄷ: davanti a -은 il ㄷ diventa ㄹ, quindi 들은 적이 있어요 «ho già sentito quella canzone»."
+            },
+            {
+              "id": "a3-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "한국에 가 본 적이 있어요",
+              "answer": "한국에 가 본 적이 있어요"
             }
           ]
         }
@@ -450,6 +471,13 @@
               "options": ["없을", "없는", "없어", "없고"],
               "answer": "없을",
               "explain": "없다 + -을 때 → 없을 때 «quando non c'è tempo». È un aggettivo, ma la regola del 받침 resta la stessa."
+            },
+            {
+              "id": "a3-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "바쁠 때는 아침을 못 먹어요",
+              "answer": "바쁠 때는 아침을 못 먹어요"
             }
           ]
         },
@@ -555,6 +583,13 @@
               "options": ["먹을", "먹는", "먹은", "먹이"],
               "answer": "먹을",
               "explain": "먹을 것 «quello che si mangerà»: -(으)ㄹ 것 è il futuro. 내일 rende esplicito il momento."
+            },
+            {
+              "id": "a3-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "한국 음악을 듣는 것을 좋아해요",
+              "answer": "한국 음악을 듣는 것을 좋아해요"
             }
           ]
         },
@@ -685,6 +720,13 @@
               "options": ["좋은", "좋는", "좋을", "좋인"],
               "answer": "좋은",
               "explain": "좋다 è un aggettivo: al presente davanti a 것 같다 prende -은 → 좋은 것 같아요 «sembra di buon umore»."
+            },
+            {
+              "id": "a3-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일은 비가 올 것 같아요",
+              "answer": "내일은 비가 올 것 같아요"
             }
           ]
         }

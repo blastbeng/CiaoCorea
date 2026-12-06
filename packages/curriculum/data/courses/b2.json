@@ -119,6 +119,13 @@
               ],
               "answer": "Nessuna: la seconda è la contrazione parlata della prima",
               "explain": "-다고 해요 si contrae in -대요 nel parlato. Il contenuto riportato non cambia; cambia il registro."
+            },
+            {
+              "id": "b2-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "친구가 한국어를 공부하냐고 물었어요",
+              "answer": "친구가 한국어를 공부하냐고 물었어요"
             }
           ]
         },
@@ -230,6 +237,13 @@
               "options": ["먹으라고 했어요", "먹는다고 했어요", "먹자고 했어요", "먹냐고 했어요"],
               "answer": "먹으라고 했어요",
               "explain": "-(으)라고 하다 riporta un ordine. -ㄴ/는다고 riporta un'affermazione, -자고 una proposta, -냐고 una domanda."
+            },
+            {
+              "id": "b2-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "선생님이 책을 읽으라고 하셨어요",
+              "answer": "선생님이 책을 읽으라고 하셨어요"
             }
           ]
         },
@@ -359,6 +373,13 @@
               "options": ["비가 온다고 해요", "비가 오더라고요", "비가 왔더라고요", "비가 오던데요"],
               "answer": "비가 온다고 해요",
               "explain": "-다고 해요 attribuisce l'informazione a qualcun altro; -더라고요 e -던데요 sono esperienze o osservazioni del parlante."
+            },
+            {
+              "id": "b2-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "동네가 많이 바뀌었더라고요",
+              "answer": "동네가 많이 바뀌었더라고요"
             }
           ]
         }
@@ -600,6 +621,13 @@
               ],
               "answer": "Può significare «essere letto» o «far leggere», secondo il contesto",
               "explain": "Alcuni suffissi servono sia al passivo sia al causativo. Il contesto e le particelle dicono chi fa e chi riceve l'azione."
+            },
+            {
+              "id": "b2-05-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "친구를 기다리게 했어요",
+              "answer": "친구를 기다리게 했어요"
             }
           ]
         },
@@ -773,6 +801,13 @@
               "options": ["발견되었습니다", "발견했습니다", "발견하겠습니다", "발견할 수 있습니다"],
               "answer": "발견되었습니다",
               "explain": "발견되다 è il passivo di 발견하다: la lettera è stata trovata, non «ha trovato»."
+            },
+            {
+              "id": "b2-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "점검 중에는 엘리베이터를 사용할 수 없습니다",
+              "answer": "점검 중에는 엘리베이터를 사용할 수 없습니다"
             }
           ]
         }
@@ -891,6 +926,13 @@
               "options": ["는데도", "더라도", "기는 하지만", "ㄴ다고"],
               "answer": "는데도",
               "explain": "전화했다 è un fatto reale; -는데도 lo mette in contrasto con l'assenza di risposta."
+            },
+            {
+              "id": "b2-07-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "어렵더라도 포기하지 않을 거예요",
+              "answer": "어렵더라도 포기하지 않을 거예요"
             }
           ]
         },
@@ -1000,6 +1042,13 @@
               "options": ["-거든요", "-잖아요", "-더라고요", "-자고요"],
               "answer": "-거든요",
               "explain": "-거든요 = «è che…»: aggiunge un'informazione necessaria a capire, senza dare per scontato che l'altro la sappia."
+            },
+            {
+              "id": "b2-08-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "내일 시험이 있잖아요",
+              "answer": "내일 시험이 있잖아요"
             }
           ]
         },
@@ -1111,6 +1160,13 @@
               "options": ["수록", "도록", "게", "면"],
               "answer": "수록",
               "explain": "익숙해지다 → 익숙해질수록: due cambiamenti che crescono insieme."
+            },
+            {
+              "id": "b2-09-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "볼수록 마음에 들어요",
+              "answer": "볼수록 마음에 들어요"
             }
           ]
         },
@@ -1251,6 +1307,13 @@
               "options": ["더라면", "으면", "는데도", "수록"],
               "answer": "더라면",
               "explain": "떠났더라면 좋았을 텐데요: un rimpianto cortese per un passato che non è andato così."
+            },
+            {
+              "id": "b2-10-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "그 책을 샀더라면 읽었을 거예요",
+              "answer": "그 책을 샀더라면 읽었을 거예요"
             }
           ]
         }
