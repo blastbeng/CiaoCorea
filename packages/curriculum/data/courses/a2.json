@@ -363,6 +363,13 @@
               "answer": "parole",
               "accept": ["le parole", "discorso", "il discorso", "parola"],
               "explain": "말씀 è la forma di rispetto di 말: le parole di chi va rispettato."
+            },
+            {
+              "id": "a2-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "할머니께서 댁에 계세요",
+              "answer": "할머니께서 댁에 계세요"
             }
           ]
         },

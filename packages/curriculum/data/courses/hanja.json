@@ -186,6 +186,13 @@
               ],
               "answer": "Perché 生 aggiunge «fresco»: pesce fresco, cioè pesce.",
               "explain": "생선 = 生鮮: 生 «fresco, vivo» + 鮮 «pesce». È l'esempio del perché la radice orienta ma non si traduce a formule."
+            },
+            {
+              "id": "hanja-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 대학생이에요",
+              "answer": "저는 대학생이에요"
             }
           ]
         },
@@ -373,6 +380,13 @@
                 "stato nazionale"
               ],
               "explain": "국가 = 國家: 國 paese + 家 casa/famiglia. È la nazione come istituzione, più formale di 나라."
+            },
+            {
+              "id": "hanja-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 외국인이에요",
+              "answer": "저는 외국인이에요"
             }
           ]
         },

@@ -1062,6 +1062,13 @@
               "accept": [
                 "yeoldusi"
               ]
+            },
+            {
+              "id": "cnt-06-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "아홉 시에 만나요",
+              "answer": "아홉 시에 만나요"
             }
           ]
         },
@@ -1412,6 +1419,13 @@
                 "a due a due",
                 "due alla volta"
               ]
+            },
+            {
+              "id": "cnt-08-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "한 개씩 주세요",
+              "answer": "한 개씩 주세요"
             }
           ]
         },

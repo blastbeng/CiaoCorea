@@ -759,4 +759,44 @@
     "model": "여행 전에 짐을 미리 싸 두었어요. 표도 예약해 두었어요.",
     "notes": "-아/어 두다 dice che l'azione è stata fatta prima e il risultato è pronto per quando servirà."
   }
+,
+  {
+    "id": "w-sok-02",
+    "courseSlug": "sokdam",
+    "lessonId": "sok-02",
+    "title": "Incoraggiare con i piccoli passi",
+    "task": "Scrivi una frase che cita «티끌 모아 태산» per incoraggiare chi studia poco alla volta.",
+    "words": [],
+    "must": [
+      "티끌 모아 태산"
+    ],
+    "model": "티끌 모아 태산이라고, 조금씩 공부해도 괜찮아요.",
+    "notes": "Il proverbio si cita in forma piana e si collega con -이라고: 티끌 모아 태산이라고 «come si dice, i granelli fanno la montagna»."
+  },
+  {
+    "id": "w-sok-01",
+    "courseSlug": "sokdam",
+    "lessonId": "sok-01",
+    "title": "Avvertire chi parla troppo",
+    "task": "Scrivi una frase con «발 없는 말이 천 리 간다» per avvertire un amico che parla troppo.",
+    "words": [],
+    "must": [
+      "발 없는 말이 천 리 간다"
+    ],
+    "model": "발 없는 말이 천 리 간다니까, 조심해서 말해요.",
+    "notes": "-다니까 riprende ciò che si è appena detto: «te lo dico, una parola senza piedi va lontano»."
+  },
+  {
+    "id": "w-sok-03",
+    "courseSlug": "sokdam",
+    "lessonId": "sok-03",
+    "title": "Consolare chi ha sbagliato",
+    "task": "Scrivi una frase con «원숭이도 나무에서 떨어질 때가 있다» per consolare chi ha fatto un errore.",
+    "words": [],
+    "must": [
+      "원숭이도 나무에서 떨어질 때가 있다"
+    ],
+    "model": "원숭이도 나무에서 떨어질 때가 있다니까, 너무 걱정하지 마세요.",
+    "notes": "때가 있다 regge la forma -다고: 원숭이도 나무에서 떨어질 때가 있다고 해요."
+  }
 ]

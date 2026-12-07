@@ -247,6 +247,13 @@
               "options": ["봐요", "봐", "보자", "봤어요"],
               "answer": "봐요",
               "explain": "In forma cortese il verbo prende -아/어요: 봐요. 보자 è «vediamoci», un'esortazione fra amici."
+            },
+            {
+              "id": "msg-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "지금 뭐 해",
+              "answer": "지금 뭐 해"
             }
           ]
         }

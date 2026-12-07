@@ -77,7 +77,7 @@ function Trainer({ items, onRestart }: { items: DictationItem[]; onRestart: () =
           <p className={right === items.length ? 'alert alert--ok' : 'alert alert--info'} role="status">
             {right === items.length
               ? `Tutte giuste: ${right} su ${items.length}. L'orecchio e la mano vanno d'accordo.`
-              : `${right} su ${items.length}. Le frasi sbagliate restano qui sotto: rileggile ad alta voce e riascoltale.`}
+              : `${right} su ${items.length}. Quello che hai sbagliato resta qui sotto: rileggilo ad alta voce e riascoltalo.`}
           </p>
           <ul className="gloss">
             {answers.map((answer) => (
@@ -112,7 +112,7 @@ function Trainer({ items, onRestart }: { items: DictationItem[]; onRestart: () =
       <section className="card stack">
         <div className="exercise-head">
           <span className="badge">
-            Frase {index + 1}/{items.length}
+            Dettato {index + 1}/{items.length}
           </span>
           <div className="progress" style={{ flex: 1 }}>
             <span style={{ width: `${((index + (solved ? 1 : 0)) / items.length) * 100}%` }} />
@@ -125,7 +125,7 @@ function Trainer({ items, onRestart }: { items: DictationItem[]; onRestart: () =
         </p>
 
         <p className="muted" style={{ margin: '0.2rem 0 0' }}>
-          Ascolta la frase e scrivila in coreano, con la punteggiatura che vuoi: conta quello che senti.
+          Ascolta e scrivi in coreano, con la punteggiatura che vuoi: conta quello che senti.
         </p>
 
         <div className="row" style={{ alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
@@ -166,7 +166,7 @@ function Trainer({ items, onRestart }: { items: DictationItem[]; onRestart: () =
             value={value}
             onChange={setValue}
             onSubmit={check}
-            placeholder="Scrivi la frase in coreano"
+            placeholder="Scrivi in coreano"
             autoFocus
           />
         )}
@@ -187,7 +187,7 @@ function Trainer({ items, onRestart }: { items: DictationItem[]; onRestart: () =
         {solved ? (
           <div className={`alert ${checked ? 'alert--ok' : 'alert--error'}`} aria-live="polite">
             <p>
-              <strong>{checked ? 'Giusto' : 'Non ancora'}</strong> — la frase era{' '}
+              <strong>{checked ? 'Giusto' : 'Non ancora'}</strong> — la risposta era{' '}
               <span className="ko" lang="ko">
                 {current.answer}
               </span>

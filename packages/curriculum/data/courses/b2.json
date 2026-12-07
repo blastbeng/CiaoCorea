@@ -499,6 +499,13 @@
               "options": ["에 의해", "에게", "에서", "로"],
               "answer": "에 의해",
               "explain": "Per un ente, una norma o una causa impersonale si usa -에 의해. -에게 è per le persone."
+            },
+            {
+              "id": "b2-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "문이 자동으로 열려요",
+              "answer": "문이 자동으로 열려요"
             }
           ]
         },

@@ -1,0 +1,1000 @@
+{
+  "id": "sokdam",
+  "slug": "sokdam",
+  "title": "속담 — La saggezza in una riga",
+  "titleKo": "속담",
+  "level": "B1",
+  "subtitle": "Proverbi su parole, sforzo, errori e cose impossibili",
+  "description": "Quattro lezioni per leggere i proverbi coreani come li legge un coreano: l'immagine letterale, il senso che portano e il momento in cui si dicono. Si parte dalle parole che volano, si passa dalla polvere che diventa montagna, dagli errori di chi è bravo, e si arriva alle cose facili, impossibili o doppiamente convenienti. I proverbi restano in forma piana (-다) e non prendono -요: la spiegazione è in italiano, la frase da imparare è in coreano.",
+  "units": [
+    {
+      "id": "sok-parole",
+      "title": "La parola e il silenzio",
+      "purpose": "Capire che cosa fa una parola quando esce dalla bocca, e perché i proverbi coreani insistono tanto sul silenzio.",
+      "lessons": [
+        {
+          "id": "sok-01",
+          "slug": "parole-che-volano",
+          "title": "Le parole che volano",
+          "titleKo": "말은 간다",
+          "kind": "reading",
+          "goal": "Riconoscere tre proverbi sulle parole e sul silenzio, leggerne l'immagine letterale e capire quando si citano.",
+          "durationMin": 22,
+          "points": [
+            "Un proverbio è una frase intera in forma piana: finisce in -다 (간다, 듣는다, 온다) e non prende -요. Si cita così anche dentro un discorso cortese.",
+            "발 없는 말이 천 리 간다: «una parola senza piedi percorre mille 리». 발 è il piede, 없는 è «che non ha», 천 리 è una distanza di circa quattrocento chilometri: quello che dici viaggia lontano.",
+            "낮말은 새가 듣고 밤말은 쥐가 듣는다: «le parole del giorno le ascolta un uccello, quelle della notte un topo». Non esistono discorsi che restino nascosti.",
+            "In 낮말은… 밤말은… la particella -은/는 non presenta il tema ma mette i due momenti uno contro l'altro: di giorno, di notte.",
+            "호랑이도 제 말 하면 온다: «anche la tigre arriva se la nomini». 제 è «proprio, il proprio»: 제 말 è «le parole su di sé».",
+            "Il proverbio commenta la situazione, non la descrive: si dice dopo il fatto, spesso con -다고 하잖아요 «come si dice…».",
+            "Nel discorso indiretto il proverbio resta invariato e prende -고 하다: 발 없는 말이 천 리 간다고 했어요 «hanno detto che…»."
+          ],
+          "vocab": [
+            {
+              "ko": "발",
+              "it": "piede",
+              "rr": "bal"
+            },
+            {
+              "ko": "말",
+              "it": "parola, discorso",
+              "rr": "mal"
+            },
+            {
+              "ko": "천 리",
+              "it": "mille 리 (circa 400 km)",
+              "rr": "cheon ri"
+            },
+            {
+              "ko": "낮",
+              "it": "giorno (le ore di luce)",
+              "rr": "nat"
+            },
+            {
+              "ko": "밤",
+              "it": "notte",
+              "rr": "bam"
+            },
+            {
+              "ko": "새",
+              "it": "uccello",
+              "rr": "sae"
+            },
+            {
+              "ko": "쥐",
+              "it": "topo",
+              "rr": "jwi"
+            },
+            {
+              "ko": "소문",
+              "it": "diceria, voce",
+              "rr": "somun"
+            },
+            {
+              "ko": "동료",
+              "it": "collega",
+              "rr": "dongnyo"
+            },
+            {
+              "ko": "아끼다",
+              "it": "risparmiare, aver cura di",
+              "rr": "akkida"
+            },
+            {
+              "ko": "결국",
+              "it": "alla fine",
+              "rr": "gyeolguk"
+            },
+            {
+              "ko": "호랑이",
+              "it": "tigre",
+              "rr": "horangi"
+            },
+            {
+              "ko": "제",
+              "it": "proprio, il proprio",
+              "rr": "je"
+            },
+            {
+              "ko": "나타나다",
+              "it": "comparire, presentarsi",
+              "rr": "natanada"
+            },
+            {
+              "ko": "솔직히",
+              "it": "sinceramente",
+              "rr": "soljiki"
+            }
+          ],
+          "passages": [
+            {
+              "title": "소문은 빠르다",
+              "lines": [
+                "어제 회사에서 있었던 일을 친구에게 말했어요.",
+                "그런데 오늘 아침, 다른 동료가 그 이야기를 이미 알고 있었어요.",
+                "발 없는 말이 천 리 간다고, 소문은 정말 빠릅니다.",
+                "그래서 요즘은 말을 아끼려고 합니다.",
+                "낮말은 새가 듣고 밤말은 쥐가 듣는다고 하잖아요.",
+                "누군가에 대해 나쁜 말을 하면 결국 그 사람에게도 전해집니다.",
+                "호랑이도 제 말 하면 온다고, 그 사람 이야기를 하다 보면 정말 그 사람이 나타나기도 해요."
+              ],
+              "gloss": [
+                {
+                  "ko": "소문",
+                  "it": "diceria, voce",
+                  "rr": "somun"
+                },
+                {
+                  "ko": "동료",
+                  "it": "collega",
+                  "rr": "dongnyo"
+                },
+                {
+                  "ko": "이미",
+                  "it": "già",
+                  "rr": "imi"
+                },
+                {
+                  "ko": "아끼다",
+                  "it": "risparmiare, aver cura di",
+                  "rr": "akkida"
+                },
+                {
+                  "ko": "나쁜",
+                  "it": "cattivo",
+                  "rr": "nappeun"
+                },
+                {
+                  "ko": "결국",
+                  "it": "alla fine",
+                  "rr": "gyeolguk"
+                },
+                {
+                  "ko": "나타나다",
+                  "it": "comparire",
+                  "rr": "natanada"
+                }
+              ],
+              "translation": "Ho raccontato a un amico una cosa successa ieri in ufficio. Eppure stamattina un altro collega conosceva già quella storia. «Una parola senza piedi percorre mille 리»: le voci corrono davvero. Per questo, ultimamente, cerco di risparmiare le parole. «Le parole del giorno le sente un uccello, quelle della notte un topo», no? Se dici male di qualcuno, alla fine arriva alle sue orecchie. «Anche la tigre arriva se la nomini»: a forza di parlare di una persona, capita che quella persona si presenti davvero."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sok-01-e1",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "발 없는 말이 천 ___ 간다.",
+              "answer": "리",
+              "explain": "천 리 è «mille 리»: la distanza che una parola percorre anche senza piedi."
+            },
+            {
+              "id": "sok-01-e2",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "낮말은 새가 듣고 밤말은 ___ 듣는다.",
+              "answer": "쥐가",
+              "explain": "쥐 è il topo: di notte ascolta lui. La particella 가 segna il soggetto."
+            },
+            {
+              "id": "sok-01-e3",
+              "type": "order_words",
+              "prompt": "Rimetti il proverbio nell'ordine giusto.",
+              "words": [
+                "호랑이도",
+                "제",
+                "말",
+                "하면",
+                "온다"
+              ],
+              "answer": "호랑이도 제 말 하면 온다",
+              "explain": "도 «anche», 제 «proprio»: anche la tigre arriva se la nomini."
+            },
+            {
+              "id": "sok-01-e4",
+              "type": "reading_mcq",
+              "prompt": "«발 없는 말이 천 리 간다.» Che cosa vuol dire?",
+              "options": [
+                "Che una parola detta viaggia lontano e non si richiama.",
+                "Che chi non ha piedi non può camminare.",
+                "Che le notizie arrivano solo se qualcuno le porta.",
+                "Che il silenzio è sempre la scelta migliore."
+              ],
+              "answer": "Che una parola detta viaggia lontano e non si richiama.",
+              "explain": "L'immagine è quella di una parola che cammina da sola: la distanza non la ferma."
+            },
+            {
+              "id": "sok-01-e5",
+              "type": "reading_mcq",
+              "prompt": "Un collega parla male di una persona assente, e quella entra nella stanza. Quale proverbio commenta la scena?",
+              "options": [
+                "호랑이도 제 말 하면 온다",
+                "티끌 모아 태산",
+                "시작이 반이다",
+                "누워서 떡 먹기"
+              ],
+              "answer": "호랑이도 제 말 하면 온다",
+              "explain": "La persona di cui si parla arriva: è il momento giusto per questo proverbio."
+            },
+            {
+              "id": "sok-01-e6",
+              "type": "match_pairs",
+              "prompt": "Collega ogni proverbio al suo senso.",
+              "from": "ko",
+              "pairs": [
+                {
+                  "ko": "발 없는 말이 천 리 간다",
+                  "it": "Una parola detta viaggia lontano."
+                },
+                {
+                  "ko": "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+                  "it": "Anche le parole dette in segreto si scoprono."
+                },
+                {
+                  "ko": "호랑이도 제 말 하면 온다",
+                  "it": "Parli di qualcuno e quello arriva."
+                }
+              ]
+            },
+            {
+              "id": "sok-01-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa significa «소문»?",
+              "answer": "diceria",
+              "accept": [
+                "voce",
+                "pettegolezzo",
+                "la diceria"
+              ],
+              "explain": "소문 è la voce che gira: 소문이 났어요 «si è sparsa la voce»."
+            },
+            {
+              "id": "sok-01-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi il proverbio come si scrive.",
+              "speak": "발 없는 말이 천 리 간다",
+              "answer": "발 없는 말이 천 리 간다"
+            }
+          ]
+        },
+        {
+          "id": "sok-02",
+          "slug": "la-polvere-e-la-montagna",
+          "title": "La polvere e la montagna",
+          "titleKo": "티끌 모아 태산",
+          "kind": "reading",
+          "goal": "Leggere tre proverbi sullo sforzo e sui piccoli passi, e usarli per incoraggiare senza rimproverare.",
+          "durationMin": 20,
+          "points": [
+            "티끌 모아 태산: «i granelli di polvere, raccolti, fanno il monte Tai». 티끌 è un granello minuscolo, 태산 è la montagna proverbiale: i piccoli risparmi, messi insieme, diventano una ricchezza.",
+            "모아 è la forma di 모으다 «raccogliere» che collega due azioni: 모아 보세요 «prova a metterli insieme». Il proverbio è una frase nominale, senza verbo finale.",
+            "시작이 반이다: «cominciare è metà». 반 è la metà di un lavoro: il resto viene dopo, ma la parte difficile è decidere di iniziare.",
+            "In 시작이 반이다 il soggetto è 시작, «l'inizio»: la particella 이 segna il soggetto anche quando il soggetto è un nome astratto.",
+            "고생 끝에 낙이 온다: «dopo la fatica arriva il piacere». 고생 è lo stento, 낙 è la gioia che viene dopo; 끝에 significa «alla fine di».",
+            "I proverbi sullo sforzo servono a incoraggiare, non a rimproverare: si dicono a chi è stanco, insieme a un consiglio concreto (조금씩 하다 보면 돼요).",
+            "티끌 모아 태산 si dice anche dei soldi: 십 원이라도 모으면… «anche dieci won, se li metti da parte…»."
+          ],
+          "vocab": [
+            {
+              "ko": "티끌",
+              "it": "granello di polvere",
+              "rr": "tikkeul"
+            },
+            {
+              "ko": "모으다",
+              "it": "raccogliere, mettere da parte",
+              "rr": "moeuda"
+            },
+            {
+              "ko": "태산",
+              "it": "il monte Tai; montagna enorme",
+              "rr": "taesan"
+            },
+            {
+              "ko": "시작",
+              "it": "inizio",
+              "rr": "sijak"
+            },
+            {
+              "ko": "반",
+              "it": "metà",
+              "rr": "ban"
+            },
+            {
+              "ko": "고생",
+              "it": "stento, fatica",
+              "rr": "gosaeng"
+            },
+            {
+              "ko": "끝",
+              "it": "fine",
+              "rr": "kkeut"
+            },
+            {
+              "ko": "낙",
+              "it": "gioia, piacere",
+              "rr": "nak"
+            },
+            {
+              "ko": "첫걸음",
+              "it": "primo passo",
+              "rr": "cheotgeoreum"
+            },
+            {
+              "ko": "일단",
+              "it": "una volta che, intanto",
+              "rr": "ildan"
+            },
+            {
+              "ko": "합격하다",
+              "it": "essere promosso, superare un esame",
+              "rr": "hapgyeokada"
+            },
+            {
+              "ko": "단어",
+              "it": "parola (del vocabolario)",
+              "rr": "daneo"
+            },
+            {
+              "ko": "외우다",
+              "it": "imparare a memoria",
+              "rr": "oeuda"
+            },
+            {
+              "ko": "뉴스",
+              "it": "notiziario",
+              "rr": "nyuseu"
+            },
+            {
+              "ko": "힘들다",
+              "it": "essere faticoso, duro",
+              "rr": "himdeulda"
+            }
+          ],
+          "passages": [
+            {
+              "title": "조금씩, 매일",
+              "lines": [
+                "한국어를 배운 지 일 년이 되었습니다.",
+                "처음에는 하루에 단어 열 개를 외우는 것도 힘들었어요.",
+                "하지만 티끌 모아 태산이라고, 조금씩 모으다 보니 이제는 뉴스도 읽습니다.",
+                "시작이 반이라고 했어요.",
+                "첫걸음이 제일 어렵지, 일단 시작하면 길이 보입니다.",
+                "물론 힘든 날도 많습니다.",
+                "그래도 고생 끝에 낙이 온다고, 시험에 합격하는 날을 기다리고 있습니다."
+              ],
+              "gloss": [
+                {
+                  "ko": "티끌",
+                  "it": "granello di polvere",
+                  "rr": "tikkeul"
+                },
+                {
+                  "ko": "모으다",
+                  "it": "raccogliere, mettere da parte",
+                  "rr": "moeuda"
+                },
+                {
+                  "ko": "첫걸음",
+                  "it": "primo passo",
+                  "rr": "cheotgeoreum"
+                },
+                {
+                  "ko": "일단",
+                  "it": "una volta che, intanto",
+                  "rr": "ildan"
+                },
+                {
+                  "ko": "합격하다",
+                  "it": "essere promosso, superare un esame",
+                  "rr": "hapgyeokada"
+                },
+                {
+                  "ko": "뉴스",
+                  "it": "notiziario",
+                  "rr": "nyuseu"
+                },
+                {
+                  "ko": "힘들다",
+                  "it": "essere faticoso",
+                  "rr": "himdeulda"
+                }
+              ],
+              "translation": "È passato un anno da quando studio il coreano. All'inizio era faticoso anche imparare a memoria dieci parole al giorno. Ma «i granelli di polvere fanno il monte Tai»: raccogliendole poco alla volta, ora leggo anche le notizie. «Cominciare è metà», dice il proverbio. Il primo passo è il più difficile; una volta iniziato, la strada si vede. Certo, ci sono anche giornate dure. Eppure, «dopo la fatica arriva la gioia»: aspetto il giorno in cui supererò l'esame."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sok-02-e1",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "티끌 모아 ___.",
+              "answer": "태산",
+              "explain": "태산 è la montagna che nasce dai granelli: il risultato grande dei piccoli passi."
+            },
+            {
+              "id": "sok-02-e2",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "시작이 ___이다.",
+              "answer": "반",
+              "explain": "반 è «metà»: cominciare è già metà dell'opera."
+            },
+            {
+              "id": "sok-02-e3",
+              "type": "order_words",
+              "prompt": "Rimetti il proverbio nell'ordine giusto.",
+              "words": [
+                "고생",
+                "끝에",
+                "낙이",
+                "온다"
+              ],
+              "answer": "고생 끝에 낙이 온다",
+              "explain": "끝에 «alla fine di»: dopo il 고생 arriva il 낙."
+            },
+            {
+              "id": "sok-02-e4",
+              "type": "match_pairs",
+              "prompt": "Collega ogni proverbio al suo senso.",
+              "from": "ko",
+              "pairs": [
+                {
+                  "ko": "티끌 모아 태산",
+                  "it": "I piccoli risparmi diventano una grande ricchezza."
+                },
+                {
+                  "ko": "시작이 반이다",
+                  "it": "Cominciare è metà del lavoro."
+                },
+                {
+                  "ko": "고생 끝에 낙이 온다",
+                  "it": "Dopo la fatica arriva la gioia."
+                }
+              ]
+            },
+            {
+              "id": "sok-02-e5",
+              "type": "reading_mcq",
+              "prompt": "«티끌 모아 태산.» Che cosa vuol dire?",
+              "options": [
+                "Che le cose piccole, messe insieme, diventano grandi.",
+                "Che la polvere rende le montagne invisibili.",
+                "Che i soldi si spendono tutti insieme.",
+                "Che una montagna si scala un passo alla volta, ma solo in montagna."
+              ],
+              "answer": "Che le cose piccole, messe insieme, diventano grandi.",
+              "explain": "L'immagine è il cumulo: ogni granello è insignificante, il risultato no."
+            },
+            {
+              "id": "sok-02-e6",
+              "type": "reading_mcq",
+              "prompt": "«조금씩 모으다 보니 이제는 뉴스도 읽습니다.» Che cosa racconta il brano?",
+              "options": [
+                "Che i piccoli progressi quotidiani hanno portato a leggere testi veri.",
+                "Che il protagonista leggeva le notizie già il primo giorno.",
+                "Che il protagonista ha smesso di studiare il coreano.",
+                "Che per leggere le notizie basta un anno di corso."
+              ],
+              "answer": "Che i piccoli progressi quotidiani hanno portato a leggere testi veri.",
+              "explain": "모으다 보니 «raccogliendo, a poco a poco»: è il risultato di un'abitudine, non di un salto."
+            },
+            {
+              "id": "sok-02-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa significa «외우다»?",
+              "answer": "imparare a memoria",
+              "accept": [
+                "memorizzare",
+                "imparare a memoria",
+                "studiare a memoria"
+              ],
+              "explain": "외우다 è imparare a memoria; 단어를 외우다 «imparare le parole a memoria»."
+            },
+            {
+              "id": "sok-02-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi il proverbio come si scrive.",
+              "speak": "시작이 반이다",
+              "answer": "시작이 반이다"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sok-errori",
+      "title": "Sbagliare, riparare, guardare",
+      "purpose": "Imparare i proverbi dell'errore e della svista: consolare chi sbaglia, avvertire chi rimanda, e accorgersi di ciò che è sotto gli occhi.",
+      "lessons": [
+        {
+          "id": "sok-03",
+          "slug": "sbagliare-e-riparare",
+          "title": "Sbagliare e riparare",
+          "titleKo": "실수와 후회",
+          "kind": "reading",
+          "goal": "Leggere tre proverbi sull'errore, sulla riparazione tardiva e sulle cose vicine che non si vedono.",
+          "durationMin": 22,
+          "points": [
+            "원숭이도 나무에서 떨어질 때가 있다: «anche la scimmia ha il momento in cui cade dall'albero». Non dice che cade sempre: dice che capita anche a chi è bravo.",
+            "떨어질 때 è la forma che modifica 때, «il momento in cui cade»: radice + -(으)ㄹ + 때. Qui il verbo resta al futuro/possibile, non al passato.",
+            "소 잃고 외양간 고친다: «perde il bue e aggiusta la stalla». 잃고 è «perde e», 외양간 è la stalla dei bovini: si corre ai ripari quando ormai è tardi.",
+            "고치다 è «riparare, correggere»: 고친다 è la forma piana del presente, quella che i proverbi usano per tutti.",
+            "등잔 밑이 어둡다: «sotto la lampada a olio è buio». 등잔 è la lampada, 밑 è «sotto»: ciò che hai vicino è proprio quello che non vedi.",
+            "Questi proverbi si dicono per consolare o per avvertire: 원숭이도… consola chi ha sbagliato, 소 잃고… critica chi si muove tardi, 등잔 밑이… fa notare una svista.",
+            "La forma in -고 (잃고, 먹고) collega due azioni e non dice il tempo: è il verbo che segue a portare il passato o il presente."
+          ],
+          "vocab": [
+            {
+              "ko": "원숭이",
+              "it": "scimmia",
+              "rr": "wonsungi"
+            },
+            {
+              "ko": "떨어지다",
+              "it": "cadere",
+              "rr": "tteoreojida"
+            },
+            {
+              "ko": "실수",
+              "it": "errore, sbaglio",
+              "rr": "silsu"
+            },
+            {
+              "ko": "틀리다",
+              "it": "sbagliare, essere errato",
+              "rr": "teullida"
+            },
+            {
+              "ko": "자신",
+              "it": "fiducia in sé; se stesso",
+              "rr": "jasin"
+            },
+            {
+              "ko": "소",
+              "it": "bue, mucca",
+              "rr": "so"
+            },
+            {
+              "ko": "잃다",
+              "it": "perdere",
+              "rr": "ilta"
+            },
+            {
+              "ko": "외양간",
+              "it": "stalla dei bovini",
+              "rr": "oeyanggan"
+            },
+            {
+              "ko": "고치다",
+              "it": "riparare, correggere",
+              "rr": "gochida"
+            },
+            {
+              "ko": "등잔",
+              "it": "lampada a olio",
+              "rr": "deungjan"
+            },
+            {
+              "ko": "밑",
+              "it": "sotto, la parte inferiore",
+              "rr": "mit"
+            },
+            {
+              "ko": "어둡다",
+              "it": "essere buio",
+              "rr": "eodupda"
+            },
+            {
+              "ko": "정작",
+              "it": "proprio, in realtà",
+              "rr": "jeongjak"
+            },
+            {
+              "ko": "소용",
+              "it": "utilità, effetto",
+              "rr": "soyong"
+            },
+            {
+              "ko": "공책",
+              "it": "quaderno",
+              "rr": "gongchaek"
+            }
+          ],
+          "passages": [
+            {
+              "title": "늦은 후회",
+              "lines": [
+                "어제 시험에서 실수했어요.",
+                "원래 자신 있던 문제를 틀렸습니다.",
+                "원숭이도 나무에서 떨어질 때가 있다고, 잘하는 사람도 실수할 수 있다는 걸 알았어요.",
+                "그런데 친구는 시험 전날에야 책을 폈어요.",
+                "소 잃고 외양간 고친다고, 늦게 준비하면 소용이 없습니다.",
+                "저도 등잔 밑이 어둡다고, 정작 제 책상 위에 있던 공책을 한 시간이나 찾았어요."
+              ],
+              "gloss": [
+                {
+                  "ko": "실수",
+                  "it": "errore, sbaglio",
+                  "rr": "silsu"
+                },
+                {
+                  "ko": "자신",
+                  "it": "fiducia in sé",
+                  "rr": "jasin"
+                },
+                {
+                  "ko": "틀리다",
+                  "it": "sbagliare",
+                  "rr": "teullida"
+                },
+                {
+                  "ko": "외양간",
+                  "it": "stalla dei bovini",
+                  "rr": "oeyanggan"
+                },
+                {
+                  "ko": "소용",
+                  "it": "utilità, effetto",
+                  "rr": "soyong"
+                },
+                {
+                  "ko": "정작",
+                  "it": "proprio, in realtà",
+                  "rr": "jeongjak"
+                },
+                {
+                  "ko": "공책",
+                  "it": "quaderno",
+                  "rr": "gongchaek"
+                }
+              ],
+              "translation": "Ieri ho sbagliato un esercizio all'esame. Ho sbagliato un problema in cui di solito avevo fiducia. «Anche la scimmia cade dall'albero»: ho capito che anche chi è bravo può sbagliare. Il mio amico, però, ha aperto il libro solo il giorno prima dell'esame. «Perduto il bue, aggiusta la stalla»: prepararsi tardi non serve a nulla. Anch'io «sotto la lampada è buio»: ho cercato per un'ora il quaderno che stava proprio sulla mia scrivania."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sok-03-e1",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "원숭이도 나무에서 ___ 때가 있다.",
+              "answer": "떨어질",
+              "explain": "떨어질 때 «il momento in cui cade»: -(으)ㄹ + 때."
+            },
+            {
+              "id": "sok-03-e2",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "소 잃고 ___ 고친다.",
+              "answer": "외양간",
+              "explain": "외양간 è la stalla: la ripari dopo aver perso il bue, cioè troppo tardi."
+            },
+            {
+              "id": "sok-03-e3",
+              "type": "order_words",
+              "prompt": "Rimetti il proverbio nell'ordine giusto.",
+              "words": [
+                "등잔",
+                "밑이",
+                "어둡다"
+              ],
+              "answer": "등잔 밑이 어둡다",
+              "explain": "밑이 è «la parte sotto»: sotto la lampada regna il buio."
+            },
+            {
+              "id": "sok-03-e4",
+              "type": "reading_mcq",
+              "prompt": "«소 잃고 외양간 고친다.» Che cosa vuol dire?",
+              "options": [
+                "Che ci si occupa del problema solo dopo che è già successo.",
+                "Che chi perde un bue deve comprarne un altro.",
+                "Che le stalle vanno costruite lontano da casa.",
+                "Che gli animali vanno chiusi prima di uscire."
+              ],
+              "answer": "Che ci si occupa del problema solo dopo che è già successo.",
+              "explain": "La riparazione arriva quando il danno è fatto: è il proverbio della prevenzione mancata."
+            },
+            {
+              "id": "sok-03-e5",
+              "type": "reading_mcq",
+              "prompt": "Cerchi gli occhiali e li hai sulla testa. Quale proverbio descrive la scena?",
+              "options": [
+                "등잔 밑이 어둡다",
+                "고생 끝에 낙이 온다",
+                "티끌 모아 태산",
+                "꿩 먹고 알 먹는다"
+              ],
+              "answer": "등잔 밑이 어둡다",
+              "explain": "La cosa più vicina è quella che sfugge: «sotto la lampada è buio»."
+            },
+            {
+              "id": "sok-03-e6",
+              "type": "match_pairs",
+              "prompt": "Collega ogni proverbio al suo senso.",
+              "from": "ko",
+              "pairs": [
+                {
+                  "ko": "원숭이도 나무에서 떨어질 때가 있다",
+                  "it": "Anche chi è bravo può sbagliare."
+                },
+                {
+                  "ko": "소 잃고 외양간 고친다",
+                  "it": "Si ripara il danno quando ormai è tardi."
+                },
+                {
+                  "ko": "등잔 밑이 어둡다",
+                  "it": "La cosa che hai vicino è quella che non vedi."
+                }
+              ]
+            },
+            {
+              "id": "sok-03-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa significa «실수»?",
+              "answer": "errore",
+              "accept": [
+                "sbaglio",
+                "un errore",
+                "lo sbaglio"
+              ],
+              "explain": "실수 è l'errore; 실수하다 «sbagliare»."
+            },
+            {
+              "id": "sok-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi il proverbio come si scrive.",
+              "speak": "소 잃고 외양간 고친다",
+              "answer": "소 잃고 외양간 고친다"
+            }
+          ]
+        },
+        {
+          "id": "sok-04",
+          "slug": "facile-impossibile-doppio",
+          "title": "Facile, impossibile, doppio",
+          "titleKo": "쉬움과 어려움",
+          "kind": "reading",
+          "goal": "Riconoscere i proverbi dell'estrema facilità, dell'impresa quasi impossibile, della veduta stretta e del doppio guadagno.",
+          "durationMin": 24,
+          "points": [
+            "누워서 떡 먹기: «mangiare il 떡 stando sdraiato». 눕다 è «sdraiarsi», 떡 è la torta di riso: un'azione che non chiede nessuno sforzo.",
+            "누워서 è la forma in -아/어서 di 눕다, con la ㅂ che diventa 우 (누워서): dice il modo, «stando sdraiato», non il tempo.",
+            "하늘의 별 따기: «cogliere le stelle del cielo». 따다 è «cogliere, staccare»; -기 trasforma il verbo in un nome: 따기 è «il cogliere».",
+            "우물 안 개구리: «la rana nel pozzo». 우물 è il pozzo, 개구리 la rana: chi vede solo il proprio angolo di mondo e crede che sia tutto.",
+            "꿩 먹고 알 먹는다: «mangia il fagiano e anche le uova». 꿩 è il fagiano, 알 l'uovo: un solo lavoro, due vantaggi. Si sente anche 꿩 먹고 알 먹고.",
+            "Le forme in -기 (따기, 먹기) sono nomi: nei proverbi etichettano l'azione, e valgono anche fuori (듣기 «l'ascoltare»).",
+            "누워서 떡 먹기 e 하늘의 별 따기 sono due estremi: la prima dice «facilissimo», la seconda «quasi impossibile». Non sono giudizi sullo stesso lavoro."
+          ],
+          "vocab": [
+            {
+              "ko": "눕다",
+              "it": "sdraiarsi",
+              "rr": "nupda"
+            },
+            {
+              "ko": "떡",
+              "it": "torta di riso",
+              "rr": "tteok"
+            },
+            {
+              "ko": "별",
+              "it": "stella",
+              "rr": "byeol"
+            },
+            {
+              "ko": "따다",
+              "it": "cogliere, staccare",
+              "rr": "ttada"
+            },
+            {
+              "ko": "우물",
+              "it": "pozzo",
+              "rr": "umul"
+            },
+            {
+              "ko": "개구리",
+              "it": "rana",
+              "rr": "gaeguri"
+            },
+            {
+              "ko": "꿩",
+              "it": "fagiano",
+              "rr": "kkwong"
+            },
+            {
+              "ko": "알",
+              "it": "uovo",
+              "rr": "al"
+            },
+            {
+              "ko": "셈",
+              "it": "conto; il fatto che",
+              "rr": "sem"
+            },
+            {
+              "ko": "라면",
+              "it": "ramyeon, noodles istantanei",
+              "rr": "ramyeon"
+            },
+            {
+              "ko": "끓이다",
+              "it": "far bollire",
+              "rr": "kkeurida"
+            },
+            {
+              "ko": "학원",
+              "it": "istituto privato, scuola di ripetizioni",
+              "rr": "hagwon"
+            },
+            {
+              "ko": "대회",
+              "it": "gara, competizione",
+              "rr": "daehoe"
+            },
+            {
+              "ko": "상",
+              "it": "premio",
+              "rr": "sang"
+            },
+            {
+              "ko": "사귀다",
+              "it": "fare amicizia, frequentare",
+              "rr": "sagwida"
+            }
+          ],
+          "passages": [
+            {
+              "title": "라면과 프랑스 요리",
+              "lines": [
+                "제 친구는 요리를 아주 잘해요.",
+                "라면 끓이기는 누워서 떡 먹기예요.",
+                "그런데 프랑스 요리는 하늘의 별 따기처럼 어려워합니다.",
+                "그래도 요리 학원에 다니면서 조금씩 배우고 있어요.",
+                "예전에는 우리 동네에서만 살아서 우물 안 개구리였는데, 이제는 여러 나라 음식을 먹어 봅니다.",
+                "지난주에는 요리 대회에서 상도 받고 새 친구도 사귀었어요.",
+                "꿩 먹고 알 먹은 셈이지요."
+              ],
+              "gloss": [
+                {
+                  "ko": "라면",
+                  "it": "ramyeon, noodles istantanei",
+                  "rr": "ramyeon"
+                },
+                {
+                  "ko": "끓이다",
+                  "it": "far bollire",
+                  "rr": "kkeurida"
+                },
+                {
+                  "ko": "학원",
+                  "it": "istituto privato",
+                  "rr": "hagwon"
+                },
+                {
+                  "ko": "대회",
+                  "it": "gara",
+                  "rr": "daehoe"
+                },
+                {
+                  "ko": "상",
+                  "it": "premio",
+                  "rr": "sang"
+                },
+                {
+                  "ko": "사귀다",
+                  "it": "fare amicizia",
+                  "rr": "sagwida"
+                },
+                {
+                  "ko": "셈",
+                  "it": "conto; il fatto che",
+                  "rr": "sem"
+                }
+              ],
+              "translation": "Il mio amico cucina molto bene. Preparare i ramyeon per lui è «mangiare il 떡 sdraiato». La cucina francese, invece, la trova difficile «come cogliere le stelle dal cielo». Eppure frequenta una scuola di cucina e impara poco alla volta. Prima viveva solo nel nostro quartiere, una vera «rana nel pozzo»; ora assaggia cibi di molti paesi. La settimana scorsa ha ricevuto un premio a una gara di cucina e ha anche fatto nuove amicizie. È stato un «mangiare il fagiano e le uova»: due vantaggi in un colpo."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "sok-04-e1",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "누워서 ___ 먹기.",
+              "answer": "떡",
+              "explain": "떡 è la torta di riso: mangiarla sdraiati è il massimo della comodità."
+            },
+            {
+              "id": "sok-04-e2",
+              "type": "fill_blank",
+              "prompt": "Completa il proverbio.",
+              "text": "우물 안 ___.",
+              "answer": "개구리",
+              "explain": "개구리 è la rana: nel pozzo vede solo il proprio pezzo di cielo."
+            },
+            {
+              "id": "sok-04-e3",
+              "type": "order_words",
+              "prompt": "Rimetti il proverbio nell'ordine giusto.",
+              "words": [
+                "꿩",
+                "먹고",
+                "알",
+                "먹는다"
+              ],
+              "answer": "꿩 먹고 알 먹는다",
+              "explain": "Un solo lavoro, due guadagni: il fagiano e le uova."
+            },
+            {
+              "id": "sok-04-e4",
+              "type": "match_pairs",
+              "prompt": "Collega ogni proverbio al suo senso.",
+              "from": "ko",
+              "pairs": [
+                {
+                  "ko": "누워서 떡 먹기",
+                  "it": "Una cosa facilissima, senza sforzo."
+                },
+                {
+                  "ko": "하늘의 별 따기",
+                  "it": "Una cosa quasi impossibile."
+                },
+                {
+                  "ko": "우물 안 개구리",
+                  "it": "Chi ha una veduta stretta del mondo."
+                },
+                {
+                  "ko": "꿩 먹고 알 먹는다",
+                  "it": "Due vantaggi da un solo lavoro."
+                }
+              ]
+            },
+            {
+              "id": "sok-04-e5",
+              "type": "reading_mcq",
+              "prompt": "«하늘의 별 따기.» Che cosa vuol dire?",
+              "options": [
+                "Che una cosa è difficilissima, quasi impossibile.",
+                "Che una cosa è molto romantica.",
+                "Che le stelle si possono toccare di notte.",
+                "Che basta alzare lo sguardo per risolvere un problema."
+              ],
+              "answer": "Che una cosa è difficilissima, quasi impossibile.",
+              "explain": "Cogliere una stella è l'immagine dell'impresa fuori portata."
+            },
+            {
+              "id": "sok-04-e6",
+              "type": "reading_mcq",
+              "prompt": "Un lavoro non richiede nessuno sforzo. Quale proverbio lo descrive?",
+              "options": [
+                "누워서 떡 먹기",
+                "소 잃고 외양간 고친다",
+                "시작이 반이다",
+                "낮말은 새가 듣고 밤말은 쥐가 듣는다"
+              ],
+              "answer": "누워서 떡 먹기",
+              "explain": "È l'immagine della facilità assoluta: mangiare senza nemmeno alzarsi."
+            },
+            {
+              "id": "sok-04-e7",
+              "type": "type_meaning",
+              "prompt": "Che cosa significa «사귀다»?",
+              "answer": "fare amicizia",
+              "accept": [
+                "conoscere",
+                "stringere amicizia",
+                "frequentare"
+              ],
+              "explain": "사귀다 è «conoscere e frequentare»: 친구를 사귀다 «farsi degli amici»."
+            },
+            {
+              "id": "sok-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi il proverbio come si scrive.",
+              "speak": "우물 안 개구리",
+              "answer": "우물 안 개구리"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

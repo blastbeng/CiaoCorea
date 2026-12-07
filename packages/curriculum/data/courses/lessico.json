@@ -418,6 +418,13 @@
               "answer": "carne",
               "accept": ["la carne"],
               "explain": "고기 è la carne; 소고기 è il manzo, 돼지고기 il maiale."
+            },
+            {
+              "id": "less-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "커피 한 잔 주세요",
+              "answer": "커피 한 잔 주세요"
             }
           ]
         },
@@ -552,6 +559,13 @@
                 }
               ],
               "explain": "I prezzi si leggono con i numeri sino-coreani: 천 원 è mille won, 만 원 è diecimila. 원 resta staccato dal numero."
+            },
+            {
+              "id": "less-04-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "이거 얼마예요",
+              "answer": "이거 얼마예요"
             }
 ]
         }

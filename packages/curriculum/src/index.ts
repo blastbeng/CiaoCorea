@@ -24,6 +24,7 @@ import insidieRaw from '../data/courses/insidie.json';
 import hanjaCourseRaw from '../data/courses/hanja.json';
 import b2Raw from '../data/courses/b2.json';
 import legamiRaw from '../data/courses/legami.json';
+import sokdamRaw from '../data/courses/sokdam.json';
 import hanjaRaw from '../data/reference/hanja.json';
 import dialoguesRaw from '../data/dialogues.json';
 import writingRaw from '../data/writing.json';
@@ -59,6 +60,7 @@ const RAW_COURSES: RawCourse[] = [
   { source: 'hanja.json', raw: hanjaCourseRaw },
   { source: 'b2.json', raw: b2Raw },
   { source: 'legami.json', raw: legamiRaw },
+  { source: 'sokdam.json', raw: sokdamRaw },
 ];
 
 export class CurriculumError extends Error {

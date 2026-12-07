@@ -367,6 +367,13 @@
               "answer": "마셔요",
               "hint": "Con il caffè si usa il verbo «bere».",
               "explain": "마시다 → 마셔요: radice 마시 + 어요, con la vocale che si ritira."
+            },
+            {
+              "id": "gram-03-listen",
+              "type": "listen_type",
+              "prompt": "Ascolta e scrivi la frase come si scrive.",
+              "speak": "저는 밥을 먹어요",
+              "answer": "저는 밥을 먹어요"
             }
           ]
         },

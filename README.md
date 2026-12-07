@@ -534,9 +534,23 @@ serve, un brano con la traduzione che si apre a lezione chiusa; la pagina
 `/hanja` raccoglie tutte le famiglie in un indice cercabile e le rimette alla
 prova con dieci domande.
 
-In tutto: sedici corsi, 114 lezioni, 1306 voci di lessico, 57 brani di
-lettura, 24 dialoghi e 39 consegne di scrittura. Il dizionario consultabile
-arriva a 1477 voci perché comprende anche le parole dei gloss, che sono quelle
+Il corso `sokdam` (B1) raccoglie tredici proverbi e li legge come li legge un
+coreano: prima l'immagine letterale, poi il senso, poi il momento in cui si
+citano. Le parole che volano (발 없는 말이 천 리 간다, 낮말은 새가 듣고 밤말은
+쥐가 듣는다, 호랑이도 제 말 하면 온다), i piccoli passi che diventano grandi
+(티끌 모아 태산, 시작이 반이다, 고생 끝에 낙이 온다), gli errori e le
+riparazioni tardive (원숭이도 나무에서 떨어질 때가 있다, 소 잃고 외양간
+고친다, 등잔 밑이 어둡다) e le cose facili, impossibili o doppiamente
+convenienti (누워서 떡 먹기, 하늘의 별 따기, 우물 안 개구리, 꿩 먹고 알
+먹는다). Quattro lezioni, ciascuna con un brano, sette o otto esercizi e un
+dettato; tre consegne del quaderno fanno usare i proverbi in una frase propria.
+Le forme sono quelle attestate nei dizionari: 원숭이도 나무에서 떨어질 때가
+있다 (non «떨어진다») e 꿩 먹고 알 먹는다, con la variante corrente 꿩 먹고 알
+먹고.
+
+In tutto: diciassette corsi, 118 lezioni, 1366 voci di lessico, 61 brani di
+lettura, 24 dialoghi e 42 consegne di scrittura. Il dizionario consultabile
+arriva a 1539 voci perché comprende anche le parole dei gloss, che sono quelle
 che si incontrano leggendo.
 
 La pagina **Coniuga** (`/coniuga`) è il ponte fra il dizionario e le lezioni:
@@ -699,7 +713,8 @@ La sfida chiede di riconoscere; il **dettato** (`/dettato`) chiede di separare
 due cose che leggendo sembrano una sola: sentire una frase e saperla scrivere.
 Arriva dalle lezioni già chiuse — sono le stesse frasi degli esercizi
 `listen_type` che lo studente ha già incontrato — così non anticipa nulla e non
-è un indizio su una lezione aperta.
+è un indizio su una lezione aperta. Ogni lezione chiusa ha il suo dettato: le
+prime lezioni dell'alfabeto dettano una parola, le altre una frase intera.
 
 - La voce è quella del browser (`speechSynthesis`), la stessa dei pulsanti di
   pronuncia: se manca una voce coreana la pagina lo dice e offre invece la
